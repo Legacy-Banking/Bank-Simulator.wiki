@@ -1,6 +1,6 @@
 # Project Wiki
 
-Welcome to the [Project Name] wiki! This is your one-stop resource for all the information you need about our project.
+Welcome to the Banking Simulator wiki! This is your one-stop resource for all the information you need about our project.
 
 ## Table of Contents
 
@@ -8,11 +8,7 @@ Welcome to the [Project Name] wiki! This is your one-stop resource for all the i
 2. [Team Members](#team-members)
 3. [Coding Practices](#coding-practices)
 4. [Tools and Technologies](#tools-and-technologies)
-5. [Project Setup](#project-setup)
-6. [Development Workflow](#development-workflow)
-7. [Contributing](#contributing)
-8. [License](#license)
-9. [Contact Information](#contact-information)
+5. [Development Workflow](#development-workflow)
 
 ---
 
@@ -80,4 +76,15 @@ Explain the process for code reviews, including who reviews, how reviews are con
 - **Testing**: Jest, Mocha, etc.
 
 ---
+
+## Development Workflow
+
+### Branching strategy
+
+Explain the branching strategy used (e.g., Gitflow, feature branches).
+
+### Commit Messages
+
+Provide guidelines for writing clear and descriptive commit messages.
+
 
