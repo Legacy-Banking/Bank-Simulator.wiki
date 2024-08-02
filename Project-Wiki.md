@@ -82,6 +82,29 @@ All code changes are reviewed through GitHub pull requests. At least one team me
 
 ## Development Workflow
 
+### Sprint Duration
+
+Our project follows a sprint-based workflow with sprints lasting 2 to 3 weeks. Each sprint focuses on delivering a set of features or tasks as outlined in the sprint plan. At the end of each sprint, we conduct a review to assess progress, gather feedback, and plan for the next sprint.
+
+### Sprint Planning
+
+- **Sprint Planning Meeting**: Held at the beginning of each sprint to define the sprint goals, select tasks from the backlog, and assign responsibilities.
+- **Sprint Review**: Conducted at the end of the sprint to demonstrate completed work, review achievements, and discuss any challenges faced.
+
+### Meeting Frequency
+
+- **Team Meetings**: We hold regular team meetings at least once or twice a week. These meetings are used to discuss ongoing tasks, address any issues, and ensure that everyone is aligned with the project goals.
+- **Ad-Hoc Meetings**: Additional meetings may be scheduled as needed for urgent issues, client reviews, or specific project discussions.
+
+### Standups
+
+- **Weekly Standups**: A weekly standup is held by the Scrum Master to provide a quick status update on the project. Standups are designed to:
+  - Review progress made since the last standup.
+  - Identify any blockers or challenges.
+  - Plan the tasks for the coming week.
+  
+  Standups are typically short and focused, lasting around 15 minutes, and are attended by all team members to ensure clear communication and alignment.
+
 ### Branching Strategy
 
 We use the Gitflow branching strategy to manage our development process. This includes the following branches:
