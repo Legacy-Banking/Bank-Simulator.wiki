@@ -39,7 +39,7 @@ The Banking Simulator is a web application designed to help older adults learn h
 |---------------|---------------|---------------------------------------------------------------|
 | Khye Shen Tan | Project Owner | [khyeshent@student.unimelb.edu.au](mailto:khyeshent@student.unimelb.edu.au) |
 | Member 2      | Scrum Master        | [Email](mailto:email@example.com)                             |
-| Member 3      | QA      | [Email](mailto:email@example.com)                             |
+| Member 3      | Quality Assurance      | [Email](mailto:email@example.com)                             |
 | Member 4      | Frontend Developer        | [Email](mailto:email@example.com)                             |
 | Member 5      | Full stack Developer        | [Email](mailto:email@example.com)                             |
 
