@@ -69,7 +69,7 @@ All code changes are reviewed through GitHub pull requests. At least one team me
 
 - **IDE/Editor**: Visual Studio Code
 - **Version Control**: Git and GitHub
-- **Project Management**: Trello
+- **Project Management**: GitHub Projects
 
 ### Technology Stack
 
