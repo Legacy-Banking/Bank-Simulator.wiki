@@ -34,7 +34,7 @@ Outline the major milestones and expected timeline for the project.
 
 | Name | Role | Contact Information |
 |------|------|---------------------|
-| Member 1 | Role 1 | [Email](mailto:email@example.com) |
+| Khye Shen Tan | Project Owner | [khyeshent@student.unimelb.edu.au](mailto:khyeshent@student.unimelb.edu.au) |
 | Member 2 | Role 2 | [Email](mailto:email@example.com) |
 | Member 3 | Role 3 | [Email](mailto:email@example.com) |
 | Member 4 | Role 4 | [Email](mailto:email@example.com) |
