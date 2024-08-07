@@ -7,7 +7,7 @@ Welcome to the Meeting Minutes Index for the Banking Simulator Project. This pag
 ## Meetings
 
 ### August
-- [August 7, 2024 - Basic Project Planning](Meeting-07-08-2024)
+- [August 7, 2024 - Basic Project Planning](Meeting%2007-08-2024)
 
 
 ---
