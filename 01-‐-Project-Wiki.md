@@ -26,10 +26,10 @@ The Banking Simulator is a web application designed to help older adults learn h
 
 ### Roadmap
 
-- **Phase 1**: Research and gather user requirements - [Timeline].
-- **Phase 2**: Develop core features (login/signup, account management) - [Timeline].
-- **Phase 3**: Implement tutorial modules and user testing - [Timeline].
-- **Phase 4**: Launch and gather user feedback - [Timeline].
+- **Phase 1**: Research and gather user requirements - [Week 1 - Week 3].
+- **Phase 2**: Develop core features (login/signup, account management) - [Week 4 - Week 6].
+- **Phase 3**: Implement tutorial modules and user testing - [Week 7 - Week 8].
+- **Phase 4**: Launch and gather user feedback - [Week 9 - Week 12].
 
 ---
 
@@ -73,8 +73,8 @@ All code changes are reviewed through GitHub pull requests. At least one team me
 
 ### Technology Stack
 
-- **Frontend**: React
-- **Backend**: Node.js with Express
+- **Frontend**: React, Tailwind, Shadcn
+- **Backend**: Supabase
 - **Database**: MongoDB
 - **Testing**: Jest for unit testing
 
