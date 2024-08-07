@@ -73,7 +73,7 @@ All code changes are reviewed through GitHub pull requests. At least one team me
 
 ### Technology Stack
 
-- **Frontend**: React, Tailwind, Shadcn
+- **Frontend**: React, Tailwind, Shadcn, Next.js
 - **Backend**: Supabase
 - **Database**: MongoDB
 - **Testing**: Jest for unit testing
