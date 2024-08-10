@@ -16,20 +16,64 @@ Welcome to the Banking Simulator wiki! This is your one-stop resource for all th
 
 ### Project Description
 
-The Banking Simulator is a web application designed to help older adults learn how to use an online banking system. The application provides a safe and user-friendly environment to practice essential banking tasks such as paying bills, transferring funds, logging in and signing up, and managing multiple accounts like personal, business, and savings. Our goal is to empower users by improving their digital literacy and confidence in using online banking services.
+The Banking Simulator is a web application designed to help older adults learn how to use an online banking system. The application provides a safe and user-friendly environment to practice essential banking tasks such as paying bills, transferring funds, logging in and signing up, and managing multiple accounts like personal, business, and savings. Our aim is to empower users by enhancing their digital literacy and boosting their confidence in using online banking services. By simulating a real-world online banking experience, we enable users to practice and master these tasks at their own pace.
+
+### Project Features
+
+The Banking Simulator offers a comprehensive set of features designed to simulate real-world banking scenarios:
+
+- **Account Management**
+  - Open a bank account with a client name and password.
+  - Manage multiple bank accounts (personal, business, savings).
+  - View unique BSB and account numbers for each account.
+
+- **User Interface**
+  - Simple and modern design for easy navigation.
+  - Mobile-friendly UI for accessibility on various devices.
+
+- **Transaction Capabilities**
+  - View recent transactions.
+  - Transfer funds between accounts.
+  - Pay anyone using transfer methods.
+  - Use BPAY for bill payments.
+  - Receive notifications for upcoming bills.
+
+- **Additional Features**
+  - Schedule payments and manage recurring transactions.
+  - Download PDF statements for record-keeping.
+  - Admin system for managing accounts and transactions, including:
+    - Creating and uploading bills.
+    - Adding extra funds to accounts.
+    - Editing default transactions.
+    - Deleting and creating accounts.
 
 ### Goals and Objectives
 
-- **Goal 1**: Create an intuitive user interface that mimics real-world online banking systems.
-- **Goal 2**: Develop interactive tutorials covering essential banking tasks, such as bill payments and fund transfers.
-- **Goal 3**: Implement a secure and accessible system to accommodate users with varying levels of technical expertise.
+- **Goal 1**: Develop an intuitive user interface that closely mimics real-world online banking systems, making it easier for users to navigate and learn.
+
+- **Goal 2**: Create interactive tutorials that cover essential banking tasks, such as bill payments and fund transfers, to guide users through the learning process.
+
+- **Goal 3**: Implement a secure and accessible system that accommodates users with varying levels of technical expertise, ensuring that everyone can benefit from the application.
 
 ### Roadmap
 
-- **Phase 1**: Research and gather user requirements - [Week 1 - Week 3].
-- **Phase 2**: Develop core features (login/signup, account management) - [Week 4 - Week 6].
-- **Phase 3**: Implement tutorial modules and user testing - [Week 7 - Week 8].
-- **Phase 4**: Launch and gather user feedback - [Week 9 - Week 12].
+Here's a phased approach to our project timeline:
+
+- **Phase 1: Research and Gather User Requirements**  
+  - Duration: **Week 1 - Week 3**
+  - Activities: Conduct user research, identify user needs and preferences, and gather requirements for the application.
+
+- **Phase 2: Develop Core Features**  
+  - Duration: **Week 4 - Week 6**
+  - Activities: Implement login/signup functionality, account management features, and establish the basic framework for the application.
+
+- **Phase 3: Implement Tutorial Modules and User Testing**  
+  - Duration: **Week 7 - Week 8**
+  - Activities: Develop interactive tutorials, conduct user testing sessions to gather feedback, and make necessary improvements.
+
+- **Phase 4: Launch and Gather User Feedback**  
+  - Duration: **Week 9 - Week 12**
+  - Activities: Launch the application, collect user feedback, analyze usage patterns, and make iterative improvements based on feedback.
 
 ---
 
