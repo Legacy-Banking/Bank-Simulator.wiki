@@ -84,7 +84,7 @@ Here's a phased approach to our project timeline:
 | Khye Shen Tan | Project Owner | [khyeshent@student.unimelb.edu.au](mailto:khyeshent@student.unimelb.edu.au) |
 | Aidan Chong   | Scrum Master  | [aidankahhoc@student.unimelb.edu.au](mailto:aidankahhoc@student.unimelb.edu.au) |
 | Samuel Qi     | Quality Assurance      | [samuelq@student.unimelb.edu.au](mailto:samuelq@student.unimelb.edu.au)                             |
-| Fredrick      | Frontend Developer        | [fredrick@student.unimelb.edu.au](mailto:fredrick@student.unimelb.edu.au)                             |
+| Fredrick Yang     | Frontend Developer        | [fredrick@student.unimelb.edu.au](mailto:fredrick@student.unimelb.edu.au)                             |
 | Saite Guo      | Full stack Developer        | [saiteg@student.unimelb.edu.au](mailto:saiteg@student.unimelb.edu.au)                           |
 
 ---
