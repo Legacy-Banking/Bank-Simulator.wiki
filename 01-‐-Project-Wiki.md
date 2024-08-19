@@ -81,11 +81,11 @@ Here's a phased approach to our project timeline:
 
 | Name          | Role          | Contact Information                                           |Photo               |
 |---------------|---------------|---------------------------------------------------------------|--------------------|
-| Khye Shen Tan | Project Owner | [khyeshent@student.unimelb.edu.au](mailto:khyeshent@student.unimelb.edu.au) |
-| Aidan Chong   | Scrum Master  | [aidankahhoc@student.unimelb.edu.au](mailto:aidankahhoc@student.unimelb.edu.au) |
-| Samuel Qi     | Quality Assurance      | [samuelq@student.unimelb.edu.au](mailto:samuelq@student.unimelb.edu.au)                             |
-| Fredrick Yang     | Frontend Developer        | [fredrick@student.unimelb.edu.au](mailto:fredrick@student.unimelb.edu.au)                             |
-| Saite Guo      | Full stack Developer        | [saiteg@student.unimelb.edu.au](mailto:saiteg@student.unimelb.edu.au)                           |
+| Khye Shen Tan | Project Owner | [khyeshent@student.unimelb.edu.au](mailto:khyeshent@student.unimelb.edu.au) | ![image](https://github.com/user-attachments/assets/48ef43d0-68a4-40a0-aadc-91d78dbb9289) |
+| Aidan Chong   | Scrum Master  | [aidankahhoc@student.unimelb.edu.au](mailto:aidankahhoc@student.unimelb.edu.au) | ![image](https://github.com/user-attachments/assets/2225c956-9cee-47d5-9adf-e9ca10e4407e) |
+| Samuel Qi     | Quality Assurance      | [samuelq@student.unimelb.edu.au](mailto:samuelq@student.unimelb.edu.au)                             | ![image](https://github.com/user-attachments/assets/67d180e9-881a-4dd7-b305-20852baa8e97) |
+| Fredrick Yang     | Frontend Developer        | [fredrick@student.unimelb.edu.au](mailto:fredrick@student.unimelb.edu.au)                             |![image](https://github.com/user-attachments/assets/f0ef7f49-5f8e-409b-b7e9-9f84e30211e0) |
+| Saite Guo      | Full stack Developer        | [saiteg@student.unimelb.edu.au](mailto:saiteg@student.unimelb.edu.au)                           | ![image](https://github.com/user-attachments/assets/3f5a891c-c183-43ba-9825-c47023f58c02) |
 
 ---
 
