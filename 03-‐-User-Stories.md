@@ -14,7 +14,6 @@
 | - | Sign up | I can access personalized features and save my preferences | 1.12 |
 | - | Log in | I can securely access my saved information and continue using the website’s services | 1.13 |
 | - | View credit/debit cards | I can view the details of my cards online in any situation | 1.14 |
-
 | Admin  | Modify transactions  | I can correct any mistakes users make  | 2.01 |
 | - | Modify/Delete accounts | I can manage account information, resolve issues, or close accounts for inactive users | 2.02 |
 | - | Create bills | I can create bills that are more relevant to a user | 2.03 |
