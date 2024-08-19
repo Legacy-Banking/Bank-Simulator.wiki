@@ -1,7 +1,6 @@
 # Project Wiki
 
 Welcome to the Banking Simulator wiki! This is your one-stop resource for all the information you need about our project.
-
 ## Table of Contents
 
 1. [About the Project](#about-the-project)
