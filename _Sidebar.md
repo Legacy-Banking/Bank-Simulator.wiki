@@ -1,12 +1,12 @@
-1. [Home](https://github.com/Legacy-Banking/Bank-Simulator/wiki)
-2. [Models](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models)
+- [Home](https://github.com/Legacy-Banking/Bank-Simulator/wiki)
+- [Models](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models)
    - [Domain Class Diagram (Old Website)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Domain-Class-Diagram-Old-Website)
    - [Persona (User)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Persona-User)
    - [Persona (Admin)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Persona-Admin)
    - [Motivational Model](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Motivational-Moddel)
    - [System Model](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#System-Model)
    - [Do-Be-Feel List](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Do-Be-Feel-List)
-3. Meetings
+- Meetings
    - Sprint 1 (09-08-2024 - 16-08-2024)
        - [Meeting 07‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-07%E2%80%9008%E2%80%902024)
        - [Meeting 09‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-09%E2%80%9008%E2%80%902024)
@@ -15,5 +15,5 @@
    - Sprint 2 (16-08-2024 - 30-08-2024)
        - [Meeting 19‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-19%E2%80%9008%E2%80%902024)
        - [Meeting 23‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-23%E2%80%9008%E2%80%902024)
-4. [User Stories](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories)
-5. [Frontend Design (Prototypes)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes))
+- [User Stories](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories)
+- [Frontend Design (Prototypes)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes))
