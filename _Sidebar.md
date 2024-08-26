@@ -21,4 +21,14 @@
 - [Frontend Design (Prototypes)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes))
   - [Main Website](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Main-Website)
        - [Home Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Home-Page)
+       - [Login Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Login-Page)
+       - [Signup Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Signup-Page)
+       - [Dashboard Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Dashboard-Page)
+       - [Transaction History Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Transaction-History-Page)
+       - [Transfer Funds Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Transfer-Funds-Page)
+       - [Pay Anyone Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Pay-Anyone-Page)
+       - [BPAY Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#BPAY-Page)
+       - [View Bills Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#View-Bills-Page)
+       - [Inbox Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Inbox-Page)
+
 
