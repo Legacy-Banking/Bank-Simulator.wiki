@@ -1,5 +1,5 @@
 1. [Home](https://github.com/Legacy-Banking/Bank-Simulator/wiki)
-2. Models
+2. [Models](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models)
    - Old website
    - New website
 3. Meetings
