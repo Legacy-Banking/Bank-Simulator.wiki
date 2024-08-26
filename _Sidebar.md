@@ -1,4 +1,4 @@
-1. Home
+1. [Home](https://github.com/Legacy-Banking/Bank-Simulator/wiki)
 2. Models
    - Old website
    - New website
