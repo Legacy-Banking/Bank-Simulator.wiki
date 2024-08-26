@@ -20,5 +20,5 @@
 - [User Stories](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories)
 - [Frontend Design (Prototypes)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes))
   - [Main Website](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Main-Website)
-       - asdfsdf
+       - [Home Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Home-Page)
 
