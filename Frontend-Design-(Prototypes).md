@@ -1,6 +1,6 @@
 ## Main Website
-![image](https://github.com/user-attachments/assets/4ecf44fa-b62c-4fb7-a6b9-1569695d92d9)
 ### `Home Page`
+![image](https://github.com/user-attachments/assets/8a2cfa4b-abed-43d7-9e97-cee117a96ea4)
 - Simple Top Navigation Bar 
 - Clear Login and Signup Buttons
 - Consists three links to different pages at the bottom
