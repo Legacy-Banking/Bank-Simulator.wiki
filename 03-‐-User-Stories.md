@@ -1,27 +1,27 @@
-| As a:  | I want to: | So that: | Code (US~): |
-| :-------------: | :-------------: | :-------------: | :-------------: |
-| User  | Transfer funds  | I can make payments or send money to family and friends | 1.01 |
-| - | Pay bills | I will not need to visit physical locations or mail cheques | 1.02 |
-| - | Set recurring payments | I can automate my bill payments | 1.03 |
-| - | Schedule payments | I will never miss a payment | 1.04 |
-| - | View bills | I can easily track my payment history and manage upcoming expenses| 1.05 |
-| - | View transactions | I can keep a history of my financial transactions | 1.06 |
-| - | Download statements | I have an offline copy of my financial statements for personal use  | 1.07 |
-| - | View inbox | I can have a source of alerts of upcoming payments from the bank in a secure environment | 1.08 |
-| - | Reset my password | I have a way of accessing my account in case I forget my password | 1.09 |
-| - | Learn information | I have an understanding of the purpose of the website | 1.10 |
-| - | Contact the owner of the website | I can ask about ask questions, provide feedback or report any issues with the website | 1.11 |
-| - | Sign up | I can access personalized features and save my preferences | 1.12 |
-| - | Log in | I can securely access my saved information and continue using the website’s services | 1.13 |
-| - | View credit/debit cards | I can view the details of my cards online in any situation | 1.14 |
-| - | Log out | I can securely end my session and protect my personal information from unauthorized access | 1.15 |
-| - | Access account details | I want to access my account details so that I can review and update my personal information, manage my settings, and ensure my account is accurate and up-to-date | 1.16 |
-| - | Authenticate | I can securely access my account | 1.17 |
-| Admin  | Modify transactions  | I can correct any mistakes users make  | 2.01 |
-| - | Modify/Delete accounts | I can manage account information, resolve issues, or close accounts for inactive users | 2.02 |
-| - | Create bills | I can create bills that are more relevant to a user | 2.03 |
-| - | Assign bills to users | I can mimic a realistic situation of users receiving bills | 2.04 |
-| - | Switch on/off two-factor authentication | I can cater to students at different levels of familiarity with online banking | 2.05 |
-| - | Manage default transactions | I can assign accounts to have transactions by default | 2.06 |
+| As a:  | I want to: | So that: | Given | When | Then | Code (US~): |
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| User  | Transfer funds  | I can make payments or send money to family and friends | The user is logged into their account | The user selects "Transfer Funds" and completes the process of entering the recipient's details and amount | The system should process the transfer and display a confirmation message | 1.01 |
+| - | Pay bills | I will not need to visit physical locations or mail cheques | The user is logged into their account | The user selects "Pay Bills" and chooses the bill to pay | The system should process the bill payment and display a confirmation message | 1.02 |
+| - | Set recurring payments | I can automate my bill payments | The user is in the process of transferring funds or paying a bill | The user checks the box for "Set Recurring Payment" and selects the frequency and total times the payment occurs  | The system should schedule payments according to the user's preferences | 1.03 |
+| - | Schedule payments | I will never miss a payment | The user is in the process of transferring funds or paying a bill | The user checks the box for "Schedule Payment" and selects a date and time | The system completes the payment at the specified time | 1.04 |
+| - | View bills | I can easily track my payment history and manage upcoming expenses| The user is logged into their account | The user selects "Bills" | The system should display a list of the user's bills with the biller, amount, due dates and status | 1.05 |
+| - | View transactions | I can keep a history of my financial transactions | The user is logged into their account | The user selects "Transaction History" | The system should display a list of the user's past transactions including date, amount, and transaction details | 1.06 |
+| - | Download statements | I have an offline copy of my financial statements for personal use  | The user is on the "Transaction History" section | The user selects "Download Statement" | The system should generate a downloadable PDF containing the user's financial statements | 1.07 |
+| - | View inbox | I can have a source of alerts of upcoming payments from the bank in a secure environment | The user is logged into their account | The user selects "Inbox"  | The system should display a list of messages and alerts related to the user's account | 1.08 |
+| - | Reset my password | I have a way of accessing my account in case I forget my password | The user has an account, has forgotten their password and is on the login page | The user selects "Forgot Password" and enters their registered email address | The system sends a password reset link to the user's email address| 1.09 |
+| - | Learn information | I have an understanding of the purpose of the website | The user is on the landing page | The user selects "Resources" | The system should display relevant information about the website's purpose and services | 1.10 |
+| - | Contact the owner of the website | I can ask about ask questions, provide feedback or report any issues with the website | The user is on the landing page | The user selects "About Us"| The system should display information about the owner of the website and provide methods of contact | 1.11 |
+| - | Sign up | I can access personalized features and save my preferences | The user is on the landing page | The user selects "Sign Up" and fills out the registration form with their details and submits it | The system should create a new user account and send a confirmation email | 1.12 |
+| - | Log in | I can securely access my saved information and continue using the website’s services | The user is on the landing page | The user selects "Login", enters their credentials and clicks "Login" | The system should authenticate the user and redirect them to their dashboard | 1.13 |
+| - | View credit/debit cards | I can view the details of my cards online in any situation | The user is logged into their account | The user selects "Your Cards" | The system should display the details of the cards linked to the user's account including card type, card details and monthly spending  | 1.14 |
+| - | Log out | I can securely end my session and protect my personal information from unauthorized access | The user is logged into their account | The user selects "Log Out" | The system should securely end the session and redirect the user to the landing page | 1.15 |
+| - | Access account details | I want to access my account details so that I can review and update my personal information, manage my settings, and ensure my account is accurate and up-to-date | The user is logged into their account | The user selects "Account Details" | The system should display the user's personal information and allow them to update details such as name, password and email | 1.16 |
+| - | Authenticate | I can securely access my account | The user is in the process of logging into their account | The user enters their credentials and selects "Login" | The user is sent an email containing a code to use to authenticate | 1.17 |
+| Admin  | Modify transactions  | I can correct any mistakes users make  | The admin is logged into their admin account and is on the admin dash panel | The admin selects "Accounts" then selects a user's transaction and selects "Modify" | The system should allow the admin to edit the transaction details and save the changes | 2.01 |
+| - | Modify/Delete accounts | I can manage account information, resolve issues, or close accounts for inactive users | The admin is logged into their admin account and is on the admin dash panel | The admin selects "Accounts" and selects to modify or delete them | The system should update or remove the account based on the admin's action and displays a confirmation message | 2.02 |
+| - | Create bills | I can create bills that are more relevant to a user | The admin is logged into their admin account and is on the admin dash panel | The admin selects "Create Bill" and enters the bill's details  | The system should generate the bill | 2.03 |
+| - | Assign bills to users | I can mimic a realistic situation of users receiving bills | The admin is logged into their admin account and is on the admin dash panel | The admin selects "Assign Bill" and selects which bills to assign to users | The system should allow the admin to select users and assign the bills to them | 2.04 |
+| - | Switch on/off two-factor authentication | I can cater to students at different levels of familiarity with online banking | The admin is logged into their admin account and is on the admin dash panel | The admin selects "Accounts" and selects to modify an account, then checking the box to switch two-factor authentication on/off | The system should display a confirmation message and turn off two-factor authentication for the user | 2.05 |
+| - | Manage default transactions | I can assign accounts to have transactions by default | The admin is logged into their admin account and is on the admin dash panel | The admin selects "Default Transactions: and assigns default transactions to specific users | The system should display a confirmation message and apply the default transactions to the selected accounts | 2.06 |
 
 
