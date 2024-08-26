@@ -30,5 +30,11 @@
        - [BPAY Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#BPAY-Page)
        - [View Bills Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#View-Bills-Page)
        - [Inbox Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Inbox-Page)
+  - [Admin System](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-System)
+       - [Admin Dashboard](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-Dashboard)
+       - [Default Presets](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Default-Presets)
+       - [Create Bills](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Create-Bills)
+       - [Assign Bills](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Assign-Bills)
+       - [Additional Funds](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Additional-Funds)
 
 
