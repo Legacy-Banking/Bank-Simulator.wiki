@@ -1,4 +1,4 @@
-- [Home](https://github.com/Legacy-Banking/Bank-Simulator/wiki)
+- [Project Wiki](https://github.com/Legacy-Banking/Bank-Simulator/wiki)
 - [Models](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models)
    - [Domain Class Diagram (Old Website)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Domain-Class-Diagram-Old-Website)
    - [Persona (User)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Persona-User)
