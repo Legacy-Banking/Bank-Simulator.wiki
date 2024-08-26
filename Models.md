@@ -1,0 +1,20 @@
+# Models for old website
+
+### Domain Class Diagram (Old Website)
+![image](https://github.com/user-attachments/assets/3c48fd4b-d152-4ee5-9e93-14d615313a70)
+
+### Persona (User)
+![user](https://github.com/user-attachments/assets/d8e0b962-a32e-4bca-b2e6-92636e1c215c)
+
+### Persona (Admin)
+![Admin](https://github.com/user-attachments/assets/9653c231-4f6b-4af7-beaa-d73c1ad37b22)
+
+### Motivational Model
+![image](https://github.com/user-attachments/assets/74878fc6-e2b5-45d4-94e7-514d021f0411)
+
+### System Model
+![image](https://github.com/user-attachments/assets/5658ecc7-5547-4e77-9f94-c97deb7265a3)
+
+### Do-Be-Feel List
+![image](https://github.com/user-attachments/assets/e18caa3d-32fd-4c9d-86e0-837eca6c856c)
+
