@@ -1,4 +1,3 @@
-# Frontend Design (prototypes) in Figma
 ## Main Website
 ![image](https://github.com/user-attachments/assets/4ecf44fa-b62c-4fb7-a6b9-1569695d92d9)
 ### `Home Page`
