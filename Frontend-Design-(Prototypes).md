@@ -1,4 +1,4 @@
-## Main Website
+# Main Website
 ### `Home Page`
 ![image](https://github.com/user-attachments/assets/8a2cfa4b-abed-43d7-9e97-cee117a96ea4)
 - Simple Top Navigation Bar 
@@ -53,6 +53,33 @@
 - When a new payment has been received or billed, it will notify the user and be placed in the inbox
 - Read messages are grey and unread are highlighted white
 - Users can get more information by clicking on the corresponding message
-
-
+# Admin System
+### `Admin Dashboard`
+![image](https://github.com/user-attachments/assets/6a043caf-a563-4a77-99e3-1aa1c1015e07)
+![image](https://github.com/user-attachments/assets/580e2869-afe9-4f79-be5b-8fce65812fcf)
+![image](https://github.com/user-attachments/assets/2a9da98d-e62e-41cf-9447-5d63294d900a)
+- With an admin account, admin can view information about student accounts
+- There is a side navigation bar to go to the different admin pages
+- Admin can delete or update password of an account using the action icons on the right
+### `Default Presets`
+![image](https://github.com/user-attachments/assets/81d8cf1f-c477-4427-8456-6cfe74d3fa0e) 
+![image](https://github.com/user-attachments/assets/5675b52b-cf37-44c6-8c07-9e55ed7c2085)
+- With an admin account, admin can edit default presets 
+- There are 3 types of presets: Accounts, Transaction and Billers. These are tabs are located above the table.
+  - Accounts: You can edit the number of accounts, balances of each account and the duration of inactive period before an account is automatically 
+    deleted (Default is set to 2 accounts; personal and savings)
+  - Transaction: You can edit, add, delete default transactions that all accounts have when an account is created
+  - Billers: You can edit, add, delete default billers that are saved to all accounts
+### `Create Bills`
+![image](https://github.com/user-attachments/assets/51c88279-6733-4abd-96f0-033b96441ac0)
+- Create a bill by assigning it to a biller account and fill in the bill details
+- After that, a new page will be prompted where admin can assign bills to selected or all accounts
+### `Assign Bills`
+![image](https://github.com/user-attachments/assets/0963c643-bbf7-4cf0-9131-0d45c4985bd8)
+- Click on the check boxes on the right to select accounts that you want to assign bills for
+- Admin can search for specific accounts with the search bar
+### `Additional Funds`
+![image](https://github.com/user-attachments/assets/aea9abbf-c319-4d06-838a-3301faa19e6d)
+- Admin can give students money by select their account from the drop-down menu and fill in the details.
+- In the drop-down menu, you can select multiple accounts to transfer to
 
