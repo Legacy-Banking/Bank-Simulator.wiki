@@ -1,4 +1,10 @@
-# Models for old website
+## Table of Contents
+1. [Domain Class Diagram (Old Website)](#Domain-Class-Diagram-(Old-Website))
+2. [Persona (User)](#Persona-(User))
+3. [Persona (Admin)](#Persona-(Admin))
+4. [Motivational Model](#Motivational-Moddel)
+5. [System Model](#System-Model)
+6. [Do-Be-Feel List](#Do-Be-Feel-List)
 
 ### Domain Class Diagram (Old Website)
 ![image](https://github.com/user-attachments/assets/3c48fd4b-d152-4ee5-9e93-14d615313a70)
