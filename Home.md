@@ -148,7 +148,7 @@ Our project follows a sprint-based workflow with sprints lasting 2 to 3 weeks. E
 
 ***
 
-### Branching Strategy
+## Branching Strategy
 
 We use the Gitflow branching strategy to manage our development process. This includes the following branches:
 
@@ -157,7 +157,7 @@ We use the Gitflow branching strategy to manage our development process. This in
 - **Feature**: Individual branches for new features.
 - **Hotfix**: Quick fixes for the production version.
 
-***
+
 
 ### Workflow:
 
