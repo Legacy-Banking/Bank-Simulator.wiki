@@ -5,6 +5,7 @@
 3. [Coding Practices](#coding-practices)
 4. [Tools and Technologies](#tools-and-technologies)
 5. [Development Workflow](#development-workflow)
+6. [Branching Strategy](#branching-strategy)
 
 ---
 
