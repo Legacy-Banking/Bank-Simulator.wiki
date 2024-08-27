@@ -146,6 +146,8 @@ Our project follows a sprint-based workflow with sprints lasting 2 to 3 weeks. E
   
   Standups are typically short and focused, lasting around 15 minutes, and are attended by all team members to ensure clear communication and alignment.
 
+***
+
 ### Branching Strategy
 
 We use the Gitflow branching strategy to manage our development process. This includes the following branches:
@@ -155,15 +157,31 @@ We use the Gitflow branching strategy to manage our development process. This in
 - **Feature**: Individual branches for new features.
 - **Hotfix**: Quick fixes for the production version.
 
-### Commit Messages
+***
+
+### Workflow:
+
+**1. Creating a Feature Branch:**
+
+When starting work on a new feature, create a new branch from develop.
+The naming convention for feature branches is `feature-name`. For example, `user-authentication`.
+
+**2. Developing a Feature:**
+
+Commit all changes to the feature branch following the commit message guidelines outlined below.
+Keep the branch up-to-date with the develop branch by regularly merging or rebasing the latest changes from develop into our feature branch.
+
+**3. Commit Messages**
 
 Commit messages should be clear and descriptive, following this structure:
+
+```console
 
 [Type] Short description of the commit
 
 * Detailed description of what was changed.
 * Reference to any relevant issues or pull requests.
-
+```
 
 Examples of types include:
 
@@ -174,4 +192,28 @@ Examples of types include:
 - `refactor`: Code refactoring without adding new features or fixing bugs
 - `test`: Adding or updating tests
 - `chore`: Maintenance tasks (e.g., build process, tooling)
+
+**4. Pull Requests (PRs):**
+
+Once a feature is complete, create a pull request (PR) to merge the feature branch into the develop branch.
+The PR should include a summary of the work done, a list of changes, and references to any relevant issues or discussions.
+Before merging, the PR must be reviewed and approved by at least one other developer.
+
+**5. Peer Review and Code Proofreading:**
+
+During the PR review, the reviewer(s) should focus on code quality, adherence to coding standards, and overall functionality.
+Use peer coding sessions to collaboratively work through complex changes or resolve any issues raised during the review.
+The reviewer(s) should also proofread the code for clarity and maintainability, suggesting improvements where necessary.
+Once all feedback has been addressed, and the PR has been approved, the feature branch can be merged into develop.
+
+**6. Merging and Finalization:**
+
+After the PR is approved, merge the feature branch into develop using the "Squash and Merge" option to create a clean commit history.
+_**Delete the feature branch**_ after it has been merged to keep the repository clean.
+
+**7. Releasing to Production:**
+
+Once all features intended for the release are merged into develop, a final review is conducted before merging develop into main.
+Tag the release on the main branch with a version number.
+
 
