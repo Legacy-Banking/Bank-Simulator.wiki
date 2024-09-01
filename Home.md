@@ -208,7 +208,7 @@ Examples of types include:
 
 **4. Pull Requests (PRs):**
 
-Once a feature is complete, create a pull request (PR) to merge the feature branch into the develop branch.
+Once a feature is complete, create a pull request (PR) to merge the feature branch into the `develop` branch.
 The PR should include a summary of the work done, a list of changes, and references to any relevant issues or discussions.
 Before merging, the PR must be reviewed and approved by at least one other developer.
 
