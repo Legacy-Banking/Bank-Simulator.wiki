@@ -122,6 +122,9 @@ All code changes are reviewed through GitHub pull requests. At least one team me
 
 ---
 
+## Decision Makings
+
+---
 ## Development Workflow
 
 ### Sprint Duration
