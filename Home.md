@@ -123,6 +123,12 @@ All code changes are reviewed through GitHub pull requests. At least one team me
 ---
 
 ## Decision Making
+Our project does decision making based on the following practices:
+1. Clearly define the problem we're trying to solve. Identify the requirements, time constraints, and expected outcomes.
+2. Research for potential solutions to these features.
+3. Discuss the potential solutions in a team meeting, where each member advocate for a potential solution, state its advantages and disadvantages.
+4. Choose the best solution that the most members agree on.
+
 
 ---
 
