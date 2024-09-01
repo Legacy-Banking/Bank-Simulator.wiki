@@ -46,7 +46,7 @@ The following tasks were assigned to specific team members, with clear deadlines
    - **Due by**: 23/08/2024
    - **Description**: Saite will set up the backend database, ensuring it is configured to support the features being developed in the frontend. This includes setting up the necessary data structures, ensuring data security, and preparing the backend for smooth integration with the UI.
 
-6. **UI Pages: Transfer Funds, Pay Anyone, BPAY, View Bills**:
+6. **UI Pages: Transaction History, Transfer Funds, Pay Anyone, BPAY, View Bills**:
    - **Assigned to**: To be determined in the following meeting based on who completes their initial action items.
    - **Due by**: To be determined.
    - **Description**: These additional UI pages will be assigned in the next meeting based on the progress made by the team members on their current tasks. These pages are essential for the core functionality of the banking application, allowing users to perform transactions and manage their bills.
