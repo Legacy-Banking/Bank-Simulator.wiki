@@ -14,6 +14,7 @@
        - [Meeting 12‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-12%E2%80%9008%E2%80%902024)
        - [Meeting 16‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-16%E2%80%9008%E2%80%902024)
    - Sprint 2 (16-08-2024 - 30-08-2024)
+       - [Sprint 2 Plan](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-2-Plan)
        - [Meeting 19‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-19%E2%80%9008%E2%80%902024)
        - [Meeting 23‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-23%E2%80%9008%E2%80%902024)
        - [Meeting 26‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-26%E2%80%9008%E2%80%902024)
