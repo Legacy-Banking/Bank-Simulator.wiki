@@ -4,31 +4,24 @@
 
 The first sprint is focused on establishing a solid foundation for the project. The team discussed and identified critical tasks that will set the direction for future development, ensuring that everyone is aligned with the project's goals. This sprint will last **1 week**, with the primary objective being to create the groundwork needed for the project's success.
 
-## Discussion Points
+## Tasks
 
-During the Sprint 1 planning meeting, the following key points were discussed:
-
-- **Tasks to Accomplish During the First Sprint**: Identifying essential tasks that are crucial for building the project’s core foundation.
-- **Duration of Sprint**: Deciding on a sprint duration of 1 week to ensure rapid progress while allowing for adequate planning and initial development efforts.
-
-## Decisions Made
-
-Based on the discussions, the following decisions were made to guide the team’s efforts during Sprint 1:
+During the Sprint 1 planning meeting, the following tasks were identified as crucial for building the project’s core foundation:
 
 1. **Model Creation**: 
-   - The team decided to create models that will aid in both the planning and vision for the project. These models will be essential for visualizing the end product and ensuring that all team members have a clear understanding of the project’s goals.
+   - Develop models that will aid in both the planning and vision for the project. These models will be essential for visualizing the end product and ensuring that all team members have a clear understanding of the project’s goals.
 
 2. **Roadmap Development**: 
-   - A clear and detailed roadmap is to be developed, outlining the project’s direction, key milestones, and expected deliverables. This roadmap will serve as a guide for the team throughout the project's lifecycle.
+   - Create a clear and detailed roadmap outlining the project’s direction, key milestones, and expected deliverables. This roadmap will serve as a guide for the team throughout the project's lifecycle.
 
 3. **UI Research and Drafting**: 
-   - The team will begin researching user interface (UI) designs, particularly from popular banking applications, to draw inspiration for our project. Drafting of initial UI prototypes will also start, focusing on user experience and functionality.
+   - Begin researching user interface (UI) designs, particularly from popular banking applications, to draw inspiration for our project. Drafting of initial UI prototypes will also start, focusing on user experience and functionality.
 
 4. **Repository Setup**: 
-   - The project repository will be set up, including the integration of Supabase as the backend. This step is crucial for establishing the technical infrastructure needed for development.
+   - Establish the project repository, including the integration of Supabase as the backend. This step is crucial for setting up the technical infrastructure needed for development.
 
 5. **Sprint Duration**: 
-   - A decision was made to limit the first sprint to 1 week. This short duration is intended to quickly build the basic foundation of the project, allowing the team to iterate and improve in subsequent sprints.
+   - A 1-week sprint was decided upon to quickly build the basic foundation of the project, allowing the team to iterate and improve in subsequent sprints.
 
 ## Action Items
 
@@ -63,7 +56,3 @@ The following tasks were assigned to specific team members, with clear deadlines
    - **Assigned to**: Seth
    - **Due by**: 12/08/2024
    - **Description**: Seth will set up the project repository and integrate Supabase as the backend. This setup is crucial for managing data and ensuring a robust backend structure for the project.
-
-## Conclusion
-
-This Sprint 1 Plan outlines the key tasks, decisions, and action items that the team will focus on during the first sprint. By establishing a strong foundation in this initial phase, the team aims to set the project on a successful trajectory, with clear goals and a well-defined plan of action.
