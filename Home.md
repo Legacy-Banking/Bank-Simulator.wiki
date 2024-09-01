@@ -125,26 +125,39 @@ All code changes are reviewed through GitHub pull requests. At least one team me
 
 ### Sprint Duration
 
-Our project follows a sprint-based workflow with sprints lasting 2 to 3 weeks. Each sprint focuses on delivering a set of features or tasks as outlined in the sprint plan. At the end of each sprint, we conduct a review to assess progress, gather feedback, and plan for the next sprint.
+Our project follows an Agile sprint-based workflow with sprints lasting **2 to 3 weeks**. Each sprint is dedicated to delivering a specific set of features or tasks outlined in the sprint plan. The duration is chosen to balance flexibility with the need for consistent progress, ensuring that the team can adapt to changes while maintaining a steady pace of development. At the end of each sprint, we conduct a review to assess progress, gather feedback, and plan for the next sprint.
 
 ### Sprint Planning
 
-- **Sprint Planning Meeting**: Held at the beginning of each sprint to define the sprint goals, select tasks from the backlog, and assign responsibilities.
-- **Sprint Review**: Conducted at the end of the sprint to demonstrate completed work, review achievements, and discuss any challenges faced.
+- **Sprint Planning Meeting**: Before each sprint, the team holds a Sprint Planning Meeting. During this meeting:
+  - **Sprint Goals**: The team defines clear and achievable goals for the sprint, aligning them with the overall project objectives.
+  - **Task Selection**: Tasks are selected from the product backlog based on priority and the team's capacity. Each task is broken down into manageable sub-tasks if necessary.
+  - **Responsibility Assignment**: Team members are assigned specific tasks based on their expertise and availability, ensuring a balanced workload across the team.
+
+### Sprint Retrospective
+
+At the end of each sprint, a Sprint Retrospective meeting is held. This meeting serves two key purposes: evaluating the sprint's outcomes and identifying opportunities for improvement.
+
+  - **Demonstration of Work**: The team presents the work completed during the sprint, showcasing new features, updates, or any significant changes to the project.
+  - **Assessment of Achievements**: The team reflects on whether the sprint goals were met and discusses any deviations from the plan. This assessment helps the team understand what contributed to the success or challenges of the sprint.
+  - **Reflection on the Sprint**: Team members provide feedback on the completed work. This feedback is crucial for refining future tasks, adjusting project direction, and ensuring that the project meets its goals. The team then discusses what went well during the sprint, what didn’t go as planned, and where improvements can be made. This reflection allows the team to identify both successes and areas for growth.
+  - **Identification of Action Items**: The team collaborates to identify specific actions that can be taken to enhance processes, address recurring issues, or improve team dynamics. These action items are then incorporated into the planning for the next sprint.
+
+By combining the Sprint Review and Retrospective, the team not only assesses the sprint’s outcomes but also continuously improves their workflow. This integrated approach ensures that feedback and reflections are immediately acted upon, leading to more effective and efficient future sprints.
 
 ### Meeting Frequency
 
-- **Team Meetings**: We hold regular team meetings at least once or twice a week. These meetings are used to discuss ongoing tasks, address any issues, and ensure that everyone is aligned with the project goals.
+- **Team Meetings**: We hold regular team meetings at least once a week. These meetings are used to discuss ongoing tasks, address any issues, and ensure that everyone is aligned with the project goals.
 - **Ad-Hoc Meetings**: Additional meetings may be scheduled as needed for urgent issues, client reviews, or specific project discussions.
 
 ### Standups
 
-- **Weekly Standups**: A weekly standup is held by the Scrum Master to provide a quick status update on the project. Standups are designed to:
-  - Review progress made since the last standup.
-  - Identify any blockers or challenges.
-  - Plan the tasks for the coming week.
+- **Weekly Standups**: A weekly standup is facilitated by the Scrum Master, typically lasting around **15 minutes**. The purpose of standups is to:
+  - **Review Progress**: Each team member briefly shares what they have accomplished since the last standup.
+  - **Identify Blockers**: Any obstacles or challenges that may impede progress are identified, allowing the team to collaborate on solutions.
+  - **Plan Tasks**: The team discusses the tasks for the upcoming week, ensuring everyone knows their responsibilities and the overall plan for the sprint.
   
-  Standups are typically short and focused, lasting around 15 minutes, and are attended by all team members to ensure clear communication and alignment.
+Standups are essential for maintaining clear communication and ensuring that the team remains aligned with the sprint's objectives.
 
 ***
 
