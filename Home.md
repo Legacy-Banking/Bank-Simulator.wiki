@@ -4,8 +4,9 @@
 2. [Team Members](#team-members)
 3. [Coding Practices](#coding-practices)
 4. [Tools and Technologies](#tools-and-technologies)
-5. [Development Workflow](#development-workflow)
-6. [Branching Strategy](#branching-strategy)
+5. [Decision Makings](#decision-makings)
+6. [Development Workflow](#development-workflow)
+7. [Branching Strategy](#branching-strategy)
 
 ---
 
