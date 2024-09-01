@@ -4,7 +4,7 @@
 2. [Team Members](#team-members)
 3. [Coding Practices](#coding-practices)
 4. [Tools and Technologies](#tools-and-technologies)
-5. [Decision Makings](#decision-makings)
+5. [Decision Making](#decision-makings)
 6. [Development Workflow](#development-workflow)
 7. [Branching Strategy](#branching-strategy)
 
@@ -122,9 +122,10 @@ All code changes are reviewed through GitHub pull requests. At least one team me
 
 ---
 
-## Decision Makings
+## Decision Making
 
 ---
+
 ## Development Workflow
 
 ### Sprint Duration
