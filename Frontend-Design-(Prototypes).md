@@ -1,4 +1,5 @@
 # Main Website
+The following page is a compilation of the designs located on the team [Figma page](https://www.figma.com/design/tLgStoL4TO9wtZyUiRh9XG/Prototyping-LearntoBank?node-id=240-683&t=eNW2AMIbnksY5cfi-1).
 ### `Home Page`
 ![image](https://github.com/user-attachments/assets/8a2cfa4b-abed-43d7-9e97-cee117a96ea4)
 - Simple Top Navigation Bar 
