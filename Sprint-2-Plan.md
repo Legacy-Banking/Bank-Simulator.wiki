@@ -24,50 +24,59 @@ During the Sprint 2 planning meeting, the team discussed the following key tasks
 
 ## Action Items
 
-The following tasks were assigned to specific team members, with clear deadlines to ensure timely completion:
+The following tasks were assigned to specific team members, with clear deadlines and workload estimations using the T-shirt sizing system:
 
 1. **Backlog from Sprint 1**:
    - **User Stories and Do-Be-Feel List**:
      - **Assigned to**: Sam
      - **Due by**: 23/08/2024
      - **Description**: Sam will finalize the user stories and Do-Be-Feel list, which are essential for understanding user needs and guiding the project’s direction.
+     - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
    - **Refactor GitHub Wiki Navigation**:
      - **Assigned to**: Sam
      - **Due by**: 23/08/2024
      - **Description**: Sam will update the navigation of the project wiki by editing the sidebars, ensuring a clear and organized structure that makes information more accessible.
+     - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 2. **Tags for Sprint Iteration and User Stories**:
    - **Assigned to**: Aidan
    - **Due by**: 23/08/2024
    - **Description**: Aidan will add tags to the Kanban board, associating tasks with their relevant sprint iterations and user stories to improve organization and tracking.
+   - **Workload Estimation**: **Small (S)** – Estimated **1-3 hours**.
 
 3. **Landing Page**:
    - **Assigned to**: Aidan
    - **Due by**: 23/08/2024
    - **Description**: Aidan is responsible for designing and developing the landing page, which will serve as the first point of interaction for users. This page must be visually appealing, easy to navigate, and effectively communicate the purpose of the banking application.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 4. **Auth Pages**:
    - **Assigned to**: Fredrick
    - **Due by**: 23/08/2024
    - **Description**: Fredrick will design and implement the authentication pages, including login and registration. These pages must be secure, user-friendly, and integrated with the backend authentication system to ensure seamless user access.
+   - **Workload Estimation**: **Large (L)** – Estimated **9-16 hours**.
 
 5. **Dashboard**:
    - **Assigned to**: Khye
    - **Due by**: 23/08/2024
    - **Description**: Khye will develop the dashboard, which is the central hub for users to access their banking information and perform key tasks. The dashboard must be intuitive, displaying relevant information clearly and providing easy access to essential features.
+   - **Workload Estimation**: **Large (L)** – Estimated **9-16 hours**.
 
 6. **Inbox**:
    - **Assigned to**: Sam
    - **Due by**: 23/08/2024
    - **Description**: Sam is tasked with creating the inbox feature, where users can view messages, notifications, and updates. The inbox should be organized and easy to navigate, ensuring that users can quickly find and respond to important communications.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 7. **Backend Database Setup**:
    - **Assigned to**: Saite
    - **Due by**: 23/08/2024
    - **Description**: Saite will set up the backend database, ensuring it is configured to support the features being developed in the frontend. This includes setting up the necessary data structures, ensuring data security, and preparing the backend for smooth integration with the UI.
+   - **Workload Estimation**: **Large (L)** – Estimated **9-16 hours**.
 
 8. **UI Pages: Transaction History, Transfer Funds, Pay Anyone, BPAY, View Bills**:
    - **Assigned to**: To be determined in the following meeting based on who completes their initial action items.
    - **Due by**: To be determined.
-   - **Description**: These additional UI pages will be assigned in the next meeting based on the progress made by the team members on their current tasks. These pages are essential for the core functionality of the
+   - **Description**: These additional UI pages will be assigned in the next meeting based on the progress made by the team members on their current tasks. These pages are essential for the core functionality of the banking application, allowing users to perform transactions and manage their bills.
+   - **Workload Estimation**: **To be determined.**
