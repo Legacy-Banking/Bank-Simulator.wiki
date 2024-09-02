@@ -172,6 +172,22 @@ By combining the Sprint Review and Retrospective, the team not only assesses the
   
 Standups are essential for maintaining clear communication and ensuring that the team remains aligned with the sprint's objectives.
 
+### Workload Estimation
+
+To ensure accurate and effective planning, our team employs a **T-shirt sizing** strategy for workload estimation. This approach helps us determine the effort required for each task by categorizing them into relative sizes, which correspond to a range of hours.
+
+- **T-Shirt Sizes**:
+  - **Small (S)**: Tasks estimated to take **1-3 hours**. These are typically straightforward tasks with minimal complexity.
+  - **Medium (M)**: Tasks estimated to take **4-8 hours**. These involve moderate complexity, requiring more time and potentially some collaboration with other team members.
+  - **Large (L)**: Tasks estimated to take **9-16 hours**. These are more complex tasks that may require significant effort, coordination with multiple team members, and a thorough understanding of the project requirements.
+  - **Extra Large (XL)**: Tasks estimated to take **17+ hours**. These are highly complex tasks that might span multiple sprints. They often involve a high level of detail, cross-functional collaboration, and could potentially be broken down into smaller tasks.
+
+### Estimation Process
+
+- **Initial Estimation**: During the Sprint Planning Meeting, the team discusses each task in the backlog and assigns a T-shirt size based on the complexity and effort required. 
+- **Consensus Building**: Team members share their insights and expertise to reach a consensus on the size of each task. This collaborative approach ensures that estimates are well-rounded and take into account different perspectives.
+- **Re-estimation**: If a task’s complexity changes during the sprint, it may be re-estimated and re-categorized as needed. This flexibility allows the team to adapt to new information and maintain realistic expectations.
+
 ***
 
 ## Branching Strategy
