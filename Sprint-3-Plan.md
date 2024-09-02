@@ -23,47 +23,55 @@ During the Sprint 3 planning meeting, the team discussed the following key tasks
 
 ## Action Items
 
-The following tasks were assigned to specific team members, with clear deadlines to ensure timely completion:
+The following tasks were assigned to specific team members, with clear deadlines and workload estimations using the T-shirt sizing system:
 
 1. **Connect Frontend Functionalities**:
    - **Assigned to**: Seth
    - **Due by**: 13/09/2024
    - **Description**: Seth will connect the frontend functionalities with the backend, ensuring that all UI components are fully operational and integrated with the underlying systems.
+   - **Workload Estimation**: **Large (L)** – Estimated **9-16 hours**.
 
 2. **Inbox Page**:
    - **Assigned to**: Sam
    - **Due by**: 13/09/2024
    - **Description**: Sam will complete the Inbox page, which allows users to view messages, notifications, and updates. This page will be fully functional and integrated with the backend.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 3. **View Bills Page**:
    - **Assigned to**: Fredrick
    - **Due by**: 13/09/2024
    - **Description**: Fredrick will finalize the View Bills page, where users can manage and view their bills. This page will be connected to the backend to display real-time billing information.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 4. **Page Restructure**:
    - **Assigned to**: Seth
    - **Due by**: 13/09/2024
    - **Description**: Seth will also handle the restructuring of the pages, ensuring a logical and user-friendly navigation structure within the application.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 5. **Payment Transfer Page**:
    - **Assigned to**: Khye Shen
    - **Due by**: 13/09/2024
    - **Description**: Khye will complete the Payment Transfer page, which allows users to transfer funds between accounts. This page will be fully functional and integrated with the backend.
+   - **Workload Estimation**: **Large (L)** – Estimated **9-16 hours**.
 
 6. **About Us Page**:
    - **Assigned to**: Aidan
    - **Due by**: 13/09/2024
    - **Description**: Aidan will design and implement the About Us page, where users can learn more about the application. This page will also include an editable textbox for adding credits, as requested by the client.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 7. **BPAY Page**:
    - **Assigned to**: Unassigned
    - **Due by**: To be determined
    - **Description**: The BPAY page will be developed to allow users to make payments using the BPAY system. This task will be assigned in the next meeting based on team availability.
+   - **Workload Estimation**: **To be determined**.
 
 8. **Card Page**:
    - **Assigned to**: Unassigned
    - **Due by**: To be determined
    - **Description**: The Card page will allow users to view their credit and debit cards, including details like card numbers and CVCs. This page will be connected to the backend for data management. Assignment of this task will be determined in the next meeting.
+   - **Workload Estimation**: **To be determined**.
 
 ## Conclusion
 
