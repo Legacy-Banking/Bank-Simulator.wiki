@@ -7,6 +7,8 @@
 5. [Decision Making](#decision-making)
 6. [Development Workflow](#development-workflow)
 7. [Branching Strategy](#branching-strategy)
+8. [Testing](#testing)
+9. [Deployment](#deployment)
 
 ---
 
@@ -239,5 +241,51 @@ _**Delete the feature branch**_ after it has been merged to keep the repository 
 
 Once all features intended for the release are merged into develop, a final review is conducted before merging develop into main.
 Tag the release on the main branch with a version number.
+
+## Testing
+
+### Test Plan
+
+Our project follows a meticulous and rigorously enforced test plan to ensure high-quality code and functionality throughout the development process. The test plan includes:
+
+- **Comprehensive Coverage**: Every feature, module, and component of the application is covered by tests to ensure that all aspects function as intended. This includes unit tests, integration tests, and end-to-end tests.
+
+- **Proactive Issue Resolution**: Testing is integrated into the development workflow, allowing for early detection and resolution of issues. This proactive approach minimizes the risk of defects reaching production.
+
+- **Types of Testing**:
+  - **Unit Testing**: Each function or component is tested in isolation to verify that it behaves as expected. We use Jest for unit testing in our project.
+  - **Integration Testing**: Testing the interaction between different modules to ensure they work together seamlessly.
+  - **End-to-End Testing**: Simulating real user scenarios to validate that the entire application flows correctly from start to finish.
+
+- **Test Automation**: Automated tests are a critical part of our continuous integration process, running automatically on every push to the repository. This ensures that code changes do not introduce new issues.
+
+- **Test Reporting**: Test results are automatically generated and shared with the team. Any failures are promptly addressed, and issues are tracked in our project management system.
+
+By adhering to this test plan, we aim to deliver a robust and reliable application, with a high level of confidence in its performance and functionality.
+
+---
+
+## Deployment
+
+### Deployment Strategy
+
+Deployment is a seamless process in our project, supported by comprehensive documentation and proactive issue resolution to ensure zero post-deployment issues. Our deployment strategy includes:
+
+- **Continuous Integration and Continuous Deployment (CI/CD)**:
+  - **GitHub Actions**: We utilize GitHub Actions to automate our CI/CD pipelines. Every time code is merged into the main branch, it triggers a series of automated tests and builds. If all tests pass, the application is automatically deployed to the production server.
+  - **Zero Manual Intervention**: The CI/CD pipeline is designed to deploy stable releases from the `main` branch to the production environment without the need for manual intervention. This reduces the risk of human error and speeds up the deployment process.
+
+- **Platform as a Service (PaaS)**:
+  - **Heroku**: We consider using Heroku for deployment due to its ease of use and scalability. Heroku provides a reliable environment to host our application, with built-in support for CI/CD pipelines.
+  - **Alternative PaaS Options**: Depending on the project and client needs, we may also explore other PaaS options to ensure the best fit for our deployment requirements.
+
+- **Documentation**: Detailed deployment documentation is maintained to ensure that the process is transparent and easily replicable. This includes step-by-step guides, environment configurations, and troubleshooting tips.
+
+- **Client Communication**: We actively engage with the client throughout the deployment process to ensure that the deployed application meets their expectations. Any specific deployment requirements or preferences are discussed and implemented as needed.
+
+- **Monitoring and Post-Deployment Support**: After deployment, the application is closely monitored to ensure that it operates smoothly. Any issues that arise are addressed immediately, with the goal of maintaining a stable and reliable production environment.
+
+By implementing this deployment strategy, we ensure that the transition from development to production is smooth and efficient, with minimal disruption to the client and end-users.
+
 
 
