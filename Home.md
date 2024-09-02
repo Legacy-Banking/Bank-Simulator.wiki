@@ -75,7 +75,7 @@ Here's a phased approach to our project timeline:
   - Duration: **Week 9 - Week 12**
   - Activities: Launch the application, collect user feedback, analyze usage patterns, and make iterative improvements based on feedback.
 
----
+
 
 ## Team Members
 
@@ -241,6 +241,8 @@ _**Delete the feature branch**_ after it has been merged to keep the repository 
 
 Once all features intended for the release are merged into develop, a final review is conducted before merging develop into main.
 Tag the release on the main branch with a version number.
+
+---
 
 ## Testing
 
