@@ -25,34 +25,40 @@ During the Sprint 1 planning meeting, the following tasks were identified as cru
 
 ## Action Items
 
-The following tasks were assigned to specific team members, with clear deadlines to ensure timely completion:
+The following tasks were assigned to specific team members, with clear deadlines and workload estimations using the T-shirt sizing system:
 
 1. **Create a Roadmap**:
    - **Assigned to**: Fredrick
    - **Due by**: 12/08/2024
    - **Description**: Fredrick will develop a comprehensive project roadmap, detailing the key milestones, timelines, and expected deliverables. This roadmap will be implemented on the project’s GitHub repository for easy access and reference.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 2. **Draft Prototype of UI**:
    - **Assigned to**: Khye & Aidan
    - **Due by**: 16/08/2024
    - **Description**: Khye and Aidan will collaborate to draft a prototype of the user interface. This prototype will focus on core functionalities, user flow, and the overall user experience, ensuring that it meets the needs of the target audience.
+   - **Workload Estimation**: **Extra Large (XL)** – Estimated **17+ hours**.
 
 3. **Reference UI from Popular Banks**:
    - **Assigned to**: Aidan & Sam
    - **Due by**: 12/08/2024
    - **Description**: Aidan and Sam will conduct research on user interfaces used by popular banking applications. The insights gathered will inform the design of our project’s UI, ensuring it is user-friendly and aligns with industry standards.
+   - **Workload Estimation**: **Small (S)** – Estimated **1-3 hours**.
 
 4. **Creation of Personas and Motivation Models**:
    - **Assigned to**: Sam
    - **Due by**: 12/08/2024
    - **Description**: Sam will create detailed personas and motivation models. These models will help the team understand the needs, behaviors, and goals of the target users, providing valuable insights for the design and development process.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 5. **Creation of System Diagram**:
    - **Assigned to**: Seth
    - **Due by**: 12/08/2024
    - **Description**: Seth will create a comprehensive system diagram that outlines the architecture of the project. This diagram will include the major components, their interactions, and how they fit into the overall system, serving as a blueprint for development.
+   - **Workload Estimation**: **Large (L)** – Estimated **9-16 hours**.
 
 6. **Setup Repository with Supabase**:
    - **Assigned to**: Seth
    - **Due by**: 12/08/2024
    - **Description**: Seth will set up the project repository and integrate Supabase as the backend. This setup is crucial for managing data and ensuring a robust backend structure for the project.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
