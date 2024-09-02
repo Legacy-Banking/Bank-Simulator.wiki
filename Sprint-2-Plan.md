@@ -37,7 +37,7 @@ The following tasks were assigned to specific team members, with clear deadlines
      - **Assigned to**: Sam
      - **Due by**: 23/08/2024
      - **Description**: Sam will update the navigation of the project wiki by editing the sidebars, ensuring a clear and organized structure that makes information more accessible.
-     - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
+     - **Workload Estimation**: **Small (S)** – Estimated **1-3 hours**
 
 2. **Tags for Sprint Iteration and User Stories**:
    - **Assigned to**: Aidan
@@ -49,19 +49,19 @@ The following tasks were assigned to specific team members, with clear deadlines
    - **Assigned to**: Aidan
    - **Due by**: 23/08/2024
    - **Description**: Aidan is responsible for designing and developing the landing page, which will serve as the first point of interaction for users. This page must be visually appealing, easy to navigate, and effectively communicate the purpose of the banking application.
-   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
+   - **Workload Estimation**: **Large (L)** – Estimated **9-16 hours**.
 
 4. **Auth Pages**:
    - **Assigned to**: Fredrick
    - **Due by**: 23/08/2024
    - **Description**: Fredrick will design and implement the authentication pages, including login and registration. These pages must be secure, user-friendly, and integrated with the backend authentication system to ensure seamless user access.
-   - **Workload Estimation**: **Large (L)** – Estimated **9-16 hours**.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 5. **Dashboard**:
    - **Assigned to**: Khye
    - **Due by**: 23/08/2024
    - **Description**: Khye will develop the dashboard, which is the central hub for users to access their banking information and perform key tasks. The dashboard must be intuitive, displaying relevant information clearly and providing easy access to essential features.
-   - **Workload Estimation**: **Large (L)** – Estimated **9-16 hours**.
+   - **Workload Estimation**: **Medium (M)** – Estimated **4-8 hours**.
 
 6. **Inbox**:
    - **Assigned to**: Sam
