@@ -24,6 +24,7 @@
    - Sprint 3 (31-08-2024 - 13-09-2024)
        - [Sprint 3 Plan](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-3-Plan)
        - [Meeting 1‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-01‐09‐2024)
+       - [Meeting 3‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-03‐09‐2024)
 
 - [User Stories](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories)
 - [Frontend Design (Prototypes)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes))
