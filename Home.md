@@ -111,16 +111,32 @@ All code changes are reviewed through GitHub pull requests. At least one team me
 
 ### Development Tools
 
-- **IDE/Editor**: Visual Studio Code
-- **Version Control**: Git and GitHub
-- **Project Management**: GitHub Projects
+- **IDE/Editor: Visual Studio Code**
+  - **Justification**: Visual Studio Code (VS Code) is a widely adopted, lightweight, and highly customizable code editor that supports various extensions and integrations essential for modern web development. For this project, its support for JavaScript, React, and Next.js extensions helps streamline the development workflow, offering features like IntelliSense, Git integration, and debugging tools. Additionally, VS Code's wide user base and strong community support make it an ideal choice for collaboration and ease of use across the team.
+
+- **Version Control: Git and GitHub**
+  - **Justification**: Git is the industry standard for version control, providing a reliable, distributed system to manage source code, track changes, and collaborate on development. GitHub is a popular platform that integrates Git with powerful tools for issue tracking, pull requests, and CI/CD pipelines. For the Banking Simulator project, Git and GitHub allow our team to collaborate effectively, maintain code integrity, and ensure smooth development processes with features like branch protection and detailed code reviews.
+
+- **Project Management: GitHub Projects**
+  - **Justification**: GitHub Projects integrates seamlessly with our version control system, enabling the team to manage tasks, track progress, and collaborate on project planning within the same platform. It supports Kanban boards, task prioritization, and backlog management, which helps us to stay agile and track sprint goals in real-time. Its integration with GitHub issues ensures that tasks are easily linked to code changes, improving visibility and accountability.
 
 ### Technology Stack
 
-- **Frontend**: React, Tailwind, Shadcn, Next.js
-- **Backend**: Supabase
-- **Database**: MongoDB
-- **Testing**: Jest for unit testing
+- **Frontend: React, Tailwind, Shadcn, Next.js**
+  - **React**: React is a widely-used JavaScript library for building user interfaces, particularly single-page applications (SPAs). Its component-based architecture allows for modular development, improving reusability and maintainability. For the Banking Simulator, React is an excellent choice due to its flexibility, ease of integrating state management, and performance optimizations, which are crucial for building a fast, responsive banking application.
+  
+  - **Tailwind CSS**: Tailwind is a utility-first CSS framework that simplifies styling by allowing developers to build complex interfaces using small, reusable classes. For the Banking Simulator, Tailwind offers a highly customizable and efficient way to style the application, ensuring a consistent and modern design while reducing the need for writing custom CSS.
+  
+  - **Shadcn**: Shadcn is useful for implementing a design system by providing pre-configured components, which ensures consistency in design across the application. Its integration into the Banking Simulator accelerates the development process by offering reusable UI components that match the project’s design guidelines.
+  
+  - **Next.js**: Next.js is a popular React framework that offers server-side rendering (SSR), static site generation (SSG), and built-in routing. For the Banking Simulator, Next.js is chosen for its ability to enhance performance and SEO, provide faster page loads, and offer better user experience through its optimized rendering strategies. Its integration with React ensures seamless navigation and API routing.
+
+- **Backend: Supabase**
+  - **Justification**: Supabase is a scalable backend-as-a-service (BaaS) that provides a complete, open-source alternative to Firebase. It includes features such as a real-time Postgres database, authentication, and storage, which are essential for managing user accounts and transactions in the Banking Simulator. The platform’s integration with RESTful APIs and WebSockets ensures secure, real-time communication between the frontend and backend, which is critical for banking applications where data consistency and security are top priorities. Supabase's simplicity in setup and automatic generation of APIs also reduce development time.
+
+- **Testing: Jest for Unit Testing**
+  - **Justification**: Jest is a popular JavaScript testing framework known for its ease of use, fast performance, and comprehensive testing capabilities. Its integration with React makes it the perfect tool for unit testing the components of the Banking Simulator, ensuring that each feature works as expected before deployment. Jest's ability to handle mocking, coverage reports, and its robust community support provides confidence in maintaining a reliable and bug-free codebase.
+
 
 ---
 
