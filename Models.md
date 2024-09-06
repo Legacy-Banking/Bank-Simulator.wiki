@@ -28,5 +28,10 @@ The following page is a compilation of the models located on the team [Figma pag
 | :-------------: | :-------------: | :-------------: | :-------------: |
 | User | Learn Online Banking | Simple | Confident |
 | -  | Transfer | Straightforward | Easy to use |
+| -  | View Bills | Straightforward | Easy to use |
+| -  | View Transactions | Straightforward | Easy to use |
+| -  | Create Account | Straightforward | Easy to use |
+| Admin  | Modify Transactions | Organised | Easy to use |
+| -  | Delete Accounts | Straightforward | Easy to use |
 
 
