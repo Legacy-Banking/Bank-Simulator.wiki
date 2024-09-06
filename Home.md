@@ -229,11 +229,9 @@ Examples of types include:
 
 - `feat`: New feature
 - `fix`: Bug fix
-- `docs`: Documentation changes
-- `style`: Code style changes (e.g., formatting, missing semicolons)
 - `refactor`: Code refactoring without adding new features or fixing bugs
 - `test`: Adding or updating tests
-- `chore`: Maintenance tasks (e.g., build process, tooling)
+- `chore`: Maintenance tasks (e.g., build process, tooling, code clean up, document code)
 
 **4. Pull Requests (PRs):**
 
