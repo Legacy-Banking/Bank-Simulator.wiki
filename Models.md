@@ -24,5 +24,8 @@ The following page is a compilation of the models located on the team [Figma pag
 ![image](https://github.com/user-attachments/assets/5658ecc7-5547-4e77-9f94-c97deb7265a3)
 
 ### Do-Be-Feel List
-![image](https://github.com/user-attachments/assets/e18caa3d-32fd-4c9d-86e0-837eca6c856c)
+| As a:  | Do | Be | Feel |
+| :-------------: | :-------------: | :-------------: | :-------------: |                                                                     | User  | Learn Online Banking | Simple | Confident |
+| -  | Transfer | Straightforward | Easy to use |
+
 
