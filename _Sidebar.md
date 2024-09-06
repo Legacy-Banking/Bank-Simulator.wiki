@@ -3,7 +3,7 @@
    - [Domain Class Diagram (Old Website)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Domain-Class-Diagram-Old-Website)
    - [Persona (User)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Persona-User)
    - [Persona (Admin)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Persona-Admin)
-   - [Motivational Model](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Motivational-Moddel)
+   - [Motivational Model](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Motivational-Model)
    - [System Model](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#System-Model)
    - [Do-Be-Feel List](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Do-Be-Feel-List)
 - Meetings
