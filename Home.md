@@ -219,7 +219,7 @@ Commit messages should be clear and descriptive, following this structure:
 
 ```console
 
-[Type] Short description of the commit
+[Type] #[Kanban Card Number] Short description of the commit
 
 * Detailed description of what was changed.
 * Reference to any relevant issues or pull requests.
