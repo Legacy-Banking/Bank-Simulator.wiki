@@ -18,7 +18,7 @@ The following page is a compilation of the models located on the team [Figma pag
 ![Admin](https://github.com/user-attachments/assets/9653c231-4f6b-4af7-beaa-d73c1ad37b22)
 
 ### Motivational Model
-![image](https://github.com/user-attachments/assets/74878fc6-e2b5-45d4-94e7-514d021f0411)
+![image](https://github.com/user-attachments/assets/6fb7b443-6fb4-4f18-9fc0-99b1b321f052)
 
 ### System Model
 ![image](https://github.com/user-attachments/assets/5658ecc7-5547-4e77-9f94-c97deb7265a3)
