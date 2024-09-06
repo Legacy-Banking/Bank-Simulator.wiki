@@ -25,7 +25,8 @@ The following page is a compilation of the models located on the team [Figma pag
 
 ### Do-Be-Feel List
 | As a:  | Do | Be | Feel |
-| :-------------: | :-------------: | :-------------: | :-------------: |                                                                     | User | Learn Online Banking | Simple | Confident |
+| :-------------: | :-------------: | :-------------: | :-------------: |
+| User | Learn Online Banking | Simple | Confident |
 | -  | Transfer | Straightforward | Easy to use |
 
 
