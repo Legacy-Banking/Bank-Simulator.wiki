@@ -245,7 +245,7 @@ Examples of types include:
 
 - `feat`: New feature
 - `fix`: Bug fix
-- `style`: Code style changes (e.g., formatting, missing semicolons)
+- `style`: Code style changes (e.g., formatting, missing semicolons, ui styling)
 - `refactor`: Code refactoring without adding new features or fixing bugs
 - `test`: Adding or updating tests
 - `chore`: Maintenance tasks (e.g., build process, tooling, code clean up, document code)
