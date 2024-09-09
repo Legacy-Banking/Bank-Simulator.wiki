@@ -12,7 +12,9 @@ The following page is a compilation of the designs located on the team [Figma pa
 ### `Signup Page`
 ![image](https://github.com/user-attachments/assets/b1469b9c-f088-4413-a893-75e873856d0f)
 - Users can choose to enter their email (optional)
-
+### `About Us Page`
+![image](https://github.com/user-attachments/assets/e4ac27bb-f4ba-4962-9895-1ba2fc30f988)
+- Brief overview of the main purpose of the website
 ### `Dashboard Page`
 ![image](https://github.com/user-attachments/assets/1801dcdd-234d-47e7-8369-4d9a9b97f86e)
 - There will be two Default Accounts when an account is created
