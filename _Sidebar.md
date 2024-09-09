@@ -26,6 +26,7 @@
        - [Meeting 01‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-01‐09‐2024)
        - [Meeting 03‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-03‐09‐2024)
        - [Meeting 06‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-06‐09‐2024)
+       - [Meeting 09‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-09‐09‐2024)
 
 - [User Stories](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories)
 - [Frontend Design (Prototypes)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes))
