@@ -31,6 +31,7 @@
        - [Sprint 3 Retrospective](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-3-Retrospective)
    - Sprint 4 (13-09-2024 - 20-09-2024)
        - [Sprint 4 Plan](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-4-Plan)
+       - [Meeting 16‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-16‐09‐2024)
        - [Meeting 18‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-18‐09‐2024)
        - [Sprint 4 Retrospective](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-4-Retrospective)
 
