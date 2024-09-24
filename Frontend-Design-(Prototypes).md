@@ -51,6 +51,9 @@ The following page is a compilation of the designs located on the team [Figma pa
 - Users check their upcoming, pending, paid and overdue bills
 - Users can view more information about each bill by click on it
 - Users are able to view the Biller's icon (grey circle beside biller name)
+### `Bills Invoice Section`
+- Users are able to view the bill invoice slip corresponding to the bills assigned to them 
+- Important features of the bill invoice: Biller Name, Invoice Number, Reference Number, Total Amount due 
 ### `Inbox Page`
 ![image](https://github.com/user-attachments/assets/3277dea4-dfdf-42f7-b419-5c299bbb34e5)
 - When a new payment has been received or billed, it will notify the user and be placed in the inbox
