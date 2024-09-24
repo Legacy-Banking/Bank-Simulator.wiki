@@ -52,6 +52,7 @@ The following page is a compilation of the designs located on the team [Figma pa
 - Users can view more information about each bill by click on it
 - Users are able to view the Biller's icon (grey circle beside biller name)
 ### `Bills Invoice Section`
+<img width="447" alt="Screenshot 2024-09-24 at 3 28 06 PM" src="https://github.com/user-attachments/assets/6ba8b71b-d8bb-4f8a-90e9-2e7034ef6ad8">
 - Users are able to view the bill invoice slip corresponding to the bills assigned to them 
 - Important features of the bill invoice: Biller Name, Invoice Number, Reference Number, Total Amount due 
 ### `Inbox Page`
