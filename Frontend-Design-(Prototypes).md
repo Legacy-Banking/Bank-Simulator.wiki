@@ -54,7 +54,7 @@ The following page is a compilation of the designs located on the team [Figma pa
 ### `Bills Invoice Section`
 ![image](https://github.com/user-attachments/assets/4740f194-98f3-4f5c-bba4-8aef80826506)
 - Users are able to view the bill invoice slip corresponding to the bills assigned to them 
-- Important features of the bill invoice: Biller Name, Invoice Number, Reference Number, Total Amount due 
+- Important details of the bill invoice: Biller Name, Invoice Number, Reference Number, Total Amount due 
 ### `Inbox Page`
 ![image](https://github.com/user-attachments/assets/3277dea4-dfdf-42f7-b419-5c299bbb34e5)
 - When a new payment has been received or billed, it will notify the user and be placed in the inbox
