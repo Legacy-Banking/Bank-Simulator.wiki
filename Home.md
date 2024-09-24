@@ -305,7 +305,6 @@ By adhering to this test plan, we aim to deliver a robust and reliable applicati
 Deployment is a seamless process in our project, supported by comprehensive documentation and proactive issue resolution to ensure zero post-deployment issues. Our deployment strategy includes:
 
 - **Continuous Integration and Continuous Deployment (CI/CD)**:
-  - **GitHub Actions**: We utilize GitHub Actions to automate our CI/CD pipelines. Every time code is merged into the main branch, it triggers a series of automated tests and builds. If all tests pass, the application is automatically deployed to the production server.
   - **Zero Manual Intervention**: The CI/CD pipeline is designed to deploy stable releases from the `main` branch to the production environment without the need for manual intervention. This reduces the risk of human error and speeds up the deployment process.
 
 - **Platform as a Service (PaaS)**:
