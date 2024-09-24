@@ -309,7 +309,7 @@ Deployment is a seamless process in our project, supported by comprehensive docu
   - **Zero Manual Intervention**: The CI/CD pipeline is designed to deploy stable releases from the `main` branch to the production environment without the need for manual intervention. This reduces the risk of human error and speeds up the deployment process.
 
 - **Platform as a Service (PaaS)**:
-  - **Heroku**: We consider using Heroku for deployment due to its ease of use and scalability. Heroku provides a reliable environment to host our application, with built-in support for CI/CD pipelines.
+  - **Vercel**: We are using Vercel for deployment due to its seamless integration with GitHub, automatic scaling, and fast edge network performance. Vercel also provides built-in support for CI/CD pipelines, which ensures a smooth deployment process from development to production.
   - **Alternative PaaS Options**: Depending on the project and client needs, we may also explore other PaaS options to ensure the best fit for our deployment requirements.
 
 - **Documentation**: Detailed deployment documentation is maintained to ensure that the process is transparent and easily replicable. This includes step-by-step guides, environment configurations, and troubleshooting tips.
