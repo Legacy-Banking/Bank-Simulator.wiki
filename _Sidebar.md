@@ -52,6 +52,7 @@
        - [Pay Anyone Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Pay-Anyone-Page)
        - [BPAY Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#BPAY-Page)
        - [View Bills Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#View-Bills-Page)
+       - [Bill Invoice Section](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Bills-Invoice-Section)
        - [Inbox Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Inbox-Page)
   - [Admin System](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-System)
        - [Admin Dashboard](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-Dashboard)
