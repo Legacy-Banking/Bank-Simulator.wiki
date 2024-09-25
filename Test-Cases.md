@@ -22,7 +22,8 @@
 | Root navbar link (About Us) | Unit  | Automated  | Verify that the link for the about us page (About Us) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02b |
 | Root navbar link (Resources) | Unit  | Automated  | Verify that the link for the resources page (Resources) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02c |
 | Root navbar link (Log in) | Unit  | Automated  | Verify that the link for the Login page (Log in) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02d |
-
+| Login form submission with valid credentials | Integration | Automated  | Verify that the login form submits successfully with valid credentials | The user owns an account that is registered in the database | The user provides correct credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.01a |
+| Login form submission with invalid credentials | Integration | Automated  | Verify that the login form submits successfully with valid credentials | The user owns an account that is registered in the database | The user provides incorrect credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.01b |
 
 
 
