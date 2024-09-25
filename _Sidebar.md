@@ -40,7 +40,7 @@
        - [Meeting 23‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-23‐09‐2024)
 
 - [User Stories](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories)
-- [Test Cases] (https://github.com/Legacy-Banking/Bank-Simulator/wiki/Test-Cases)
+- [Test Cases](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Test-Cases)
 - [Frontend Design (Prototypes)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes))
   - [Main Website](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Main-Website)
        - [Home Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Home-Page)
