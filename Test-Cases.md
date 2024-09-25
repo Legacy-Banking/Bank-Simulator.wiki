@@ -22,8 +22,12 @@
 | Root navbar link (About Us) | Unit  | Automated  | Verify that the link for the about us page (About Us) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02b |
 | Root navbar link (Resources) | Unit  | Automated  | Verify that the link for the resources page (Resources) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02c |
 | Root navbar link (Log in) | Unit  | Automated  | Verify that the link for the Login page (Log in) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02d |
-| Login form submission with valid credentials | Integration | Automated  | Verify that the login form submits successfully with valid credentials | The user owns an account that is registered in the database | The user provides correct credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.01a |
-| Login form submission with invalid credentials | Integration | Automated  | Verify that the login form submits successfully with valid credentials | The user owns an account that is registered in the database | The user provides incorrect credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.01b |
+| Login form submission with valid credentials | Integration | Automated | Verify that the login form is submitted successfully with valid credentials | The user owns an account that is registered in the database | The user provides correct credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.01a |
+| Login form submission with invalid credentials | Integration | Automated | Verify that the login form is submitted unsuccessfully with invalid credentials | The user owns an account that is registered in the database | The user provides incorrect credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.01b |
+| Rendering error message on invalid login | Unit | Automated | Verify that an error message is displayed  | The user owns an account that is registered in the database | The user provides incorrect credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.02 |
+| Login button loading state | Unit | Automated | Verify that the "Login" button displays the "Signing In..." pending state when the form is being submitted  | The user owns an account that is registered in the database | The user   | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.03 |
+| Login page link (Sign Up) | Unit | Automated | Verify that the "Sign Up" button redirects the user to the sign-up page | Render the login component and simulate a click event on the "Sign Up" link | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.04 |
+
 
 
 
