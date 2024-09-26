@@ -55,6 +55,7 @@
        - [View Bills Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#View-Bills-Page)
        - [Bill Invoice Section](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Bills-Invoice-Section)
        - [Inbox Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Inbox-Page)
+       - [Inbox Message](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Inbox-Message)
   - [Admin System](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-System)
        - [Admin Dashboard](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-Dashboard)
        - [Default Presets](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Default-Presets)
