@@ -314,8 +314,6 @@ Deployment is a seamless process in our project, supported by comprehensive docu
   - **Vercel**: We are using Vercel for deployment due to its seamless integration with GitHub, automatic scaling, and fast edge network performance. Vercel also provides built-in support for CI/CD pipelines, which ensures a smooth deployment process from development to production.
   - **Alternative PaaS Options**: Depending on the project and client needs, we may also explore other PaaS options to ensure the best fit for our deployment requirements.
 
-- **Documentation**: Detailed deployment documentation is maintained to ensure that the process is transparent and easily replicable. This includes step-by-step guides, environment configurations, and troubleshooting tips.
-
 - **Client Communication**: We actively engage with the client throughout the deployment process to ensure that the deployed application meets their expectations. Any specific deployment requirements or preferences are discussed and implemented as needed.
 
 - **Monitoring and Post-Deployment Support**: After deployment, the application is closely monitored to ensure that it operates smoothly. Any issues that arise are addressed immediately, with the goal of maintaining a stable and reliable production environment.
