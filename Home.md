@@ -291,11 +291,9 @@ Our banking simulator project is committed to maintaining good code quality thro
   - **Unit Testing**: With Jest as our framework, each individual component, function, and module is tested in isolation to verify that it produces the expected results.
   - **Integration Testing**: These tests verify that modules and components work together smoothly. We use Jest's mocking and snapshot capabilities to simulate real interactions between different parts of the application.
 
-- **Babel Integration**: Babel is used to transpile the codebase, ensuring our test environment is aligned with modern JavaScript features. This allows us to write tests in the latest JavaScript syntax while maintaining compatibility.
+- **Babel Integration**: We use Babel because our entire codebase is written in TypeScript. Babel allows us to transpile TypeScript into JavaScript efficiently, ensuring our testing environment is compatible with the latest ECMAScript features. This ensures that our Jest tests can be written and executed with modern JavaScript features while maintaining TypeScript support.
 
 - **Test Automation**: Tests are automated using Jest and are run continuously in our CI/CD pipeline. Each time code is pushed to the repository, these tests are triggered, ensuring that new changes do not introduce regressions or defects into the existing system.
-
-- **Test Reporting and Tracking**: Detailed reports on test outcomes are generated automatically and shared with the team. Any failed test is immediately investigated, and issues are logged in our project management system for tracking and resolution.
 
 For more details on the test cases, please visit the [Test Cases](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Test-Cases) page.
 
