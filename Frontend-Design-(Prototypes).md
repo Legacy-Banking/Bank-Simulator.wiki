@@ -81,13 +81,25 @@ The following page is a compilation of the designs located on the team [Figma pa
     deleted (Default is set to 2 accounts; personal and savings)
   - Transaction: You can edit, add, delete default transactions that all accounts have when an account is created
   - Billers: You can edit, add, delete default billers that are saved to all accounts
+### `Admin Bills Page`
+![image](https://github.com/user-attachments/assets/4a208f91-4fc6-49a8-a578-d85b940474f6)
+- Admin will be first landed on this bills page where it shows the billers name 
+- Admin can either delete the bill, assign or unassign a user
+### `Bills Details`
+![image](https://github.com/user-attachments/assets/1a8b7566-c538-4be0-920c-dba24c2a03ef)
+- Admin can click into each of the billers to view its bill details 
+- This includes the users that have been assigned to that specific bill, showing their payment status 
 ### `Create Bills`
-![image](https://github.com/user-attachments/assets/51c88279-6733-4abd-96f0-033b96441ac0)
+![image](https://github.com/user-attachments/assets/57af4d1a-dd56-494a-b392-c56b461ef836)
 - Create a bill by assigning it to a biller account and fill in the bill details
 - After that, a new page will be prompted where admin can assign bills to selected or all accounts
 ### `Assign Bills`
-![image](https://github.com/user-attachments/assets/0963c643-bbf7-4cf0-9131-0d45c4985bd8)
+![image](https://github.com/user-attachments/assets/b6be0894-ff05-4d5a-bdb8-30d423964a65)
 - Click on the check boxes on the right to select accounts that you want to assign bills for
+- Admin can search for specific accounts with the search bar
+### `Unassign Bills`
+![image](https://github.com/user-attachments/assets/df611cb2-ba65-4b3c-a3da-d4a646740205)
+- Click on the check boxes on the right to select accounts that you want to unassign bills for
 - Admin can search for specific accounts with the search bar
 ### `Additional Funds`
 ![image](https://github.com/user-attachments/assets/aea9abbf-c319-4d06-838a-3301faa19e6d)
