@@ -60,6 +60,10 @@ The following page is a compilation of the designs located on the team [Figma pa
 - When a new payment has been received or billed, it will notify the user and be placed in the inbox
 - Read messages are grey and unread are highlighted white
 - Users can get more information by clicking on the corresponding message
+### `Inbox Message`
+![image](https://github.com/user-attachments/assets/829eef72-b33a-42e2-a45f-ddee5a2b0205)
+- Users can click onto one of the inbox messages to view its message information 
+- Message includes the bill information status 
 # Admin System
 ### `Admin Dashboard`
 ![image](https://github.com/user-attachments/assets/6a043caf-a563-4a77-99e3-1aa1c1015e07)
