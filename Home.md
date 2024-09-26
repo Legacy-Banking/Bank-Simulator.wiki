@@ -279,22 +279,25 @@ Tag the release on the main branch with a version number.
 
 ### Test Plan
 
-Our project follows a meticulous and rigorously enforced test plan to ensure high-quality code and functionality throughout the development process. The test plan includes:
+Our banking simulator project is committed to maintaining good code quality through a testing strategy. This plan encompasses various testing techniques and tools to ensure every feature is functioning correctly and efficiently.
 
-- **Comprehensive Coverage**: Every feature, module, and component of the application is covered by tests to ensure that all aspects function as intended. This includes unit tests, integration tests, and end-to-end tests.
+- **Comprehensive Test Coverage**: Every component, feature, and user interaction is tested to guarantee functionality as expected. This includes unit tests and integration tests, covering the application from its smallest unit to its broader interactions.
 
-- **Proactive Issue Resolution**: Testing is integrated into the development workflow, allowing for early detection and resolution of issues. This proactive approach minimizes the risk of defects reaching production.
+- **Proactive Issue Resolution**: Testing is integrated into our development pipeline from the start. This early detection and resolution approach prevents defects from reaching production, improving the stability and reliability of our releases.
 
-- **Types of Testing**:
-  - **Unit Testing**: Each function or component is tested in isolation to verify that it behaves as expected. We use Jest for unit testing in our project.
-  - **Integration Testing**: Testing the interaction between different modules to ensure they work together seamlessly.
-  - **End-to-End Testing**: Simulating real user scenarios to validate that the entire application flows correctly from start to finish.
+- **Peer Testing**: Members of the team will perform peer testing by attempting to test and "break" the application in various ways. This collaborative approach encourages different perspectives, helps uncover edge cases, and ensures a more robust and secure product. Each team member is responsible for identifying potential weaknesses or bugs in code written by their peers.
 
-- **Test Automation**: Automated tests are a critical part of our continuous integration process, running automatically on every push to the repository. This ensures that code changes do not introduce new issues.
+- **Testing Types**:
+  - **Unit Testing**: With Jest as our framework, each individual component, function, and module is tested in isolation to verify that it produces the expected results.
+  - **Integration Testing**: These tests verify that modules and components work together smoothly. We use Jest's mocking and snapshot capabilities to simulate real interactions between different parts of the application.
 
-- **Test Reporting**: Test results are automatically generated and shared with the team. Any failures are promptly addressed, and issues are tracked in our project management system.
+- **Babel Integration**: Babel is used to transpile the codebase, ensuring our test environment is aligned with modern JavaScript features. This allows us to write tests in the latest JavaScript syntax while maintaining compatibility.
 
-By adhering to this test plan, we aim to deliver a robust and reliable application, with a high level of confidence in its performance and functionality.
+- **Test Automation**: Tests are automated using Jest and are run continuously in our CI/CD pipeline. Each time code is pushed to the repository, these tests are triggered, ensuring that new changes do not introduce regressions or defects into the existing system.
+
+- **Test Reporting and Tracking**: Detailed reports on test outcomes are generated automatically and shared with the team. Any failed test is immediately investigated, and issues are logged in our project management system for tracking and resolution.
+
+For more details on the test cases, please visit the [Test Cases](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Test-Cases) page.
 
 ---
 
