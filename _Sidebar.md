@@ -59,8 +59,11 @@
   - [Admin System](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-System)
        - [Admin Dashboard](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-Dashboard)
        - [Default Presets](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Default-Presets)
+       - [Admin Bills Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-Bills-Page)
+       - [Bills Details](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Bills-Details)
        - [Create Bills](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Create-Bills)
        - [Assign Bills](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Assign-Bills)
+       - [Unassign Bills](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Unassign-Bills)
        - [Additional Funds](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Additional-Funds)
 
 
