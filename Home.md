@@ -59,21 +59,23 @@ The Banking Simulator offers a comprehensive set of features designed to simulat
 
 Here's a phased approach to our project timeline:
 
-- **Phase 1: Research and Gather User Requirements**  
-  - Duration: **Week 1 - Week 3**
-  - Activities: Conduct user research, identify user needs and preferences, and gather requirements for the application.
+- **Phase 1: Research, Gather User Requirements, and Prototyping**  
+  - Duration: **Week 1 - Week 3**  
+  - Activities: Conduct user research, identify user needs and preferences, gather requirements for the application, and create diagrams and prototypes for the banking simulator site.
 
 - **Phase 2: Develop Core Features**  
-  - Duration: **Week 4 - Week 6**
-  - Activities: Implement login/signup functionality, account management features, and establish the basic framework for the application.
+  - Duration: **Week 4 - Week 8**  
+  - Activities: Implement authentication pages (login, logout), main bank simulator features, landing page, and other essential features for the application.  
+  - Week 8: Test core features and perform a test deployment to gather feedback from users and clients.
 
-- **Phase 3: Implement Tutorial Modules and User Testing**  
-  - Duration: **Week 7 - Week 8**
-  - Activities: Develop interactive tutorials, conduct user testing sessions to gather feedback, and make necessary improvements.
+- **Phase 3: Develop Admin Features**  
+  - Duration: **Week 9 - Week 10**  
+  - Activities: Develop the admin dashboard, features for creating and assigning bills, and setting up default presets for the bank.
 
-- **Phase 4: Launch and Gather User Feedback**  
-  - Duration: **Week 9 - Week 12**
-  - Activities: Launch the application, collect user feedback, analyze usage patterns, and make iterative improvements based on feedback.
+- **Phase 4: Additional Testing and Final Deployment**  
+  - Duration: **Week 11 - Week 12**  
+  - Week 11: Test additional features and deploy based on feedback.
+  - Week 12: Make final improvements and proceed with the final deployment.
 
 
 
@@ -132,7 +134,7 @@ All code changes are reviewed through GitHub pull requests. At least one team me
   - **Next.js**: Next.js is a popular React framework that offers server-side rendering (SSR), static site generation (SSG), and built-in routing. For the Banking Simulator, Next.js is chosen for its ability to enhance performance and SEO, provide faster page loads, and offer better user experience through its optimized rendering strategies. Its integration with React ensures seamless navigation and API routing.
 
 - **Backend: Supabase**
-  - **Justification**: Supabase is a scalable backend-as-a-service (BaaS) that provides a complete, open-source alternative to Firebase. It includes features such as a real-time Postgres database, authentication, and storage, which are essential for managing user accounts and transactions in the Banking Simulator. The platform’s integration with RESTful APIs and WebSockets ensures secure, real-time communication between the frontend and backend, which is critical for banking applications where data consistency and security are top priorities. Supabase's simplicity in setup and automatic generation of APIs also reduce development time.
+  - **Justification**: Supabase is a scalable backend-as-a-service (BaaS) that provides a complete, open-source alternative to Firebase. It includes features such as a real-time Postgres database, authentication, and storage, which are essential for managing user accounts and transactions in the Banking Simulator. Supabase's simplicity in setup and automatic generation of APIs also reduce development time.
 
 - **Testing: Jest for Unit Testing**
   - **Justification**: Jest is a popular JavaScript testing framework known for its ease of use, fast performance, and comprehensive testing capabilities. Its integration with React makes it the perfect tool for unit testing the components of the Banking Simulator, ensuring that each feature works as expected before deployment. Jest's ability to handle mocking, coverage reports, and its robust community support provides confidence in maintaining a reliable and bug-free codebase.
