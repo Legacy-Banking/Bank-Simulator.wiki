@@ -38,6 +38,7 @@
    - Sprint 5 (21-09-2024 - 04-10-2024)
        - [Sprint 5 Plan](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-5-Plan)
        - [Meeting 23‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-23‐09‐2024)
+       - [Meeting 29‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-29‐09‐2024)
 
 - [User Stories](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories)
 - [Test Cases](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Test-Cases)
