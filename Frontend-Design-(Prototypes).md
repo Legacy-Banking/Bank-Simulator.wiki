@@ -102,7 +102,5 @@ The following page is a compilation of the designs located on the team [Figma pa
 - Click on the check boxes on the right to select accounts that you want to unassign bills for
 - Admin can search for specific accounts with the search bar
 ### `Additional Funds`
-![image](https://github.com/user-attachments/assets/aea9abbf-c319-4d06-838a-3301faa19e6d)
-- Admin can give students money by select their account from the drop-down menu and fill in the details.
-- In the drop-down menu, you can select multiple accounts to transfer to
-
+![image](https://github.com/user-attachments/assets/01f7a433-3851-4dbd-9578-8eea7ba8fe84)
+- In the Admin Dashboard, Admin can give students money by selecting their account by opening the user sheet which has multiple accounts to transfer money
