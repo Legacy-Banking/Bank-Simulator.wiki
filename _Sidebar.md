@@ -6,6 +6,7 @@
    - [Motivational Model](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Motivational-Model)
    - [System Model](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#System-Model)
    - [Do-Be-Feel List](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Do-Be-Feel-List)
+   - [Database Diagram](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Database-Diagram)
 - Meetings
    - Sprint 1 (09-08-2024 - 16-08-2024)
        - [Sprint 1 Plan](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-1-Plan)
