@@ -68,6 +68,9 @@ The following page is a compilation of the designs located on the team [Figma pa
 
 - Users can click onto one of the inbox messages to view its message information 
 - Message includes the bill information status, option to either view the bill or pay it directly 
+### `Cards`
+<img width="1440" alt="Screenshot 2024-10-22 at 8 49 20 PM" src="https://github.com/user-attachments/assets/ff897817-1876-4b66-86e3-2bf69ffa2d7c">
+
 # Admin System
 ### `Admin Dashboard`
 ![image](https://github.com/user-attachments/assets/6a043caf-a563-4a77-99e3-1aa1c1015e07)
@@ -108,3 +111,5 @@ The following page is a compilation of the designs located on the team [Figma pa
 ### `Additional Funds`
 ![image](https://github.com/user-attachments/assets/01f7a433-3851-4dbd-9578-8eea7ba8fe84)
 - In the Admin Dashboard, Admin can give students money by selecting their account by opening the user sheet which has multiple accounts to transfer money
+### `Content Management`
+<img width="1439" alt="Screenshot 2024-10-22 at 8 50 14 PM" src="https://github.com/user-attachments/assets/1a550b33-a618-4f08-83f4-72d1029898f5">
