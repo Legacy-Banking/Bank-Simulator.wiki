@@ -17,7 +17,8 @@ The following page is a compilation of the designs located on the team [Figma pa
 ![image](https://github.com/user-attachments/assets/e4ac27bb-f4ba-4962-9895-1ba2fc30f988)
 - Brief overview of the main purpose of the website
 ### `Dashboard Page`
-![image](https://github.com/user-attachments/assets/1801dcdd-234d-47e7-8369-4d9a9b97f86e)
+<img width="1438" alt="Screenshot 2024-10-22 at 8 46 54 PM" src="https://github.com/user-attachments/assets/84851a03-52e3-462e-8a37-2289a4bc9b63">
+
 - There will be two Default Accounts when an account is created
 - The dashboard is a clear way to see balances and details about accounts
 - Users can click on tab to view more information about the account. This will redirect them into the transaction history page
@@ -63,9 +64,10 @@ The following page is a compilation of the designs located on the team [Figma pa
 - Read messages are grey and unread are highlighted white
 - Users can get more information by clicking on the corresponding message
 ### `Inbox Message`
-![image](https://github.com/user-attachments/assets/829eef72-b33a-42e2-a45f-ddee5a2b0205)
+<img width="1439" alt="Screenshot 2024-10-22 at 8 44 13 PM" src="https://github.com/user-attachments/assets/58dec1fb-3722-45d5-b186-2dc61cf6d26b">
+
 - Users can click onto one of the inbox messages to view its message information 
-- Message includes the bill information status 
+- Message includes the bill information status, option to either view the bill or pay it directly 
 # Admin System
 ### `Admin Dashboard`
 ![image](https://github.com/user-attachments/assets/6a043caf-a563-4a77-99e3-1aa1c1015e07)
