@@ -36,4 +36,6 @@ The following page is a compilation of the models located on the team [Figma pag
 | -  | Delete Accounts | Straightforward | Easy to use |
 
 ### Database Diagram
+<img width="1409" alt="Screenshot 2024-10-22 at 5 15 51 PM" src="https://github.com/user-attachments/assets/406d8283-3971-4695-8534-289b04f76654">
+<img width="1403" alt="Screenshot 2024-10-22 at 5 16 23 PM" src="https://github.com/user-attachments/assets/dc69b02c-b530-49e1-bd29-8434e1e63864">
 
