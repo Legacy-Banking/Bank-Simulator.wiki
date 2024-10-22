@@ -113,3 +113,5 @@ The following page is a compilation of the designs located on the team [Figma pa
 - In the Admin Dashboard, Admin can give students money by selecting their account by opening the user sheet which has multiple accounts to transfer money
 ### `Content Management`
 <img width="1439" alt="Screenshot 2024-10-22 at 8 50 14 PM" src="https://github.com/user-attachments/assets/1a550b33-a618-4f08-83f4-72d1029898f5">
+
+- Admin can edit any content on the client side immediately 
