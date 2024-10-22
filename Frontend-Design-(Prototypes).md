@@ -2,6 +2,7 @@
 The following page is a compilation of the designs located on the team [Figma page](https://www.figma.com/design/tLgStoL4TO9wtZyUiRh9XG/Prototyping-LearntoBank?node-id=240-683&t=eNW2AMIbnksY5cfi-1).
 ### `Home Page`
 <img width="1438" alt="Screenshot 2024-10-22 at 8 39 56 PM" src="https://github.com/user-attachments/assets/79cb2aff-6067-40f0-8c26-71fd19c9ecd3">
+
 - Simple Top Navigation Bar 
 - Clear Login and Signup Buttons
 - Consists three links to different pages at the bottom
