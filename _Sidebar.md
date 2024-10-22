@@ -68,6 +68,7 @@
        - [Bill Invoice Section](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Bills-Invoice-Section)
        - [Inbox Page](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Inbox-Page)
        - [Inbox Message](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Inbox-Message)
+       - [Cards](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Cards)
   - [Admin System](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-System)
        - [Admin Dashboard](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Admin-Dashboard)
        - [Default Presets](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Default-Presets)
@@ -77,5 +78,6 @@
        - [Assign Bills](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Assign-Bills)
        - [Unassign Bills](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Unassign-Bills)
        - [Additional Funds](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Additional-Funds)
+       - [Content Management](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Content-Management)
 
 
