@@ -292,6 +292,8 @@ Our banking simulator project is committed to maintaining good code quality thro
 - **Testing Types**:
   - **Unit Testing**: With Jest as our framework, each individual component, function, and module is tested in isolation to verify that it produces the expected results.
   - **Integration Testing**: These tests verify that modules and components work together smoothly. We use Jest's mocking and snapshot capabilities to simulate real interactions between different parts of the application.
+  - **End-to-End Testing**: End-to-end tests will be conducted manually to simulate real user workflows and ensure that the entire application functions seamlessly from start to finish.
+
 
 - **Babel Integration**: We use Babel because our entire codebase is written in TypeScript. Babel allows us to transpile TypeScript into JavaScript efficiently, ensuring our testing environment is compatible with the latest ECMAScript features. This ensures that our Jest tests can be written and executed with modern JavaScript features while maintaining TypeScript support.
 
