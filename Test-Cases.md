@@ -1111,3 +1111,91 @@
 * Time Constraint Min: 5 Minutes
 * User Story: US 1.02
 * Number: TC 12.09
+
+102. BPAY form submission recurring payment number of payments
+* Test Type: Integrated
+* Execution Type: Automated
+* Objective: Verify that the correct type of scheduled payment is created
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.10
+
+104. View Bills Component Rendering
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the View Bills component renders correctly and displays the header and table.
+* Setup: Render the View Bills component.
+* Preconditions: User is authenticated.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.05
+* Number: TC 13.01
+
+105. Loading Spinner in View Bills
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the loading spinner is displayed while bills are being fetched.
+* Setup: Render the View Bills component before fetching data.
+* Preconditions: User is authenticated.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.05
+* Number: TC 13.02
+
+106. Pagination Functionality in View Bills
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the pagination works correctly and displays the correct number of bills per page.
+* Setup: Render the View Bills component with multiple bills.
+* Preconditions: User is authenticated and multiple bills are available.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.05
+* Number: TC 13.03
+
+107. Inbox Component Rendering
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the Inbox component renders correctly with messages.
+* Setup: Render the Inbox component.
+* Preconditions: User is authenticated.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.08
+* Number: TC 14.01
+
+108. Loading Spinner in Inbox
+Test Type: Unit
+Execution Type: Automated
+Objective: Verify that the loading spinner is displayed while messages are being fetched.
+Setup: Render the Inbox component before fetching data.
+Preconditions: User is authenticated.
+Time Constraint Max: 2 Minutes
+Time Constraint Min: 5 Minutes
+User Story: US 1.08
+Number: TC 14.02
+
+109. Pagination Functionality in Inbox
+Test Type: Integration
+Execution Type: Automated
+Objective: Verify that the pagination works correctly in the Inbox component.
+Setup: Render the Inbox component with multiple messages.
+Preconditions: User is authenticated and multiple messages are available.
+Time Constraint Max: 2 Minutes
+Time Constraint Min: 5 Minutes
+User Story: US 1.08
+Number: TC 14.03
+
+110. Inbox Message Details
+Test Type: Integration
+Execution Type: Automated
+Objective: Verify that clicking on a message opens the message details.
+Setup: Render the Inbox component with messages.
+Preconditions: User is authenticated and has messages.
+Time Constraint Max: 2 Minutes
+Time Constraint Min: 5 Minutes
+User Story: US 1.08
+Number: TC 14.04
