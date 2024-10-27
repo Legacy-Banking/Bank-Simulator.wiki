@@ -1199,3 +1199,234 @@
 * Time Constraint Min: 5 Minutes
 * User Story: US 1.08
 * Number: TC 14.04
+
+111. Admin view accounts
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the admin accounts page shows all the users with their total balance and their last login.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.01
+
+112. Admin view accounts
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the admin accounts page shows all the users with their total balance and their last login.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.02
+
+113. Admin change password
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the change password option changes the password of the user.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.03
+* Number: TC 15.03
+
+114. Admin delete account
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the account deletion option works.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.04
+
+115. Admin add funds
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the add funds option works.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.01
+* Number: TC 15.05
+
+116. Admin search user
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that searching for a user will show the users who match the search input.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.06
+
+117. Admin preset options
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that presets page has the Accounts, Transactions and Billers preset tabs.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.03
+* Number: TC 15.07
+
+118. Admin account preset edit
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the account presets can be edited to have different values.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.08
+
+118. Admin account preset add/delete
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the account presets can be added or deleted.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.09
+
+119. Admin transaction preset edit
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the transaction presets can be edited.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.10
+
+119. Admin transaction preset add/delete
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the transaction presets can be added or deleted.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.11
+
+120. Admin biller preset edit
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the biller presets can be edited.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.12
+
+121. Admin biller preset add/delete
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the biller presets can be added or deleted.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.13
+
+122. Admin create bills
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the new bills can be created.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.03
+* Number: TC 15.14
+
+123. Admin bill preset
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the bills can be set be preset.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.04
+* Number: TC 15.15
+
+124. Admin bill assign
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the bills can be assigned to users.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.04
+* Number: TC 15.16
+
+125. Admin bill unassign
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the bills can be unassigned to users.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.04
+* Number: TC 15.17
+
+126. Admin bill delete
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the bills can be deleted.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.04
+* Number: TC 15.18
+
+127. Admin content management add
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that new content can be added.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.19
+
+128. Admin content management edit
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that preexisting content can be edited.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.20
+
+128. Admin content management delete
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that preexisting content can be deleted.
+* Setup: Render the admin page.
+* Preconditions: User is an admin.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 2.02
+* Number: TC 15.21
