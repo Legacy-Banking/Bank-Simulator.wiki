@@ -1168,34 +1168,34 @@
 * Number: TC 14.01
 
 108. Loading Spinner in Inbox
-Test Type: Unit
-Execution Type: Automated
-Objective: Verify that the loading spinner is displayed while messages are being fetched.
-Setup: Render the Inbox component before fetching data.
-Preconditions: User is authenticated.
-Time Constraint Max: 2 Minutes
-Time Constraint Min: 5 Minutes
-User Story: US 1.08
-Number: TC 14.02
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the loading spinner is displayed while messages are being fetched.
+* Setup: Render the Inbox component before fetching data.
+* Preconditions: User is authenticated.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.08
+* Number: TC 14.02
 
 109. Pagination Functionality in Inbox
-Test Type: Integration
-Execution Type: Automated
-Objective: Verify that the pagination works correctly in the Inbox component.
-Setup: Render the Inbox component with multiple messages.
-Preconditions: User is authenticated and multiple messages are available.
-Time Constraint Max: 2 Minutes
-Time Constraint Min: 5 Minutes
-User Story: US 1.08
-Number: TC 14.03
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the pagination works correctly in the Inbox component.
+* Setup: Render the Inbox component with multiple messages.
+* Preconditions: User is authenticated and multiple messages are available.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.08
+* Number: TC 14.03
 
 110. Inbox Message Details
-Test Type: Integration
-Execution Type: Automated
-Objective: Verify that clicking on a message opens the message details.
-Setup: Render the Inbox component with messages.
-Preconditions: User is authenticated and has messages.
-Time Constraint Max: 2 Minutes
-Time Constraint Min: 5 Minutes
-User Story: US 1.08
-Number: TC 14.04
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that clicking on a message opens the message details.
+* Setup: Render the Inbox component with messages.
+* Preconditions: User is authenticated and has messages.
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.08
+* Number: TC 14.04
