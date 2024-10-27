@@ -216,6 +216,7 @@ We use the Gitflow branching strategy to manage our development process. This in
 - **Develop**: Integration branch for features.
 - **Feature**: Individual branches for new features.
 - **Hotfix**: Quick fixes for the production version.
+- **QA**: Quality assurance branch for test cases.
 
 
 
