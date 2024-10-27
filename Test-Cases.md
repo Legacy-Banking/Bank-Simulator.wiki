@@ -1,110 +1,1113 @@
-| Test Case  | Test Type | Executiuon Type | Objective | Setup | Preconditions | Steps | Time Constraint Maximum |Time Constraint Minimum | User Story | Code (TC~): |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Landing page title rendering | Unit | Automated | Verify that the contentEmbedding is correctly fetched and rendered on the landing page | None | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 1.01 |
-| Landing page unauthorised user button rendering  | Integration | Automated  | Verify that the website correctly identifies that the user is unauthorised and HomeAuthLinks fetches the corresponding buttons (Login and Sign up)  | Render the landing page   | The user is not logged in  | Content Cell  | 2 Minutes | 5 Minutes  | Content Cell  | 1.02a |
-| Landing page authorised user button rendering  | Integration  | Automated  | Verify that the website correctly identifies that the user is authorised and HomeAuthLinks fetches the corresponding button (Dashboard) | Render the landing page  | The user is logged in  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 1.02b |
-| Landing page image rendering  | Unit  | Automated  | Verify that the image renders the correct image (homecard.png)  | Render the landing page  | None   | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 1.03 |
-| Landing page link (Resources) | Unit  | Automated  | Verify that the link for the resources page redirects correctly  | Render the landing page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 1.04a |
-| Landing page link image (Resources) | Unit  | Automated  | Verify that the page renders the correct image (demo.png)  | Render the landing page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 1.04b |
-| Landing page link (Phishing) | Unit  | Automated  | Verify that the link for the scam phishing website redirects correctly    | Render the landing page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 1.05a |
-| Landing page link image(Phishing) | Unit  | Automated  | Verify that the page renders the correct image (phishing.png)    | Render the landing page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 1.05b |
-| Landing page link (SeniorsIT) | Unit  | Automated  | Verify that the link for the seniorsIT website redirects correctly  | Render the landing page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 1.06a |
-| Landing page link image (SeniorsIT) | Unit  | Automated  | Verify that the page renders the correct image (oldlady.png)  | Render the landing page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 1.06b |
-| About us page image (Senior) | Unit  | Automated  | Verify that the page renders the correct image (senior.png)  | Render the about us page | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 2.01 |
-| About us page image (Khye) | Unit  | Automated  | Verify that the page renders the correct image (khye.png)  | Render the about us page | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 2.02a |
-| About us page image (Aidan) | Unit  | Automated  | Verify that the page renders the correct image (aidan.png)  | Render the about us page | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 2.02b |
-| About us page image (Sam) | Unit  | Automated  | Verify that the page renders the correct image (sam.png)  | Render the about us page | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 2.02c |
-| About us page image (Fred) | Unit  | Automated  | Verify that the page renders the correct image (fred.png)  | Render the about us page | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 2.02d |
-| About us page image (Seth) | Unit  | Automated  | Verify that the page renders the correct image (seth.png)  | Render the about us page | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 2.02e |
-| Root pages unauthorised user navbar rendering  | Integration | Automated  | Verify that the website correctly identifies that the user is unauthorised and fetches RootNavbar  | Render the landing page  | The user is not logged in  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.01a |
-| Root pages authorised user navbar rendering  | Integration  | Automated  | Verify that the website correctly identifies that the user is authorised and fetches SpecialNavbar  | Render the landing page  | The user is logged in  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.01b |
-| Root navbar link (Home) | Unit  | Automated  | Verify that the link for the landing page (Home) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02a |
-| Root navbar link (About Us) | Unit  | Automated  | Verify that the link for the about us page (About Us) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02b |
-| Root navbar link (Resources) | Unit  | Automated  | Verify that the link for the resources page (Resources) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02c |
-| Root navbar link (Log in) | Unit  | Automated  | Verify that the link for the Login page (Log in) located on the RootNavbar redirects correctly | Render a root page  | None  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.02d |
-| Root navbar simulation warning | Unit | Automated | Verify that the warning text "PLEASE NOTE: LearnToBank is only a simulation (fake banking website). Transactions are simulations only." is correctly rendered underneath the RootNavbar component | Render a root page  | None | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.03a |
-| Special navbar simulation warning | Unit | Automated | Verify that the warning text "PLEASE NOTE: LearnToBank is only a simulation (fake banking website). Transactions are simulations only." is correctly rendered underneath the SpecialNavbar component | Render a root page  | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 3.03b |
-| Login form submission with valid credentials | Integration | Automated | Verify that the login form is submitted successfully with valid credentials | The user owns an account that is registered in the database | The user provides correct credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.01a |
-| Login form submission with invalid credentials | Integration | Automated | Verify that the login form is submitted unsuccessfully with invalid credentials | The user owns an account that is registered in the database | The user provides incorrect credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.01b |
-| Rendering error message on invalid login | Unit | Automated | Verify that an error message is displayed  | The user owns an account that is registered in the database | The user provides incorrect credentials  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.02 |
-| Login button loading state | Unit | Automated | Verify that the "Login" button displays the "Signing In..." pending state when the form is being submitted  | The user owns an account that is registered in the database | The user   | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.03 |
-| Login page link (Sign Up) | Unit | Automated | Verify that the "Sign Up" button redirects the user to the sign-up page | Render the login component and simulate a click event on the "Sign Up" link | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 4.04 |
-| Sign-up form submission with empty username | Unit | Automated | Verify that attempting to sign up with a blank username field will prompt the system to display the "Please fill in this field." popup below the username field | Render the sign-up form and the does not input a username | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 5.01a |
-| Sign-up form submission with username longer than 245 characters | Unit | Automated | Verify that attempting to sign up with a username longer than 245 characters will prompt the system to display "AuthApiError: An email address is too long" | Render the sign-up form and the user inputs a username longer than 245 characters | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 5.01b |
-| Sign-up form submission with empty password | Unit | Automated | Verify that attempting to sign up with a blank password field will prompt the system to display the "Please fill in this field." popup below the password field | Render the sign-up form and the user does not input a password | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 5.02a |
-| Sign up form submission with password shorter than 6 characters| Unit | Automated | Verify that attempting to sign up with a password shorter than 6 characters will prompt the system to display "AuthWeakPasswordError: Password should be at least 6 characters." | Render the sign up form and the user inputs a password with less than 6 characters | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 5.02b |
-| Sign up form submission with a password longer than 72 characters| Unit | Automated | Verify that attempting to sign up with a password longer than 72 characters will prompt the system to display "AuthApiError: Password cannot be longer than 72 characters" | Render the sign up form and the user inputs a password with more than 72 characters | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 5.03c |
-| Sign up form submission with an email address without '@' symbol | Unit | Automated | Verify that attempting to sign up with an invalid email due to a missing '@' symbol will result in the prompt "Please include an '@' in the email address. '...' is missing an '@'" showing up underneath the email field | Render the sign-up form and the user inputs a valid username and password and an email without a '@' symbol | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 5.04a |
-| Sign up form submission with an email address without characters after the '@' symbol | Unit | Automated | Verify that attempting to sign up with an invalid email due to missing characters after the '@' symbol will result in the prompt "Please enter a part following '@'. '...' is incomplete. " showing up underneath the email field | Render the sign-up form and the user inputs a valid username and password and an email without characters after the '@' symbol | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 5.04b |
-| Valid sign-up form submission | Integration | Automated | Verify that successful signup will result in generating a new account in the database and the corresponding default data (e.g. inbox messages, transactions and bills) | Render the sign-up form and the user inputs the form correctly | The user clicks on the "Sign Up" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 5.05 |
-| Sign-up page link (Login) | Unit | Automated | Verify that the "Login" button redirects the user to the login page | Render the sign-up component and simulate a click event on the "Login" link | The user clicks on the "Login" link  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 5.06 |
-| User navbar link (Dashboard)| Unit | Automated | Verify that the "Dashboard" button redirects the user to the dashboard | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01a |
-| User navbar link (Transaction History)| Unit | Automated | Verify that the "Transaction History" button redirects the user to the transaction history of the user's personal account | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01b |
-| User navbar link (Cards)| Unit | Automated | Verify that the "Cards" button redirects the user to the cards page | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01c |
-| User navbar link (Transfer & Pay)| Unit | Automated | Verify that the "Transfer & Pay" button opens a dropdown menu with the buttons "Transfer funds", "Pay Anyone" and "BPAY" in that order. | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01d |
-| User navbar link (Transfer funds)| Unit | Automated | Verify that the "Transfer funds" button redirects the user to the transfer funds page | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01e |
-| User navbar link (Pay Anyone)| Unit | Automated | Verify that the "Pay Anyone" button redirects the user to the pay anyone page | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01f |
-| User navbar link (BPAY)| Unit | Automated | Verify that the "BPAY" button redirects the user to the BPAY page | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01g |
-| User navbar link (Bills)| Unit | Automated | Verify that the "Bills" button redirects the user to the bills page | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01h |
-| User navbar link (Inbox)| Unit | Automated | Verify that the "Inbox" button redirects the user to the inbox page | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01i |
-| User navbar link (Logo)| Unit | Automated | Verify that the logo button redirects the user to the landing page while the user is still authenticated | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01j |
-| User navbar link (Log Out)| Unit | Automated | Verify that the "Log Out" button logs the user out and redirects them to the landing page | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.01k |
-| User navbar log out user ID update | Integration | Automated | Verify that the "Log Out" button updates the user ID to the empty string | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.02 |
-| User navbar inbox notifications | Integration | Automated | Verify that the notification number above inbox corresponds to the number of unread messages the user has | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.03 |
-| User navbar simulation warning | Unit | Automated | Verify that the warning text "PLEASE NOTE: LearnToBank is only a simulation (fake banking website). Transactions are simulations only." is correctly rendered underneath the BankNavbar component | The user is authenticated  | The "BankNavbar" component has been rendered | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 6.04 |
-| Dashboard user ID | Integration | Automated | Verify that the correct user ID is fetched from the database and displayed | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.01 |
-| Dashboard personal account BSB | Integration | Automated | Verify that the correct personal account BSB is fetched from the database and displayed | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.02a |
-| Dashboard personal account number | Integration | Automated | Verify that the correct personal account number is fetched from the database and displayed | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.02b |
-| Dashboard personal account balance | Integration | Automated | Verify that the correct personal account balance is fetched from the database and displayed | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.02c |
-| Dashboard personal account link | Unit | Automated | Verify that the "Personal Account" button redirects the user to the transaction history of the account | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.02d |
-| Dashboard savings account BSB | Integration | Automated | Verify that the correct savings account BSB is fetched from the database and displayed | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.03a |
-| Dashboard savings account number | Integration | Automated | Verify that the correct savings account number is fetched from the database and displayed | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.03b |
-| Dashboard savings account balance | Integration | Automated | Verify that the correct savings account balance is fetched from the database and displayed | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.03c |
-| Dashboard savings account link | Unit | Automated | Verify that the "Savings Account" button redirects the user to the transaction history of the account | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.03d |
-| Dashboard credit account balance | Integration | Automated | Verify that the correct credit account balance is fetched from the database and displayed | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.04a |
-| Dashboard credit account link | Unit | Automated | Verify that the "Credit Account" button redirects the user to the transaction history of the account | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.04b |
-| Dashboard credit total balance | Integration | Automated | Verify that the total balance is correctly calculated and rendered | Render the dashboard | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 7.05 |
-| Transaction history account selection dropdown | Integration | Automated | Verify that all the user's accounts are correctly shown in the dropdown and can be selected | Render the transaction history page | The user is authenticated  | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 8.01 |
-| Transaction history personal account details render | Integration | Automated | Verify that the personal account details (BSB, account number, balance) are fetched and rendered correctly | Render the transaction history page | The user is authenticated and 'Personal Account' is selected from the dropdown menu | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 8.02a |
-| Transaction history savings account details render | Integration | Automated | Verify that the savings account details (BSB, account number, balance) are fetched and rendered correctly | Render the transaction history page | The user is authenticated and 'Savings Account' is selected from the dropdown menu | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 8.02b |
-| Transaction history credit account details render | Integration | Automated | Verify that the savings account details (Balance) are fetched and rendered correctly | Render the transaction history page | The user is authenticated and 'Credit Account' is selected from the dropdown menu | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 8.02c |
-| Transaction history date selection | Integration | Automated | Verify that the transactions are within the selected timeframe and corresponding to the selected account are selected | Render the transaction history page | The user is authenticated and a time frame is selected | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 8.03 |
-| Transaction history download statement | Integration | Automated | Verify that clicking the 'Download Statement' button will result in downloading a pdf statement of the chosen account that contains the name of the account, opening and closing balance as well as details of every transaction for the given time frame | Render the transaction history page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 8.04 |
-| Transaction history significant change | Unit | Automated | Verify that transactions that are classified as 'significant' (transactions of more than $50) are allocated the correct corresponding colour depending on whether it is negative (bg-red-150) or positive (bg-green-50) | Render the transaction history page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 8.05 |
-| Transaction history significant change | Unit | Automated | Verify that transactions that are classified as 'significant' (transactions of more than $50) are allocated the correct corresponding colour depending on whether it is negative (bg-red-150) or positive (bg-green-50) | Render the transaction history page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 8.05 |
-| Transaction history details | Integration | Automated | Verify that clicking on a transaction will open a popup with more information about the transaction (to, from, date, amount, description) with an x button top right and a close button on the bottom left | Render the transaction history page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 8.06 |
-| Number of cards | Integration | Automated | Verify that all the cards that belong to the user are rendered | Render the cards page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 9.01 |
-| Card details (Card number) | Integration | Automated | Verify that the card number of each card is correctly fetched and rendered in the correct location on the card | Render the cards page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 9.02a |
-| Card details (User ID) | Integration | Automated | Verify that the user ID of each card is correctly fetched and rendered in the correct location on the card | Render the cards page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 9.02b |
-| Card details (Expiry date) | Integration | Automated | Verify that the expiry date of each card is correctly fetched and rendered in the correct location on the card | Render the cards page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 9.02c |
-| Card details (CVV) | Integration | Automated | Verify that the CVV of each card is correctly fetched and rendered in the correct location on the card | Render the cards page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 9.02d |
-| Card details (Type) | Integration | Automated | Verify that the correct type (credit, debit) of each card is fetched and the corresponding front/back images are rendered | Render the cards page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 9.02e |
-| Card max spending (Debit) | Integration | Automated | Verify that the debit cards have the text 'Linked to Personal Account' with the current balance of the user's personal account underneath the card. | Render the cards page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 9.03a |
-| Card max spending (Credit) | Integration | Automated | Verify that the debit cards have the text 'Credit Available' with the current balance of the user's credit account and a usage bar underneath the card. | Render the cards page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 9.03b |
-| Transfer funds from account dropdown | Integration | Automated | Verify that the 'From Bank Account' dropdown menu shows all user's accounts. | Render the transfer funds page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 10.01a |
-| Transfer funds to account dropdown | Integration | Automated | Verify that the 'To Bank Account' dropdown menu shows all user's accounts. | Render the transfer funds page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 10.01b |
-| Transfer funds form submission to the same account | Unit | Automated | Verify that attempting to transfer money to the same account will result in the error message "You cannot transfer funds between the same account." to be shown above the "Transfer Funds" button | Render the transfer funds page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 10.02a |
-| Transfer funds form submission with empty from account | Unit | Automated | Verify that attempting to transfer money with the from account field empty will result in the error message "Invalid bank accounts selected." to be shown above the "Transfer Funds" Button | Render the transfer funds page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 10.02b |
-| Transfer funds form submission with empty to account | Unit | Automated | Verify that attempting to transfer money with the to account field empty will result in the error message "Invalid bank accounts selected." to be shown above the "Transfer Funds" Button | Render the transfer funds page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 10.02c |
-| Transfer funds form submission with empty amount | Unit | Automated | Verify that attempting to transfer money with an empty amount field will result in the error message "Amount is required" to be shown below the "Amount" field | Render the transfer funds page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 10.02d |
-| Transfer funds form submission with insufficient balance | Unit | Automated | Verify that attempting to transfer money with insufficient funds will result in the error message "Insufficient funds" to be shown above the "Transfer Funds" button | Render the transfer funds page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 10.02e |
-| Transfer funds form submission with invalid amount | Unit | Automated | Verify that attempting to transfer money with the amount field with a field that is not a positive number to at most 2 decimal places will result in the error message "Please enter a valid amount" to be shown below the "Amount" field | Render the transfer funds page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 10.02e |
-| Transfer funds form submission success | Integrated | Automated | Verify that attempting to transfer money with the form submitted with valid inputs will create a transaction and adjust the balances in the accounts  | Render the transfer funds page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 10.02f |
-| Pay anyone form submission with empty from account | Unit | Automated | Verify that attempting to pay anyone with no "From Bank Account" selected will result in the error message "Invalid bank account selected." to be shown above the "Pay" button | Render the pay anyone page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 11.01a |
-| Pay anyone form submission with empty from account | Unit | Automated | Verify that attempting to pay anyone with no "From Bank Account" selected will result in the error message "Invalid bank account selected." to be shown above the "Pay" button | Render the pay anyone page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 11.01a |
-| Pay anyone form submission with invalid BSB | Unit | Automated | Verify that attempting to pay anyone with a BSB that is not a 6-digit integer will result in the error message "BSB must be a 6-digit number" to be shown below the "Receiver's BSB" field | Render the pay anyone page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 11.01b |
-| Pay anyone form submission with invalid BSB | Unit | Automated | Verify that attempting to pay anyone with a BSB that is not a 6-digit integer will result in the error message "BSB must be a 6-digit number" to be shown below the "Receiver's BSB" field | Render the pay anyone page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 11.01c |
-| Pay anyone form submission with invalid account number | Unit | Automated | Verify that attempting to pay anyone with an account number that is not a 9-digit integer will result in the error message "Account number must be a 9-digit number" to be shown below the "Receiver's Account Number" field | Render the pay anyone page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 11.01d |
-| Pay anyone form submission with empty amount | Unit | Automated | Verify that attempting to pay anyone with an empty amount field will result in the error message "Amount is required" to be shown below the amount field | Render the pay anyone page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 11.01e |
-| Pay anyone form submission with invalid amount | Unit | Automated | Verify that attempting to transfer money with the amount field with a field that is not a positive number to at most 2 decimal places will result in the error message "Please enter a valid amount" to be shown below the amount field | Render the pay anyone page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 11.01f |
-| Pay anyone form submission success | Integrated | Automated | Verify that attempting to transfer money with the form submitted with valid inputs will create a transaction and adjust the balances in the accounts | Render the pay anyone page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 11.01g |
-| BPAY form submission select biller | Integrated | Automated | Verify that the "Select Biller" dropdown menu has contains all the saved billers of the user including the biller name and biller code. | Render BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.01 |
-| BPAY form submission empty biller | Unit | Automated | Verify that attempting to pay a bill with the biller dropdown blank and/or the biller details blank will result in the error message "Please select a valid biller or fill in manual biller information" underneath the select biller dropdown and/or the error messages "Biller Code must be a 4 to 6-digit number", "Biller Name is required if no biller is selected" and "Reference Number must be a 12-digit number" underneath each of the respective biller detail fields | Render BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.02a |
-| BPAY form submission empty from account | Unit | Automated | Verify that attempting to pay a bill with the from bank account field empty will result in the error message "Please select a valid bank account" to be shown under the from bank account field. | Render the BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.02b |
-| BPAY form submission invalid amount | Unit | Automated | Verify that attempting to pay a bill with an invalid amount field will result in the error message "Please enter a valid amount" to be shown underneath the amount field. | Render the BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.02d |
-| BPAY form submission success | Integrated | Automated | Verify that attempting to pay a bill with an all fields filled  | Render the BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.02e |
-| BPAY form submission schedule payment empty date | Unit | Automated | Verify that attempting to schedule a bill and not selecting a date will result in the error message "Please select a date for scheduled payment" underneath the select payment date field | Render the BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.03 |
-| BPAY form submission recurring payment empty frequency | Unit | Automated | Verify that attempting to schedule a recurring payment and not selecting a frequency will result in the error message "Please select a frequency for recurring payment" underneath the select frequency field | Render the BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.04a |
-| BPAY form submission recurring payment empty date | Unit | Automated | Verify that attempting to schedule a recurring payment and not selecting a start date will result in the error message "Please select a start date for recurring payment" underneath the select start date field | Render the BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.04b |
-| BPAY form submission recurring payment empty date | Unit | Automated | Verify that attempting to schedule a recurring payment and not selecting a start date will result in the error message "Please select a start date for recurring payment" underneath the select payment date field | Render the BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.04c |
-| BPAY form submission recurring payment empty payment number | Unit | Automated | Verify that attempting to schedule a recurring payment and not entering a valid number of payments will result in the error message "Please enter the number of payments" underneath the number of payments field | Render the BPAY page | The user is authenticated | Content Cell  | 2 Minutes  | 5 Minutes  | Content Cell  | 12.04c |
+1. Landing page title rendering
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the content embedding is fetched and rendered correctly on the landing page
+* Setup: None
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 1.01
+
+2. Landing page unauthorized user button rendering
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that unauthorized users see "Login" and "Sign up" buttons
+* Setup: Render the landing page
+* Preconditions: Unauthenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 1.02
+* Landing page authorized user button rendering
+
+3. Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that authorized users see "Dashboard" button
+* Setup: Render the landing page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 1.03
+
+4. Landing page image rendering
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the image renders the correct image (homecard.png)
+* Setup: Render the landing page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 1.04
+
+5. Landing page link (Resources)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the "Resources" link redirects correctly
+* Setup: Render the landing page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 1.05
+
+6. Landing page link image (Resources)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the page renders the correct image (demo.png)
+* Setup: Render the landing page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 1.06
+
+7. Landing page link (Phishing)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the phishing link redirects correctly
+* Setup: Render the landing page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 1.07
+
+8. Landing page link image (Phishing)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the page renders the correct image (phishing.png)
+* Setup: Render the landing page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 1.08
+
+9. Landing page link (SeniorsIT)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the SeniorsIT link redirects correctly
+* Setup: Render the landing page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 1.09
+
+10. Landing page link image (SeniorsIT)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the page renders the correct image (oldlady.png)
+* Setup: Render the landing page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 1.10
+
+11. About us page image (Senior)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the page renders the correct image (senior.png)
+* Setup: Render the about us page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.11
+* Number: TC 2.01
+
+11. About us page image (Khye)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the page renders the correct image (khye.png)
+* Setup: Render the about us page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.11
+* Number: TC 2.02
+
+12.About us page image (Aidan)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the page renders the correct image (aidan.png)
+* Setup: Render the about us page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.11
+* Number: TC 2.03
+
+13. About us page image (Sam)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the page renders the correct image (sam.png)
+* Setup: Render the about us page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.11
+* Number: TC 2.04
+
+14. About us page image (Fred)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the page renders the correct image (fred.png)
+* Setup: Render the about us page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.11
+* Number: TC 2.05
+
+15. About us page image (Seth)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the page renders the correct image (seth.png)
+* Setup: Render the about us page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.11
+* Number: TC 2.06
+
+16. Root pages unauthorized user navbar rendering
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that unauthorized users see the RootNavbar
+* Setup: Render the landing page
+* Preconditions: Unauthenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 3.01
+
+17. Root pages authorized user navbar rendering
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that authorized users see the SpecialNavbar
+* Setup: Render the landing page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 3.02
+
+18. Root navbar link (Home)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Home" link redirects correctly
+* Setup: Render a root page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 3.03
+
+19. Root navbar link (About Us)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "About Us" link redirects correctly
+* Setup: Render a root page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 3.04
+
+20.Root navbar link (Resources)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Resources" link redirects correctly
+* Setup: Render a root page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 3.05
+
+21. Root navbar link (Log in)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Log in" link redirects correctly
+* Setup: Render a root page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 3.06
+
+22. Root navbar simulation warning
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the simulation warning text is correctly rendered
+* Setup: Render a root page
+* Preconditions: None
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 3.07
+
+23. Special navbar simulation warning
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the simulation warning text is correctly rendered for authenticated users
+* Setup: Render a root page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 3.08
+
+24. Login form submission with valid credentials
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the login form is submitted successfully with valid credentials
+* Setup: The user owns an account registered in the database
+* Preconditions: The user provides correct credentials
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 4.01
+
+25. Login form submission with invalid credentials
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the login form is submitted unsuccessfully with invalid credentials
+* Setup: The user owns an account registered in the database
+* Preconditions: The user provides incorrect credentials
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 4.02
+
+26. Rendering error message on invalid login
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that an error message is displayed for invalid login
+* Setup: The user owns an account registered in the database
+* Preconditions: The user provides incorrect credentials
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 4.03
+
+27. Login button loading state
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the "Login" button displays the loading state when submitting
+* Setup: The user owns an account registered in the database
+* Preconditions: The user attempts to log in
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 4.04
+
+28. Login page link (Sign Up)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that the "Sign Up" button redirects the user to the sign-up page
+* Setup: Render the login component
+* Preconditions: User clicks on the "Sign Up" link
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.12
+* Number: TC 4.05
+
+29. Sign-up form submission with empty username
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that a blank username prompts an error message
+* Setup: Render the sign-up form
+* Preconditions: User does not input a username
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.12
+* Number: TC 5.01
+
+30. Sign-up form submission with username longer than 245 characters
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that a long username prompts an error message
+* Setup: Render the sign-up form
+* Preconditions: User inputs a long username
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.12
+* Number: TC 5.02
+
+31. Sign-up form submission with empty password
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that a blank password prompts an error message
+* Setup: Render the sign-up form
+* Preconditions: User does not input a password
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.12
+* Number: TC 5.03
+
+32. Sign up form submission with password shorter than 6 characters
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that a short password prompts an error message
+* Setup: Render the sign-up form
+* Preconditions: User inputs a short password
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.12
+* Number: TC 5.04
+
+33. Sign up form submission with password longer than 72 characters
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that a long password prompts an error message
+* Setup: Render the sign-up form
+* Preconditions: User inputs a long password
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.12
+* Number: TC 5.05
+
+34. Valid sign-up form submission
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify successful signup creates a new account
+* Setup: Render the sign-up form
+* Preconditions: User inputs valid details
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.12
+* Number: TC 5.06
+
+35. Sign-up page link (Login)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Login" button redirects to login page
+* Setup: Render the sign-up component
+* Preconditions: User clicks "Login" link
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 5.07
+
+36. User navbar link (Dashboard)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Dashboard" button redirects to dashboard
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.13
+* Number: TC 6.01
+
+37. User navbar link (Transaction History)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Transaction History" button redirects to transaction history
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.06
+* Number: TC 6.02
+
+38. User navbar link (Cards)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Cards" button redirects to cards page
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.18
+* Number: TC 6.03
+
+39. User navbar link (Transfer & Pay)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Transfer & Pay" button shows dropdown menu with options
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 6.04
+
+40. User navbar link (Transfer funds)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Transfer funds" button redirects to transfer funds page
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 6.05
+
+41. User navbar link (Pay Anyone)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Pay Anyone" button redirects to pay anyone page
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 6.06
+
+42. User navbar link (BPAY)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "BPAY" button redirects to BPAY page
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 6.07
+
+43. User navbar link (Bills)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Bills" button redirects to bills page
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 6.08
+
+44. User navbar link (Inbox)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Inbox" button redirects to inbox page
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.08
+* Number: TC 6.09
+
+45. User navbar link (Logo)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that logo button redirects to landing page
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 6.10
+
+46. User navbar link (Log Out)
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that "Log Out" button logs user out and redirects to landing page
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.15
+* Number: TC 6.11
+
+47. User navbar log out user ID update
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that "Log Out" button updates the user ID to empty string
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.15
+* Number: TC 6.12
+
+48. User navbar inbox notifications
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that notification number above inbox matches unread messages
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.08
+* Number: TC 6.13
+
+49. User navbar simulation warning
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify simulation warning text is rendered under BankNavbar
+* Setup: User is authenticated
+* Preconditions: "BankNavbar" component is rendered
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.10
+* Number: TC 6.14
+
+50. Dashboard user ID
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify correct user ID is fetched and displayed
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.16
+* Number: TC 7.01
+
+51. Dashboard personal account BSB
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify correct personal account BSB is fetched and displayed
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.02
+
+52. Dashboard personal account number
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify correct personal account number is fetched and displayed
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.03
+
+53. Dashboard personal account balance
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify correct personal account balance is fetched and displayed
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.04
+
+54. Dashboard personal account link
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify "Personal Account" button redirects to transaction history
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.05
+
+55. Dashboard savings account BSB
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify correct savings account BSB is fetched and displayed
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.06
+
+56. Dashboard savings account number
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify correct savings account number is fetched and displayed
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.07
+
+57. Dashboard savings account balance
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify correct savings account balance is fetched and displayed
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.08
+
+58. Dashboard savings account link
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify "Savings Account" button redirects to transaction history
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.09
+
+59. Dashboard credit account balance
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify correct credit account balance is fetched and displayed
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.10
+
+60. Dashboard credit account link
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify "Credit Account" button redirects to transaction history
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.11
+
+61. Dashboard credit total balance
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify total balance is correctly calculated and rendered
+* Setup: Render the dashboard
+* Preconditions: User is authenticated
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 7.12
+
+62. Transaction history account selection dropdown
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that all user's accounts appear in the dropdown and can be selected
+* Setup: Render transaction history page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 8.01
+
+63. Transaction history personal account details render
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that personal account details (BSB, account number, balance) are fetched and rendered correctly
+* Setup: Render transaction history page
+* Preconditions: Authenticated user and 'Personal Account' is selected from the dropdown menu
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 8.02
+
+64. Transaction history savings account details render
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that savings account details (BSB, account number, balance) are fetched and rendered correctly
+* Setup: Render transaction history page
+* Preconditions: Authenticated user and 'Savings Account' is selected from the dropdown menu
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 8.03
+
+65. Transaction history credit account details render
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that credit account details (Balance) are fetched and rendered correctly
+* Setup: Render transaction history page
+* Preconditions: Authenticated user and 'Credit Account' is selected from the dropdown menu
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 8.04
+
+66. Transaction history date selection
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that transactions are filtered within the selected timeframe and corresponding to the selected account
+* Setup: Render transaction history page
+* Preconditions: Authenticated user and a timeframe is selected
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 8.05
+
+67. Transaction history download statement
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that clicking the 'Download Statement' button results in downloading a PDF statement of the chosen account
+* Setup: Render transaction history page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.07
+* Number: TC 8.06
+
+68. Transaction history significant change
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that significant transactions are highlighted correctly
+* Setup: Render transaction history page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.06
+* Number: TC 8.07
+
+69. Transaction history details
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that clicking a transaction opens a popup with transaction details
+* Setup: Render transaction history page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.06
+* Number: TC 8.08
+
+70. Number of cards
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that all user-linked cards render on the page
+* Setup: Render cards page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.18
+* Number: TC 9.01
+
+71. Card details (Card number)
+
+
+72. Card details (User ID)
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the user ID of each card is correctly fetched and rendered
+* Setup: Render cards page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.18
+* Number: TC 9.03
+
+73. Card details (Expiry date)
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the expiry date of each card is correctly fetched and rendered
+* Setup: Render cards page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.18
+* Number: TC 9.04
+
+74. Card details (CVV)
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the CVV of each card is correctly fetched and rendered
+* Setup: Render cards page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.18
+* Number: TC 9.05
+
+75. Card details (Type)
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the correct card type is fetched and rendered
+* Setup: Render cards page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.18
+* Number: TC 9.06
+
+76. Card max spending (Debit)
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that debit cards show linked personal account balance
+* Setup: Render cards page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 9.07
+
+77. Card max spending (Credit)
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that credit cards show available credit balance
+* Setup: Render cards page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.21
+* Number: TC 9.08
+
+78. Transfer funds from account dropdown
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that 'From Bank Account' dropdown shows all user's accounts
+* Setup: Render transfer funds page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 10.01
+
+79. Transfer funds to account dropdown
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that 'To Bank Account' dropdown shows all user's accounts
+* Setup: Render transfer funds page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 10.02
+
+80. Transfer funds form submission to the same account
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that transferring to the same account prompts an error message
+* Setup: Render transfer funds page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 10.03
+
+81. Transfer funds form submission with empty from account
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that empty from account prompts an error message
+* Setup: Render transfer funds page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 10.04
+
+82. Transfer funds form submission with empty to account
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that empty to account prompts an error message
+* Setup: Render transfer funds page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 10.05
+
+83. Transfer funds form submission with empty amount
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that empty amount prompts an error message
+* Setup: Render transfer funds page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 10.06
+
+84. Transfer funds form submission with insufficient balance
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that insufficient funds prompt an error message
+* Setup: Render transfer funds page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 10.07
+
+85. Transfer funds form submission with invalid amount
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that invalid amount prompts an error message
+* Setup: Render transfer funds page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 10.08
+
+86. Transfer funds form submission success
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify successful transfer creates a transaction and adjusts balances
+* Setup: Render transfer funds page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 10.09
+
+87. Pay anyone form submission with empty from account
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that no from account prompts an error message
+* Setup: Render pay anyone page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 11.01
+
+88. Pay anyone form submission with invalid BSB
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that invalid BSB prompts an error message
+* Setup: Render pay anyone page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 11.02
+
+89. Pay anyone form submission with invalid account number
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that invalid account number prompts an error message
+* Setup: Render pay anyone page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 11.03
+
+90. Pay anyone form submission with empty amount
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that empty amount prompts an error message
+* Setup: Render pay anyone page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 11.04
+
+91. Pay anyone form submission with invalid amount
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that invalid amount prompts an error message
+* Setup: Render pay anyone page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 11.05
+
+92. Pay anyone form submission success
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify successful payment creates a transaction and adjusts balances
+* Setup: Render pay anyone page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.01
+* Number: TC 11.06
+
+93. BPAY form submission select biller
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that "Select Biller" dropdown contains all saved billers
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.01
+
+94. BPAY form submission empty biller
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that empty biller prompts error messages
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.02
+
+95. BPAY form submission empty from account
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that empty from account prompts an error message
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.03
+
+96. BPAY form submission invalid amount
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that invalid amount prompts an error message
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.04
+
+97. BPAY form submission success
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that valid BPAY submission creates a transaction and adjusts balances
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.05
+
+98. BPAY form submission schedule payment empty date
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that empty date prompts an error message
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.06
+
+99. BPAY form submission recurring payment empty frequency
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that empty frequency prompts an error message
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.07
+
+100. BPAY form submission recurring payment empty date
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that empty start date prompts an error message
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.08
+
+101. BPAY form submission recurring payment empty payment number
+* Test Type: Unit
+* Execution Type: Automated
+* Objective: Verify that missing payment number prompts an error message
+* Setup: Render BPAY page
+* Preconditions: Authenticated user
+* Time Constraint Max: 2 Minutes
+* Time Constraint Min: 5 Minutes
+* User Story: US 1.02
+* Number: TC 12.09
