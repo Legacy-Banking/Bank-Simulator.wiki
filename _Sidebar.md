@@ -53,7 +53,7 @@
        - [Sprint 8 Planning Meeting 22‐10‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-22‐10‐2024)
        - [Sprint 7 Retrospective](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-7-Retrospective)
    - Sprint 8 (23-10-2024 - 04-11-2024)
-       - [Sprint 8 Plan](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-7-Plan)
+       - [Sprint 8 Plan](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Sprint-8-Plan)
        - [Progress Checkup Meeting 26‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-26‐09‐2024)
 
 - [User Stories](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories)
