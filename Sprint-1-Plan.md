@@ -1,5 +1,8 @@
 # Sprint 1 Plan
 
+**Prepared on**: 8/10/2024  
+**Link to Meeting**: [Sprint 1 Planning Meeting 07‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-07%E2%80%9008%E2%80%902024)
+
 ## Overview
 
 The first sprint is focused on establishing a solid foundation for the project. The team discussed and identified critical tasks that will set the direction for future development, ensuring that everyone is aligned with the project's goals. This sprint will last **1 week**, with the primary objective being to create the groundwork needed for the project's success.
