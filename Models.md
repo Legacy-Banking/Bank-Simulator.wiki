@@ -9,7 +9,7 @@ The following page is a compilation of the models located on the team [Figma pag
 6. [Do-Be-Feel List](#Do-Be-Feel-List)
 7. [Database Diagram](#Database-Diagram)
 
-### Domain Class Diagram (Old Website)
+### Domain Class Diagram (Client's Old Website)
 ![image](https://github.com/user-attachments/assets/3c48fd4b-d152-4ee5-9e93-14d615313a70)
 
 ### Persona (User)
