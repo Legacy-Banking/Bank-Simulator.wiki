@@ -1,5 +1,8 @@
 # Sprint 2 Plan
 
+**Prepared on**: 16/08/2024  
+**Link to Meeting**: [Client Meeting & Sprint 2 Planning 16‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-16‐08‐2024)
+
 ## Overview
 
 Sprint 2 focuses on advancing the user interface (UI) design and setting up the backend to support the integration with the frontend. Building on the foundation laid during Sprint 1, this sprint is crucial for developing the core features of the main banking application, excluding the admin system. The team has agreed on a **2-week sprint duration** to allow sufficient time for both UI development and backend preparation.
