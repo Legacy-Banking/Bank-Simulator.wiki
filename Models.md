@@ -1,7 +1,7 @@
 # Preface
 The following page is a compilation of the models located on the team [Figma page](https://www.figma.com/design/tLgStoL4TO9wtZyUiRh9XG/Prototyping-LearntoBank?node-id=240-683&t=eNW2AMIbnksY5cfi-1).
 ## Table of Contents
-1. [Domain Class Diagram (Old Website)](#Domain-Class-Diagram-Old-Website)
+1. [Domain Class Diagram (Client's Old Website)](#Domain-Class-Diagram-Old-Website)
 2. [Persona (User)](#Persona-User)
 3. [Persona (Admin)](#Persona-Admin)
 4. [Motivational Model](#Motivational-Model)
