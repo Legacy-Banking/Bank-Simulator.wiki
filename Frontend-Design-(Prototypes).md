@@ -71,6 +71,8 @@ The following page is a compilation of the designs located on the team [Figma pa
 ### `Cards`
 <img width="1440" alt="Screenshot 2024-10-22 at 8 49 20 PM" src="https://github.com/user-attachments/assets/ff897817-1876-4b66-86e3-2bf69ffa2d7c">
 
+- Users are able to view all of their cards details here 
+
 # Admin System
 ### `Admin Dashboard`
 ![image](https://github.com/user-attachments/assets/6a043caf-a563-4a77-99e3-1aa1c1015e07)
