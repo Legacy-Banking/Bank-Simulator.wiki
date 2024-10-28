@@ -1,5 +1,13 @@
 # Sprint 5 Retrospective
 
+**Date**: 04/10/2024  
+**Attendees**:  
+- Khye Shen Tan  
+- Aidan Chong  
+- Saite Guo  
+- Fredrick Yang  
+- Samuel Qi  
+
 ## Overview
 
 Sprint 5 focused on addressing client feedback and completing key banking functionalities while making significant progress on the admin system. Overall, this sprint was highly productive, with the team completing almost all of the assigned tasks and delivering crucial features. After addressing client feedback, the team focused on polishing and enhancing banking pages, as well as building out the admin features.
