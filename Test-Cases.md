@@ -25,8 +25,8 @@
 * Objective: Verify that the content embedding is fetched and rendered correctly on the landing page
 * Setup: None
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 1.01
 
@@ -36,8 +36,8 @@
 * Objective: Verify that unauthorized users see "Login" and "Sign up" buttons
 * Setup: Render the landing page
 * Preconditions: Unauthenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 1.02
 * Landing page authorized user button rendering
@@ -47,8 +47,8 @@
 * Objective: Verify that authorized users see "Dashboard" button
 * Setup: Render the landing page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 1.03
 
@@ -58,8 +58,8 @@
 * Objective: Verify that the image renders the correct image (homecard.png)
 * Setup: Render the landing page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 1.04
 
@@ -69,8 +69,8 @@
 * Objective: Verify that the "Resources" link redirects correctly
 * Setup: Render the landing page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 1.05
 
@@ -80,8 +80,8 @@
 * Objective: Verify that the page renders the correct image (demo.png)
 * Setup: Render the landing page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 1.06
 
@@ -91,8 +91,8 @@
 * Objective: Verify that the phishing link redirects correctly
 * Setup: Render the landing page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 1.07
 
@@ -102,8 +102,8 @@
 * Objective: Verify that the page renders the correct image (phishing.png)
 * Setup: Render the landing page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 1.08
 
@@ -113,8 +113,8 @@
 * Objective: Verify that the SeniorsIT link redirects correctly
 * Setup: Render the landing page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 1.09
 
@@ -124,8 +124,8 @@
 * Objective: Verify that the page renders the correct image (oldlady.png)
 * Setup: Render the landing page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 1.10
 
@@ -137,8 +137,8 @@
 * Objective: Verify that the page renders the correct image (senior.png)
 * Setup: Render the about us page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.11
 * Number: TC 2.01
 
@@ -148,8 +148,8 @@
 * Objective: Verify that the page renders the correct image (khye.png)
 * Setup: Render the about us page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.11
 * Number: TC 2.02
 
@@ -159,8 +159,8 @@
 * Objective: Verify that the page renders the correct image (aidan.png)
 * Setup: Render the about us page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.11
 * Number: TC 2.03
 
@@ -170,8 +170,8 @@
 * Objective: Verify that the page renders the correct image (sam.png)
 * Setup: Render the about us page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.11
 * Number: TC 2.04
 
@@ -181,8 +181,8 @@
 * Objective: Verify that the page renders the correct image (fred.png)
 * Setup: Render the about us page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.11
 * Number: TC 2.05
 
@@ -192,8 +192,8 @@
 * Objective: Verify that the page renders the correct image (seth.png)
 * Setup: Render the about us page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.11
 * Number: TC 2.06
 
@@ -205,8 +205,8 @@
 * Objective: Verify that unauthorized users see the RootNavbar
 * Setup: Render the landing page
 * Preconditions: Unauthenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 3.01
 
@@ -216,8 +216,8 @@
 * Objective: Verify that authorized users see the SpecialNavbar
 * Setup: Render the landing page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 3.02
 
@@ -227,8 +227,8 @@
 * Objective: Verify that "Home" link redirects correctly
 * Setup: Render a root page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 3.03
 
@@ -238,8 +238,8 @@
 * Objective: Verify that "About Us" link redirects correctly
 * Setup: Render a root page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 3.04
 
@@ -249,8 +249,8 @@
 * Objective: Verify that "Resources" link redirects correctly
 * Setup: Render a root page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 3.05
 
@@ -260,8 +260,8 @@
 * Objective: Verify that "Log in" link redirects correctly
 * Setup: Render a root page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 3.06
 
@@ -271,8 +271,8 @@
 * Objective: Verify that the simulation warning text is correctly rendered
 * Setup: Render a root page
 * Preconditions: None
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 3.07
 
@@ -282,8 +282,8 @@
 * Objective: Verify that the simulation warning text is correctly rendered for authenticated users
 * Setup: Render a root page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 3.08
 
@@ -295,8 +295,8 @@
 * Objective: Verify that the login form is submitted successfully with valid credentials
 * Setup: The user owns an account registered in the database
 * Preconditions: The user provides correct credentials
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 4.01
 
@@ -306,8 +306,8 @@
 * Objective: Verify that the login form is submitted unsuccessfully with invalid credentials
 * Setup: The user owns an account registered in the database
 * Preconditions: The user provides incorrect credentials
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 4.02
 
@@ -317,8 +317,8 @@
 * Objective: Verify that an error message is displayed for invalid login
 * Setup: The user owns an account registered in the database
 * Preconditions: The user provides incorrect credentials
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 4.03
 
@@ -328,8 +328,8 @@
 * Objective: Verify that the "Login" button displays the loading state when submitting
 * Setup: The user owns an account registered in the database
 * Preconditions: The user attempts to log in
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 10 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 4.04
 
@@ -339,8 +339,8 @@
 * Objective: Verify that the "Sign Up" button redirects the user to the sign-up page
 * Setup: Render the login component
 * Preconditions: User clicks on the "Sign Up" link
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.12
 * Number: TC 4.05
 
@@ -352,8 +352,8 @@
 * Objective: Verify that a blank username prompts an error message
 * Setup: Render the sign-up form
 * Preconditions: User does not input a username
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.12
 * Number: TC 5.01
 
@@ -363,8 +363,8 @@
 * Objective: Verify that a long username prompts an error message
 * Setup: Render the sign-up form
 * Preconditions: User inputs a long username
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.12
 * Number: TC 5.02
 
@@ -374,8 +374,8 @@
 * Objective: Verify that a blank password prompts an error message
 * Setup: Render the sign-up form
 * Preconditions: User does not input a password
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.12
 * Number: TC 5.03
 
@@ -385,8 +385,8 @@
 * Objective: Verify that a short password prompts an error message
 * Setup: Render the sign-up form
 * Preconditions: User inputs a short password
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.12
 * Number: TC 5.04
 
@@ -396,8 +396,8 @@
 * Objective: Verify that a long password prompts an error message
 * Setup: Render the sign-up form
 * Preconditions: User inputs a long password
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.12
 * Number: TC 5.05
 
@@ -407,8 +407,8 @@
 * Objective: Verify successful signup creates a new account
 * Setup: Render the sign-up form
 * Preconditions: User inputs valid details
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 10 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.12
 * Number: TC 5.06
 
@@ -418,8 +418,8 @@
 * Objective: Verify that "Login" button redirects to login page
 * Setup: Render the sign-up component
 * Preconditions: User clicks "Login" link
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 5.07
 
@@ -432,8 +432,8 @@
 * Objective: Verify that "Dashboard" button redirects to dashboard
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.13
 * Number: TC 6.01
 
@@ -443,8 +443,8 @@
 * Objective: Verify that "Transaction History" button redirects to transaction history
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.06
 * Number: TC 6.02
 
@@ -454,8 +454,8 @@
 * Objective: Verify that "Cards" button redirects to cards page
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.18
 * Number: TC 6.03
 
@@ -465,8 +465,8 @@
 * Objective: Verify that "Transfer & Pay" button shows dropdown menu with options
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 6.04
 
@@ -476,8 +476,8 @@
 * Objective: Verify that "Transfer funds" button redirects to transfer funds page
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 6.05
 
@@ -487,8 +487,8 @@
 * Objective: Verify that "Pay Anyone" button redirects to pay anyone page
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 6.06
 
@@ -498,8 +498,8 @@
 * Objective: Verify that "BPAY" button redirects to BPAY page
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 6.07
 
@@ -509,8 +509,8 @@
 * Objective: Verify that "Bills" button redirects to bills page
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 6.08
 
@@ -520,8 +520,8 @@
 * Objective: Verify that "Inbox" button redirects to inbox page
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.08
 * Number: TC 6.09
 
@@ -531,8 +531,8 @@
 * Objective: Verify that logo button redirects to landing page
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 6.10
 
@@ -542,8 +542,8 @@
 * Objective: Verify that "Log Out" button logs user out and redirects to landing page
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.15
 * Number: TC 6.11
 
@@ -553,8 +553,8 @@
 * Objective: Verify that "Log Out" button updates the user ID to empty string
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.15
 * Number: TC 6.12
 
@@ -564,8 +564,8 @@
 * Objective: Verify that notification number above inbox matches unread messages
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.08
 * Number: TC 6.13
 
@@ -575,8 +575,8 @@
 * Objective: Verify simulation warning text is rendered under BankNavbar
 * Setup: User is authenticated
 * Preconditions: "BankNavbar" component is rendered
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.10
 * Number: TC 6.14
 
@@ -589,8 +589,8 @@
 * Objective: Verify correct user ID is fetched and displayed
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.16
 * Number: TC 7.01
 
@@ -600,8 +600,8 @@
 * Objective: Verify correct personal account BSB is fetched and displayed
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.02
 
@@ -611,8 +611,8 @@
 * Objective: Verify correct personal account number is fetched and displayed
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.03
 
@@ -622,8 +622,8 @@
 * Objective: Verify correct personal account balance is fetched and displayed
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.04
 
@@ -633,8 +633,8 @@
 * Objective: Verify "Personal Account" button redirects to transaction history
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.05
 
@@ -644,8 +644,8 @@
 * Objective: Verify correct savings account BSB is fetched and displayed
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.06
 
@@ -655,8 +655,8 @@
 * Objective: Verify correct savings account number is fetched and displayed
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.07
 
@@ -666,8 +666,8 @@
 * Objective: Verify correct savings account balance is fetched and displayed
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.08
 
@@ -677,8 +677,8 @@
 * Objective: Verify "Savings Account" button redirects to transaction history
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.09
 
@@ -688,8 +688,8 @@
 * Objective: Verify correct credit account balance is fetched and displayed
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.10
 
@@ -699,8 +699,8 @@
 * Objective: Verify "Credit Account" button redirects to transaction history
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.11
 
@@ -710,8 +710,8 @@
 * Objective: Verify total balance is correctly calculated and rendered
 * Setup: Render the dashboard
 * Preconditions: User is authenticated
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 7.12
 
@@ -723,8 +723,8 @@
 * Objective: Verify that all user's accounts appear in the dropdown and can be selected
 * Setup: Render transaction history page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 8.01
 
@@ -734,8 +734,8 @@
 * Objective: Verify that personal account details (BSB, account number, balance) are fetched and rendered correctly
 * Setup: Render transaction history page
 * Preconditions: Authenticated user and 'Personal Account' is selected from the dropdown menu
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 8.02
 
@@ -745,8 +745,8 @@
 * Objective: Verify that savings account details (BSB, account number, balance) are fetched and rendered correctly
 * Setup: Render transaction history page
 * Preconditions: Authenticated user and 'Savings Account' is selected from the dropdown menu
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 8.03
 
@@ -756,8 +756,8 @@
 * Objective: Verify that credit account details (Balance) are fetched and rendered correctly
 * Setup: Render transaction history page
 * Preconditions: Authenticated user and 'Credit Account' is selected from the dropdown menu
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 8.04
 
@@ -767,8 +767,8 @@
 * Objective: Verify that transactions are filtered within the selected timeframe and corresponding to the selected account
 * Setup: Render transaction history page
 * Preconditions: Authenticated user and a timeframe is selected
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 8.05
 
@@ -778,8 +778,8 @@
 * Objective: Verify that clicking the 'Download Statement' button results in downloading a PDF statement of the chosen account
 * Setup: Render transaction history page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 10 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.07
 * Number: TC 8.06
 
@@ -789,8 +789,8 @@
 * Objective: Verify that significant transactions are highlighted correctly
 * Setup: Render transaction history page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.06
 * Number: TC 8.07
 
@@ -800,8 +800,8 @@
 * Objective: Verify that clicking a transaction opens a popup with transaction details
 * Setup: Render transaction history page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.06
 * Number: TC 8.08
 
@@ -813,13 +813,21 @@
 * Objective: Verify that all user-linked cards render on the page
 * Setup: Render cards page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.18
 * Number: TC 9.01
 
 71. Card details (Card number)
-
+* Test Type: Integration
+* Execution Type: Automated
+* Objective: Verify that the card number of each card is correctly fetched and rendered
+* Setup: Render cards page
+* Preconditions: Authenticated user
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
+* User Story: US 1.18
+* Number: TC 9.02
 
 72. Card details (User ID)
 * Test Type: Integration
@@ -827,8 +835,8 @@
 * Objective: Verify that the user ID of each card is correctly fetched and rendered
 * Setup: Render cards page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.18
 * Number: TC 9.03
 
@@ -838,8 +846,8 @@
 * Objective: Verify that the expiry date of each card is correctly fetched and rendered
 * Setup: Render cards page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.18
 * Number: TC 9.04
 
@@ -849,8 +857,8 @@
 * Objective: Verify that the CVV of each card is correctly fetched and rendered
 * Setup: Render cards page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.18
 * Number: TC 9.05
 
@@ -860,8 +868,8 @@
 * Objective: Verify that the correct card type is fetched and rendered
 * Setup: Render cards page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.18
 * Number: TC 9.06
 
@@ -871,8 +879,8 @@
 * Objective: Verify that debit cards show linked personal account balance
 * Setup: Render cards page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 9.07
 
@@ -882,8 +890,8 @@
 * Objective: Verify that credit cards show available credit balance
 * Setup: Render cards page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.21
 * Number: TC 9.08
 
@@ -895,8 +903,8 @@
 * Objective: Verify that 'From Bank Account' dropdown shows all user's accounts
 * Setup: Render transfer funds page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 10.01
 
@@ -906,8 +914,8 @@
 * Objective: Verify that 'To Bank Account' dropdown shows all user's accounts
 * Setup: Render transfer funds page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 10.02
 
@@ -917,8 +925,8 @@
 * Objective: Verify that transferring to the same account prompts an error message
 * Setup: Render transfer funds page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 10.03
 
@@ -928,8 +936,8 @@
 * Objective: Verify that empty from account prompts an error message
 * Setup: Render transfer funds page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 10.04
 
@@ -939,8 +947,8 @@
 * Objective: Verify that empty to account prompts an error message
 * Setup: Render transfer funds page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 10.05
 
@@ -950,8 +958,8 @@
 * Objective: Verify that empty amount prompts an error message
 * Setup: Render transfer funds page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 10.06
 
@@ -961,8 +969,8 @@
 * Objective: Verify that insufficient funds prompt an error message
 * Setup: Render transfer funds page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 10.07
 
@@ -972,8 +980,8 @@
 * Objective: Verify that invalid amount prompts an error message
 * Setup: Render transfer funds page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 10.08
 
@@ -983,8 +991,8 @@
 * Objective: Verify successful transfer creates a transaction and adjusts balances
 * Setup: Render transfer funds page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 10.09
 
@@ -996,8 +1004,8 @@
 * Objective: Verify that no from account prompts an error message
 * Setup: Render pay anyone page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 11.01
 
@@ -1007,8 +1015,8 @@
 * Objective: Verify that invalid BSB prompts an error message
 * Setup: Render pay anyone page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 11.02
 
@@ -1018,8 +1026,8 @@
 * Objective: Verify that invalid account number prompts an error message
 * Setup: Render pay anyone page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 11.03
 
@@ -1029,8 +1037,8 @@
 * Objective: Verify that empty amount prompts an error message
 * Setup: Render pay anyone page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 11.04
 
@@ -1040,8 +1048,8 @@
 * Objective: Verify that invalid amount prompts an error message
 * Setup: Render pay anyone page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 11.05
 
@@ -1051,8 +1059,8 @@
 * Objective: Verify successful payment creates a transaction and adjusts balances
 * Setup: Render pay anyone page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.01
 * Number: TC 11.06
 
@@ -1064,8 +1072,8 @@
 * Objective: Verify that "Select Biller" dropdown contains all saved billers
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.01
 
@@ -1075,8 +1083,8 @@
 * Objective: Verify that empty biller prompts error messages
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.02
 
@@ -1086,8 +1094,8 @@
 * Objective: Verify that empty from account prompts an error message
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.03
 
@@ -1097,8 +1105,8 @@
 * Objective: Verify that invalid amount prompts an error message
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.04
 
@@ -1108,8 +1116,8 @@
 * Objective: Verify that valid BPAY submission creates a transaction and adjusts balances
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.05
 
@@ -1119,8 +1127,8 @@
 * Objective: Verify that empty date prompts an error message
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.06
 
@@ -1130,8 +1138,8 @@
 * Objective: Verify that empty frequency prompts an error message
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.07
 
@@ -1141,8 +1149,8 @@
 * Objective: Verify that empty start date prompts an error message
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.08
 
@@ -1152,8 +1160,8 @@
 * Objective: Verify that missing payment number prompts an error message
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.09
 
@@ -1163,8 +1171,8 @@
 * Objective: Verify that the correct type of scheduled payment is created
 * Setup: Render BPAY page
 * Preconditions: Authenticated user
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.02
 * Number: TC 12.10
 
@@ -1176,8 +1184,8 @@
 * Objective: Verify that the View Bills component renders correctly and displays the header and table.
 * Setup: Render the View Bills component.
 * Preconditions: User is authenticated.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.05
 * Number: TC 13.01
 
@@ -1187,8 +1195,8 @@
 * Objective: Verify that the loading spinner is displayed while bills are being fetched.
 * Setup: Render the View Bills component before fetching data.
 * Preconditions: User is authenticated.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.05
 * Number: TC 13.02
 
@@ -1198,8 +1206,8 @@
 * Objective: Verify that the pagination works correctly and displays the correct number of bills per page.
 * Setup: Render the View Bills component with multiple bills.
 * Preconditions: User is authenticated and multiple bills are available.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.05
 * Number: TC 13.03
 
@@ -1211,8 +1219,8 @@
 * Objective: Verify that the Inbox component renders correctly with messages.
 * Setup: Render the Inbox component.
 * Preconditions: User is authenticated.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.08
 * Number: TC 14.01
 
@@ -1222,8 +1230,8 @@
 * Objective: Verify that the loading spinner is displayed while messages are being fetched.
 * Setup: Render the Inbox component before fetching data.
 * Preconditions: User is authenticated.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.08
 * Number: TC 14.02
 
@@ -1233,8 +1241,8 @@
 * Objective: Verify that the pagination works correctly in the Inbox component.
 * Setup: Render the Inbox component with multiple messages.
 * Preconditions: User is authenticated and multiple messages are available.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.08
 * Number: TC 14.03
 
@@ -1244,8 +1252,8 @@
 * Objective: Verify that clicking on a message opens the message details.
 * Setup: Render the Inbox component with messages.
 * Preconditions: User is authenticated and has messages.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 1.08
 * Number: TC 14.04
 
@@ -1257,8 +1265,8 @@
 * Objective: Verify that the admin accounts page shows all the users with their total balance and their last login.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.01
 
@@ -1268,8 +1276,8 @@
 * Objective: Verify that the admin accounts page shows all the users with their total balance and their last login.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.02
 
@@ -1279,8 +1287,8 @@
 * Objective: Verify that the change password option changes the password of the user.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.03
 * Number: TC 15.03
 
@@ -1290,8 +1298,8 @@
 * Objective: Verify that the account deletion option works.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.04
 
@@ -1301,8 +1309,8 @@
 * Objective: Verify that the add funds option works.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.01
 * Number: TC 15.05
 
@@ -1312,8 +1320,8 @@
 * Objective: Verify that searching for a user will show the users who match the search input.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.06
 
@@ -1323,8 +1331,8 @@
 * Objective: Verify that presets page has the Accounts, Transactions and Billers preset tabs.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.03
 * Number: TC 15.07
 
@@ -1334,8 +1342,8 @@
 * Objective: Verify that the account presets can be edited to have different values.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.08
 
@@ -1345,8 +1353,8 @@
 * Objective: Verify that the account presets can be added or deleted.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.09
 
@@ -1356,8 +1364,8 @@
 * Objective: Verify that the transaction presets can be edited.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.10
 
@@ -1367,8 +1375,8 @@
 * Objective: Verify that the transaction presets can be added or deleted.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.11
 
@@ -1378,8 +1386,8 @@
 * Objective: Verify that the biller presets can be edited.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+** Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.12
 
@@ -1389,8 +1397,8 @@
 * Objective: Verify that the biller presets can be added or deleted.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.13
 
@@ -1400,8 +1408,8 @@
 * Objective: Verify that the new bills can be created.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.03
 * Number: TC 15.14
 
@@ -1411,8 +1419,8 @@
 * Objective: Verify that the bills can be set be preset.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 5 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.04
 * Number: TC 15.15
 
@@ -1422,8 +1430,8 @@
 * Objective: Verify that the bills can be assigned to users.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.04
 * Number: TC 15.16
 
@@ -1433,8 +1441,8 @@
 * Objective: Verify that the bills can be unassigned to users.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.04
 * Number: TC 15.17
 
@@ -1444,8 +1452,8 @@
 * Objective: Verify that the bills can be deleted.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.04
 * Number: TC 15.18
 
@@ -1455,8 +1463,8 @@
 * Objective: Verify that new content can be added.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.19
 
@@ -1466,8 +1474,8 @@
 * Objective: Verify that preexisting content can be edited.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.20
 
@@ -1477,7 +1485,7 @@
 * Objective: Verify that preexisting content can be deleted.
 * Setup: Render the admin page.
 * Preconditions: User is an admin.
-* Time Constraint Max: 2 Minutes
-* Time Constraint Min: 5 Minutes
+* Time Constraint Max: 8 seconds
+* Time Constraint Min: 2 seconds
 * User Story: US 2.02
 * Number: TC 15.21
