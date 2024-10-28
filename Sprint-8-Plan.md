@@ -1,5 +1,8 @@
 # Sprint 8 Plan
 
+**Prepared on**: 23/10/2024  
+**Link to Meeting**: [Sprint 8 Planning Meeting 22‐10‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-22‐10‐2024)
+
 ## Overview
 
 Sprint 8 is the final sprint for the project, focused on completing all remaining functionalities, enhancing project security, and polishing the application in preparation for the final deployment. This sprint will also involve finalizing documentation and conducting extensive testing to ensure stability and quality. Additionally, the team will prepare the project handover materials and complete repository readme.
