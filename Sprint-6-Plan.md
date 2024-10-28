@@ -1,5 +1,8 @@
 # Sprint 6 Plan
 
+**Prepared on**: 05/10/2024  
+**Link to Meeting**: [Progress Checkup & Sprint 6 Planning Meeting 04‐10‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-04‐10‐2024)
+
 ## Overview
 
 Sprint 6 is focused on completing all remaining functionalities, polishing the application, and fixing bugs to ensure the system is ready for the second deployment at the end of the sprint. This will be a **short 1-week sprint**, during which the team will concentrate on finalizing admin features, addressing client feedback, and ensuring the application is bug-free and ready for deployment.
