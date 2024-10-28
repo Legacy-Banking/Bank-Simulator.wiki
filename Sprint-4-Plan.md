@@ -1,5 +1,8 @@
 # Sprint 4 Plan
 
+**Prepared on**: 13/09/2024  
+**Link to Meeting**: [Sprint 4 Planning Meeting 13‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-13‐09‐2024) 
+
 ## Overview
 
 Sprint 4 focuses on completing key functionality and preparing the banking application for its first deployment. The team aims to have a version of the website ready for the client to interact with, enabling more feedback before the final implementation stages. This sprint will ensure critical features like **BPAY** and **Bills payment** are fully functional, alongside polishing existing pages (Dashboard, Transaction History, Landing Pages) to make them bug-free. **Sprint duration** was agreed to be **1 week** to allow for rapid feedback and iteration.
