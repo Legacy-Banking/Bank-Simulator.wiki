@@ -1,5 +1,13 @@
 # Sprint 4 Retrospective
 
+**Date**: 20/09/2024  
+**Attendees**:  
+- Khye Shen Tan  
+- Aidan Chong  
+- Saite Guo  
+- Fredrick Yang  
+- Samuel Qi  
+
 ## Overview
 
 Sprint 4 focused on finalizing the core features of the banking application and preparing it for the first client-facing deployment. The team successfully deployed the website with the intended features, including BPAY, Bills, and card functionality. While most tasks were completed, a few areas for improvement were identified, particularly around testing and bug fixing.
