@@ -1,5 +1,13 @@
 # Sprint 1 Retrospective
 
+**Date**: 16/08/2024  
+**Attendees**:  
+- Khye Shen Tan  
+- Aidan Chong  
+- Saite Guo  
+- Fredrick Yang  
+- Samuel Qi  
+
 ## Overview
 
 Sprint 1 focused on laying the groundwork for the project, including model creation, roadmap development, UI research and drafting, and setting up the project repository. While the team made significant progress in these areas, there were some areas identified for improvement as we move into Sprint 2.
