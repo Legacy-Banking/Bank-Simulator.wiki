@@ -1,5 +1,8 @@
 # Sprint 3 Plan
 
+**Prepared on**: 31/08/2024  
+**Link to Meeting**: [Client Meeting & Sprint 3 Planning 30‐08‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-30‐08‐2024)
+
 ## Overview
 
 Sprint 3 focuses on completing the backlog from Sprint 2, implementing new pages, and connecting frontend functionalities with the backend. This sprint is crucial for finalizing the main features of the banking application, ensuring that both the UI and backend are fully integrated. The team has agreed on a **2-week sprint duration** to address the outstanding tasks and new requirements.
