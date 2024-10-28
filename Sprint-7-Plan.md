@@ -1,5 +1,8 @@
 # Sprint 7 Plan
 
+**Prepared on**: 12/10/2024  
+**Link to Meeting**: [Client & Sprint 7 Planning Meeting 11‐10‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-11‐10‐2024)
+
 ## Overview
 
 Sprint 7 will focus on finalizing client feedback, polishing the web application for demo deployment, and completing any outstanding functionalities from Sprint 6. This will be a **short 1-week sprint**, aimed at ensuring the system is fully functional, visually polished, and ready for presentation demonstration. Additionally, a significant part of this sprint will involve preparing the project presentation, including creating scripts, slides, and organizing the presentation flow.
