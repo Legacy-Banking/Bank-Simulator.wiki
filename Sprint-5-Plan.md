@@ -1,5 +1,8 @@
 # Sprint 5 Plan
 
+**Prepared on**: 21/09/2024  
+**Link to Meeting**: [Client Meeting & Sprint 5 Planning Meeting 20‐09‐2024](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Meeting-20‐09‐2024)
+
 ## Overview
 
 Sprint 5 focuses on addressing client feedback and completing key banking functionalities while making significant progress on the admin system. The primary objectives include refining the user experience based on the client's input and advancing admin-related features. This sprint will last for **2 weeks**, giving the team enough time to implement the required changes and build static admin pages, adding functionality as time permits.
