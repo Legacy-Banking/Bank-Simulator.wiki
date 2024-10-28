@@ -1,5 +1,13 @@
 # Sprint 3 Retrospective
 
+**Date**: 13/09/2024  
+**Attendees**:  
+- Khye Shen Tan  
+- Aidan Chong  
+- Saite Guo  
+- Fredrick Yang  
+- Samuel Qi  
+
 ## Overview
 
 Sprint 3 focused on finalizing key banking pages and integrating them with the backend. Although several pages were styled and functional, the team encountered challenges in fully connecting the frontend to the backend. The difficulties stemmed from unclear communication regarding integration requirements. Despite these setbacks, significant progress was made on core functionalities and UI elements.
