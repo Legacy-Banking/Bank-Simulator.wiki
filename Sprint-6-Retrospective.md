@@ -1,5 +1,13 @@
 # Sprint 6 Retrospective
 
+**Date**: 11/10/2024  
+**Attendees**:  
+- Khye Shen Tan  
+- Aidan Chong  
+- Saite Guo  
+- Fredrick Yang  
+- Samuel Qi  
+
 ## Overview
 
 Sprint 6 focused on finalizing all remaining functionalities, polishing the application, and fixing bugs to prepare for the second deployment. Although this sprint was only 1 week long, the team made substantial progress in completing key tasks, particularly the admin features, while ensuring the application was ready for deployment. Despite some challenges, most tasks were successfully completed, leaving only a few unfinished due to unexpected bugs.
