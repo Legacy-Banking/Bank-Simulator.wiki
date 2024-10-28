@@ -1,5 +1,13 @@
 # Sprint 7 Retrospective
 
+**Date**: 22/10/2024  
+**Attendees**:  
+- Khye Shen Tan  
+- Aidan Chong  
+- Saite Guo  
+- Fredrick Yang  
+- Samuel Qi  
+
 ## Overview
 
 Sprint 7 was a pivotal sprint, dedicated to finalizing client feedback, polishing the web application for demo deployment, and preparing for the project presentation. This sprint was short but impactful, with a strong focus on refining functionalities, addressing client feedback, and creating a cohesive and engaging presentation. Our thorough planning, attention to detail, and consistent team communication ensured a successful sprint.
