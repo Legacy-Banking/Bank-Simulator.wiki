@@ -22,7 +22,7 @@ The following page is a compilation of the models located on the team [Figma pag
 ![image](https://github.com/user-attachments/assets/dc95185b-612e-4717-b9c9-02f2a3e8d36d)
 
 ### System Model
-![image](https://github.com/user-attachments/assets/5658ecc7-5547-4e77-9f94-c97deb7265a3)
+![image](https://github.com/user-attachments/assets/65f49880-0fb7-4698-9a06-8e65df2e2f20)
 
 ### Do-Be-Feel List
 | As a:  | Do | Be | Feel |
