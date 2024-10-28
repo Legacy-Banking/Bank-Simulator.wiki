@@ -1,5 +1,13 @@
 # Sprint 2 Retrospective
 
+**Date**: 30/08/2024  
+**Attendees**:  
+- Khye Shen Tan  
+- Aidan Chong  
+- Saite Guo  
+- Fredrick Yang  
+- Samuel Qi  
+
 ## Overview
 
 Sprint 2 focused on advancing UI development and preparing the backend for integration with the frontend. While some progress was made, the team faced challenges related to task estimation and time management, which affected the completion of all planned tasks. Despite these hurdles, valuable lessons were learned that will inform future sprints.
