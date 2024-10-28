@@ -1,3 +1,166 @@
+# Table of Contents
+
+- **Landing Page Tests**
+  - [Landing page title rendering](#tc-1.01)
+  - [Landing page unauthorized user button rendering](#tc-1.02)
+  - [Landing page authorized user button rendering](#tc-1.03)
+  - [Landing page image rendering](#tc-1.04)
+  - [Landing page link (Resources)](#tc-1.05)
+  - [Landing page link image (Resources)](#tc-1.06)
+  - [Landing page link (Phishing)](#tc-1.07)
+  - [Landing page link image (Phishing)](#tc-1.08)
+  - [Landing page link (SeniorsIT)](#tc-1.09)
+  - [Landing page link image (SeniorsIT)](#tc-1.10)
+
+- **About Us Page Tests**
+  - [About us page image (Senior)](#tc-2.01)
+  - [About us page image (Khye)](#tc-2.02)
+  - [About us page image (Aidan)](#tc-2.03)
+  - [About us page image (Sam)](#tc-2.04)
+  - [About us page image (Fred)](#tc-2.05)
+  - [About us page image (Seth)](#tc-2.06)
+
+- **Root Navbar Tests**
+  - [Root pages unauthorized user navbar rendering](#tc-3.01)
+  - [Root pages authorized user navbar rendering](#tc-3.02)
+  - [Root navbar link (Home)](#tc-3.03)
+  - [Root navbar link (About Us)](#tc-3.04)
+  - [Root navbar link (Resources)](#tc-3.05)
+  - [Root navbar link (Log in)](#tc-3.06)
+  - [Root navbar simulation warning](#tc-3.07)
+  - [Special navbar simulation warning](#tc-3.08)
+
+- **Login Page Tests**
+  - [Login form submission with valid credentials](#tc-4.01)
+  - [Login form submission with invalid credentials](#tc-4.02)
+  - [Rendering error message on invalid login](#tc-4.03)
+  - [Login button loading state](#tc-4.04)
+  - [Login page link (Sign Up)](#tc-4.05)
+
+- **Sign-Up Page Tests**
+  - [Sign-up form submission with empty username](#tc-5.01)
+  - [Sign-up form submission with username longer than 245 characters](#tc-5.02)
+  - [Sign-up form submission with empty password](#tc-5.03)
+  - [Sign-up form submission with password shorter than 6 characters](#tc-5.04)
+  - [Sign-up form submission with password longer than 72 characters](#tc-5.05)
+  - [Valid sign-up form submission](#tc-5.06)
+  - [Sign-up page link (Login)](#tc-5.07)
+
+- **User Navbar Tests**
+  - [User navbar link (Dashboard)](#tc-6.01)
+  - [User navbar link (Transaction History)](#tc-6.02)
+  - [User navbar link (Cards)](#tc-6.03)
+  - [User navbar link (Transfer & Pay)](#tc-6.04)
+  - [User navbar link (Transfer funds)](#tc-6.05)
+  - [User navbar link (Pay Anyone)](#tc-6.06)
+  - [User navbar link (BPAY)](#tc-6.07)
+  - [User navbar link (Bills)](#tc-6.08)
+  - [User navbar link (Inbox)](#tc-6.09)
+  - [User navbar link (Logo)](#tc-6.10)
+  - [User navbar link (Log Out)](#tc-6.11)
+  - [User navbar log out user ID update](#tc-6.12)
+  - [User navbar inbox notifications](#tc-6.13)
+  - [User navbar simulation warning](#tc-6.14)
+
+- **Dashboard Tests**
+  - [Dashboard user ID](#tc-7.01)
+  - [Dashboard personal account BSB](#tc-7.02)
+  - [Dashboard personal account number](#tc-7.03)
+  - [Dashboard personal account balance](#tc-7.04)
+  - [Dashboard personal account link](#tc-7.05)
+  - [Dashboard savings account BSB](#tc-7.06)
+  - [Dashboard savings account number](#tc-7.07)
+  - [Dashboard savings account balance](#tc-7.08)
+  - [Dashboard savings account link](#tc-7.09)
+  - [Dashboard credit account balance](#tc-7.10)
+  - [Dashboard credit account link](#tc-7.11)
+  - [Dashboard credit total balance](#tc-7.12)
+
+- **Transaction History Tests**
+  - [Transaction history account selection dropdown](#tc-8.01)
+  - [Transaction history personal account details render](#tc-8.02)
+  - [Transaction history savings account details render](#tc-8.03)
+  - [Transaction history credit account details render](#tc-8.04)
+  - [Transaction history date selection](#tc-8.05)
+  - [Transaction history download statement](#tc-8.06)
+  - [Transaction history significant change](#tc-8.07)
+  - [Transaction history details](#tc-8.08)
+
+- **Cards Page Tests**
+  - [Number of cards](#tc-9.01)
+  - [Card details (Card number)](#tc-9.02)
+  - [Card details (User ID)](#tc-9.03)
+  - [Card details (Expiry date)](#tc-9.04)
+  - [Card details (CVV)](#tc-9.05)
+  - [Card details (Type)](#tc-9.06)
+  - [Card max spending (Debit)](#tc-9.07)
+  - [Card max spending (Credit)](#tc-9.08)
+
+- **Transfer Funds Page Tests**
+  - [Transfer funds from account dropdown](#tc-10.01)
+  - [Transfer funds to account dropdown](#tc-10.02)
+  - [Transfer funds form submission to the same account](#tc-10.03)
+  - [Transfer funds form submission with empty from account](#tc-10.04)
+  - [Transfer funds form submission with empty to account](#tc-10.05)
+  - [Transfer funds form submission with empty amount](#tc-10.06)
+  - [Transfer funds form submission with insufficient balance](#tc-10.07)
+  - [Transfer funds form submission with invalid amount](#tc-10.08)
+  - [Transfer funds form submission success](#tc-10.09)
+
+- **Pay Anyone Page Tests**
+  - [Pay anyone form submission with empty from account](#tc-11.01)
+  - [Pay anyone form submission with invalid BSB](#tc-11.02)
+  - [Pay anyone form submission with invalid account number](#tc-11.03)
+  - [Pay anyone form submission with empty amount](#tc-11.04)
+  - [Pay anyone form submission with invalid amount](#tc-11.05)
+  - [Pay anyone form submission success](#tc-11.06)
+
+- **BPAY Form Tests**
+  - [BPAY form submission select biller](#tc-12.01)
+  - [BPAY form submission empty biller](#tc-12.02)
+  - [BPAY form submission empty from account](#tc-12.03)
+  - [BPAY form submission invalid amount](#tc-12.04)
+  - [BPAY form submission success](#tc-12.05)
+  - [BPAY form submission schedule payment empty date](#tc-12.06)
+  - [BPAY form submission recurring payment empty frequency](#tc-12.07)
+  - [BPAY form submission recurring payment empty date](#tc-12.08)
+  - [BPAY form submission recurring payment empty payment number](#tc-12.09)
+  - [BPAY form submission recurring payment number of payments](#tc-12.10)
+
+- **View Bills Tests**
+  - [View Bills Component Rendering](#tc-13.01)
+  - [Loading Spinner in View Bills](#tc-13.02)
+  - [Pagination Functionality in View Bills](#tc-13.03)
+
+- **Inbox Tests**
+  - [Inbox Component Rendering](#tc-14.01)
+  - [Loading Spinner in Inbox](#tc-14.02)
+  - [Pagination Functionality in Inbox](#tc-14.03)
+  - [Inbox Message Details](#tc-14.04)
+
+- **Admin Page Tests**
+  - [Admin view accounts](#tc-15.01)
+  - [Admin change password](#tc-15.03)
+  - [Admin delete account](#tc-15.04)
+  - [Admin add funds](#tc-15.05)
+  - [Admin search user](#tc-15.06)
+  - [Admin preset options](#tc-15.07)
+  - [Admin account preset edit](#tc-15.08)
+  - [Admin account preset add/delete](#tc-15.09)
+  - [Admin transaction preset edit](#tc-15.10)
+  - [Admin transaction preset add/delete](#tc-15.11)
+  - [Admin biller preset edit](#tc-15.12)
+  - [Admin biller preset add/delete](#tc-15.13)
+  - [Admin create bills](#tc-15.14)
+  - [Admin bill preset](#tc-15.15)
+  - [Admin bill assign](#tc-15.16)
+  - [Admin bill unassign](#tc-15.17)
+  - [Admin bill delete](#tc-15.18)
+  - [Admin content management add](#tc-15.19)
+  - [Admin content management edit](#tc-15.20)
+  - [Admin content management delete](#tc-15.21)
+
+
 1. Landing page title rendering
 * Test Type: Unit
 * Execution Type: Automated
