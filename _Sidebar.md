@@ -1,4 +1,5 @@
 - [Home](https://github.com/Legacy-Banking/Bank-Simulator/wiki)
+- [Handover](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Handover-Document)
 - [Models](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models)
    - [Domain Class Diagram (Client's Old Website)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Domain-Class-Diagram-Old-Website)
    - [Persona (User)](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Persona-User)
