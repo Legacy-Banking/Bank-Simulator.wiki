@@ -20,32 +20,36 @@ The Banking Simulator is a web application designed to help seniors learn how to
 
 ### Project Features
 
-The Banking Simulator offers a comprehensive set of features designed to simulate real-world banking scenarios:
+The Banking Simulator offers a comprehensive set of features designed to simulate real-world banking scenarios.
 
-- **Account Management**
-  - Open a bank account with a client name and password.
-  - Manage multiple bank accounts (personal, business, savings).
-  - View unique BSB and account numbers for each account.
+#### Account Management
+- **Account Creation**: Open a bank account with a client name and password.
+- **Multi-Account Support**: Manage multiple bank accounts (personal, savings, credit).
+- **Account Details**: View unique BSB and account numbers for each account.
 
-- **User Interface**
-  - Simple and modern design for easy navigation.
-  - Mobile-friendly UI for accessibility on various devices.
+#### User Interface
+- **Modern and Simple Design**: Provides a clean, intuitive layout for easy navigation.
+- **Mobile Accessibility**: Responsive UI for use on various devices.
 
-- **Transaction Capabilities**
-  - View recent transactions.
-  - Transfer funds between accounts.
-  - Pay anyone using transfer methods.
-  - Use BPAY for bill payments.
-  - Receive notifications for upcoming bills.
+#### Transaction Capabilities
+- **View Transactions**: Access recent transaction history.
+- **Fund Transfer**: Transfer funds between accounts within the simulator.
+- **Pay Anyone**: Send money to other accounts using transfer methods.
+- **BPAY for Bills**: Pay bills securely using BPAY functionality.
+- **Card Payments**: Make payments using linked cards.
+- **Scheduled and Recurring Payments**: Set up automatic payments for convenience.
 
-- **Additional Features**
-  - Schedule payments and manage recurring transactions.
-  - Download PDF statements for record-keeping.
-  - Admin system for managing accounts and transactions, including:
-    - Creating and uploading bills.
-    - Adding extra funds to accounts.
-    - Editing default transactions.
-    - Deleting and creating accounts.
+#### Additional Features
+- **Downloadable PDF Statements**: Download PDF statements for transaction records.
+- **Inbox**: Receive alerts for upcoming bill payments.
+
+#### Admin System
+- **Account and Transaction Management**: Admins can manage user accounts and transactions.
+  - **Bill Management**: Create and assign bills for users.
+  - **Fund Management**: Add extra funds to user accounts.
+  - **Edit Default Transactions**: Configure and update default transactions for accounts.
+  - **Account Creation and Deletion**: Admins can create and delete accounts as needed.
+  - **Content Management System (CMS)**: Admins can edit text on the landing pages based on content in the CMS table.
 
 ### Goals and Objectives
 
