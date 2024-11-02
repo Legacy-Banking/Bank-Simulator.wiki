@@ -19,16 +19,33 @@
 The **Banking Simulator** is a web application developed to help seniors learn to navigate and use online banking systems. It provides a secure, realistic environment to simulate online banking tasks such as logging in, managing accounts, making transactions, and scheduling payments. The application aims to boost digital literacy and user confidence, enabling older adults to manage their finances independently.
 
 ## 2. Demo Link
-Access the live demo here: [Banking Simulator](https://example.vercel.app)
+Access the live demo here: [LearntoBank](https://learn-to-bank.vercel.app)
 
-## 3. Features and User Stories
-Key features of the Bank Simulator are organized by user stories across sprints:
+## 3. Features
 
-- **Account Management**: Create, view, and manage multiple accounts (personal, business, savings).
-- **User Interface**: Modern, user-friendly, and mobile-responsive UI design.
-- **Transactions**: View transaction history, transfer funds, Pay Anyone, BPAY, and bill notifications.
-- **Scheduled Payments**: Set up and manage recurring transactions.
-- **Admin Features**: Admin dashboard to manage accounts, transactions, and system settings.
+The Banking Simulator provides a comprehensive set of features that simulate real-world banking scenarios in a secure, user-friendly environment:
+
+- **Account Management**:
+  - Users can view and manage multiple accounts (personal, savings, and credit), each with unique balances, BSB, and account numbers.
+  - Access to detailed transaction history for each account, with options to filter by month and download history as needed.
+
+- **Transactions**:
+  - **Transfer Funds**: Allows users to transfer money between their own accounts, facilitating internal account management.
+  - **Pay Anyone**: Enables payments to other users’ accounts, supporting secure peer-to-peer transfers.
+  - **BPAY**: Users can pay bills using BPAY, manage and save billers, and set up scheduled payments for convenience.
+
+- **Bill and Inbox Management**:
+  - **Bill Viewing**: Users can view and track the status of their bills, including pending, paid, and overdue bills.
+  - **Inbox Notifications**: Users receive inbox messages for critical updates, such as new bill assignments or completed scheduled payments, helping them stay informed.
+
+- **Admin System**:
+  - **User Account Management**: Admins have oversight over all user accounts, with abilities to create, edit, and manage users' financial data.
+  - **Bill Creation and Assignment**: Admins can create and assign bills to user accounts, ensuring accurate and timely billing.
+  - **Content Management System (CMS)**: Admins can edit and manage content within the simulator, keeping information current and relevant.
+  - **Preset Account Management**: Admins can define preset account configurations for new accounts during the sign-up process.
+
+- **Landing Page Resources**:
+  - The landing page provides users with helpful resources, including instructional videos that guide them through various features of the website, enhancing their learning experience and confidence in online banking.
 
 For a full list of user stories, refer to the exported PDF document in `docs/user_stories.pdf`.
 
@@ -50,25 +67,19 @@ This section documents notable updates throughout the project, organized by spri
 A traceability matrix connecting requirements, user stories, test cases, and code files is provided in `docs/traceability_matrix.pdf`. This ensures each feature and requirement is accounted for in development and testing.
 
 ## 8. Key Algorithms
-1. **Account Management Logic**: Code in `src/utils/accountManagement.js` governs actions like account creation, retrieval, and deletion.
-2. **Transaction Validation**: Located in `src/utils/transactionValidation.js`, this algorithm checks user inputs, ensuring validity for fund transfers.
-3. **Recurring Payment System**: `src/utils/recurringPayment.js` manages scheduled and recurring payments, with notifications for due dates.
-4. **Data Import from Supabase**: Integration of third-party data from Supabase occurs in `src/services/supabaseIntegration.js`, managing API calls and updates.
+
+idk
 
 ## 9. System Architecture and Key Classes
-The application is organized by layers:
 
-- **Presentation Layer**: UI components managed in `src/components/`.
-- **Application Layer**: Business logic implemented in `src/services/` and `src/utils/`.
-- **Data Layer**: Database models and API calls managed in `src/database/`.
+idk
 
 ### Key Classes:
-- **UserService**: Manages authentication and session control.
-- **TransactionService**: Controls fund transfer and payment functions.
-- **AccountService**: Oversees account-related operations (creating, updating, viewing).
+
+maybe list of the actions?
 
 ## 10. Database Structure
-The database schema, implemented in Supabase, includes tables for accounts, transactions, users, and notifications, and is connected by foreign keys where appropriate. An Entity-Relationship Diagram (ERD) is available in `docs/database_erd.pdf`.
+The database schema, implemented in Supabase, includes tables for accounts, transactions, users, and many more. An Entity-Relationship Diagram (ERD) is available in `docs/database_erd.pdf`. View the Supabase for more information.
 
 ## 11. Deployment Guidelines
 For deployment and configuration instructions, please refer to the more comprehensive information in the `README.md` file.
