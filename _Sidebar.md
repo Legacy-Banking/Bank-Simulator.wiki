@@ -86,4 +86,5 @@
        - [Additional Funds](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Additional-Funds)
        - [Content Management](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Content-Management)
 
+- [Changelog](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Changelog)
 
