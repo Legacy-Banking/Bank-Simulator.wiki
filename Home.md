@@ -53,11 +53,13 @@ The Banking Simulator offers a comprehensive set of features designed to simulat
 
 ### Goals and Objectives
 
-- **Goal 1**: Develop an intuitive user interface that closely mimics real-world online banking systems, making it easier for users to navigate and learn.
+- **Goal 1**: Develop an intuitive user interface that closely mimics real-world online banking systems, making it easy for users to navigate, learn, and build confidence in online banking tasks.
 
-- **Goal 2**: Create interactive tutorials that cover essential banking tasks, such as bill payments and fund transfers, to guide users through the learning process.
+- **Goal 2**: Provide interactive, step-by-step tutorials covering essential banking activities such as bill payments, fund transfers, and account management to guide users through each process and reinforce learning.
 
-- **Goal 3**: Implement a secure and accessible system that accommodates users with varying levels of technical expertise, ensuring that everyone can benefit from the application.
+- **Goal 3**: Ensure robust security and accessibility, accommodating users with varying levels of technical expertise. The application should be secure and user-friendly for all skill levels, from beginners to advanced users.
+
+- **Goal 4**: Facilitate classroom instruction with an admin system that allows educators to monitor user activity, assign specific tasks, and manage student accounts. This feature will enable clients to use the application effectively as a teaching tool in their classes, providing oversight and support to learners as they progress.
 
 ### Roadmap
 
