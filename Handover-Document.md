@@ -1,17 +1,17 @@
 # LeanrtoBank Handover Document
 
 ## Table of Contents
-1. [Project Overview](#project-overview)
-2. [Demo Link](#demo-link)
-3. [Features and User Stories](#features-and-user-stories)
-4. [Documentation](#documentation)
-5. [System Requirements](#system-requirements)
-6. [Changelog](#changelog)
-7. [Traceability Matrix](#traceability-matrix)
-8. [Key Algorithms](#key-algorithms)
-9. [System Architecture and Key Classes](#system-architecture-and-key-classes)
-10. [Database Structure](#database-structure)
-11. [Deployment Guidelines](#deployment-guidelines)
+1. [Project Overview](#1-project-overview)
+2. [Demo Link](#2-demo-link)
+3. [Features and User Stories](#3-features-and-user-stories)
+4. [Documentation](#4-documentation)
+5. [System Requirements](#5-system-requirements)
+6. [Changelog](#6-changelog)
+7. [Traceability Matrix](#7-traceability-matrix)
+8. [Key Algorithms](#8-key-algorithms)
+9. [System Architecture and Key Classes](#9-system-architecture-and-key-classes)
+10. [Database Structure](#10-database-structure)
+11. [Deployment Guidelines](#11-deployment-guidelines)
 
 ---
 
