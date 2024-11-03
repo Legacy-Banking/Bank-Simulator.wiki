@@ -61,7 +61,7 @@ For a full list of user stories, refer to the exported PDF document in `docs/use
 - **Other Tools**: Visual Studio Code, Git, GitHub Projects
 
 ## 6. Changelog
-This section documents notable updates throughout the project, organized by sprint milestones. Key changes, bug fixes, and feature additions are detailed in the `CHANGELOG.md` file in the root directory.
+This section documents notable updates throughout the project, organized by sprint milestones. Key changes, bug fixes, and feature additions are detailed in the `CHANGELOG.md` file in the root directory and also [here in the wiki](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Changelog).
 
 ## 7. Traceability Matrix
 A traceability matrix connecting requirements, user stories, test cases, and code files is provided in `docs/traceability_matrix.pdf`. This ensures each feature and requirement is accounted for in development and testing.
