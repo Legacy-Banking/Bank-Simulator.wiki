@@ -87,4 +87,5 @@
        - [Content Management](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Frontend-Design-(prototypes)#Content-Management)
 
 - [Changelog](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Changelog)
+- [Traceability Matric](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Traceability-Matric)
 
