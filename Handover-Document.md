@@ -3,7 +3,7 @@
 ## Table of Contents
 1. [Project Overview](#1-project-overview)
 2. [Demo Link](#2-demo-link)
-3. [Features and User Stories](#3-features-and-user-stories)
+3. [Features](#3-features)
 4. [Documentation](#4-documentation)
 5. [System Requirements](#5-system-requirements)
 6. [Changelog](#6-changelog)
