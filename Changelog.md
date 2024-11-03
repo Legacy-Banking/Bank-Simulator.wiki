@@ -5,28 +5,26 @@
 **Release Date**: Sprint 7 (Completed 22/10/2024)
 
 ### Overview
-This version prepares the application for the final demo deployment, focusing on polishing, presentation preparation, and finalizing functionalities. The emphasis is on delivering a complete, user-ready product with all core features and a polished interface for client review.
+This version prepares the application for the final demo deployment, focusing on presentation polish, finalizing functionalities, and enhancing user experience for client review.
 
 ### Key Features
-- **Demo-Ready Deployment**: The application is polished and deployed with all essential functionalities for a seamless user experience.
-- **Enhanced Inbox & Account Balance Updates**: Addressed sorting issues in account and transaction presets and implemented the ability to edit user passwords.
-- **Polished Presentation Materials**: Created presentation script, slides, and flow to effectively demonstrate project highlights and achievements.
-- **UI/UX Improvements**: Restyled admin pages, improved pagination, and fixed bugs related to account and card sorting.
+- **Demo-Ready Deployment**: Deployed the application with all essential functionalities for a seamless user experience. *(User Stories: [1.13a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.18](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Enhanced Inbox & Account Balance Updates**: Fixed sorting issues in account and transaction presets and added the ability for users to edit passwords. *(User Stories: [1.06](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.05](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.09](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Polished Presentation Materials**: Created a demo script, slides, and QR codes for a smooth and interactive presentation.
+- **UI/UX Improvements**: Restyled admin pages, improved pagination, and fixed sorting bugs in accounts and cards. *(User Stories: [2.01](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [2.02](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ### Key Changes
-- feature development from user story [demo-ready deployment, enhanced inbox & account balance updates]
-- feature development from user story [UI/UX improvements: polished admin pages and final pagination adjustments]
-- feature development from user story [final presentation materials: script, slides, flow]
-- bugfix at user story [sorting issues in account presets and admin dashboard]
-- feature development from user story [interactive QR codes for presentation engagement]
+- **Feature Development**: Based on user stories [1.08](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.21](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories) for enhanced inbox and account information.
+- **UI/UX Improvements**: Addressed layout and functionality issues across the app based on user feedback.
+- **Presentation Enhancements**: Added QR codes and resources to improve client engagement.
 
 ### Improvements
-- **Interactive Presentation Elements**: QR codes and resource videos added to enhance presentation engagement and usability.
-- **Final Bug Fixes and Polishing**: Addressed critical issues and refined UI consistency for an improved client demonstration.
+- **Interactive Elements for Presentation**: QR codes and resource videos added for better presentation engagement. *(User Story: [1.10](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Final Bug Fixes**: Resolved critical issues in account sorting and UI consistency. *(User Stories: [1.05](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.21](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ### Known Issues
-- **Pending Inbox Notifications**: Inbox notifications for scheduled and recurring payments will need further work post-demo.
-- **Late-Stage Bug Fixes**: Last-minute bugs in admin dashboard and account management were managed, but further proactive testing was noted as an improvement area for future projects.
+- **Pending Inbox Notifications**: Notifications for scheduled and recurring payments still need further development. *(User Stories: [1.08](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.04a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.04b](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Late-Stage Bug Fixes**: Minor admin bugs identified, highlighting the need for proactive testing in future projects. *(User Story: [2.05](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ---
 
@@ -34,28 +32,26 @@ This version prepares the application for the final demo deployment, focusing on
 **Release Date**: Sprint 6 (Completed 11/10/2024)
 
 ### Overview
-This version finalizes all admin functionalities, addresses remaining client feedback, and prepares the application for a demo deployment. The focus is on ensuring a polished, user-ready product with seamless admin controls and improved user experience.
+This version finalizes admin functionalities, incorporating client feedback to ensure a polished product ready for demo deployment.
 
 ### Key Features
-- **Admin User Management**: Fully functional Admin Dashboard with options to manage user accounts, transactions, and presets.
-- **Auto Deletion of Inactive Accounts**: Inactive accounts are now automatically deleted after 10 weeks, aiding in user data management.
-- **Polishing and Bug Fixes**: UI consistency improvements and major bug fixes for validation, zero-transaction issues, and general app stability.
-- **Schedule and Recurring Payments**: Enhanced support for scheduled and recurring payments, though inbox notifications are still pending.
+- **Admin User Management**: Fully functional Admin Dashboard for managing user accounts, transactions, and presets. *(User Stories: [2.01](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [2.02](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Auto Deletion of Inactive Accounts**: Accounts inactive for 10 weeks are now deleted, aiding data management. *(User Story: [2.02](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Recurring Payment Enhancements**: Added support for scheduled and recurring payments, although some inbox notifications remain incomplete. *(User Stories: [1.04a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.03a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **UI Consistency and Bug Fixes**: Improved UI across admin pages, addressing validation and stability issues. *(User Stories: [1.06](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.18](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ### Key Changes
-- feature development from user story [fully functional admin dashboard, user management enhancements]
-- feature development from user story [auto-delete for inactive accounts]
-- feature development from user story [scheduled & recurring payment support]
-- bugfix at user story [zero-transaction validation]
-- bugfix at user story [UI consistency improvements and stability fixes]
+- **Feature Development**: Implemented admin dashboard improvements based on user stories [2.01](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [2.02](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories).
+- **Recurring Payments**: Enhanced recurring payment options from user story [1.03a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories).
+- **Bug Fixes**: Addressed validation and UI stability issues across user account management.
 
 ### Improvements
-- **Increased UI Consistency**: Ensured a visually cohesive experience across all admin pages and polished the main user interface.
-- **Test Case Expansion**: Additional test cases for newly added features and bug fixes.
+- **Test Coverage Expansion**: Added test cases for new features and fixed bugs, covering admin and user functions.
+- **UI Polishing**: Enhanced interface consistency across admin pages for a cohesive experience. *(User Stories: [1.06](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.18](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ### Known Issues
-- **Incomplete Inbox Notifications for Scheduled Payments**: Inbox notifications for scheduled and recurring payments remain partially implemented.
-- **Limited Time for Final Bug Fixes**: Some critical bug fixes were delayed, pushing additional testing needs to the next sprint.
+- **Pending Notifications for Scheduled Payments**: Full inbox notification integration for scheduled payments remains pending. *(User Stories: [1.08](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.04a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Time Constraints on Bug Fixes**: Some fixes were delayed, requiring further testing in the next sprint.
 
 ---
 
@@ -63,30 +59,27 @@ This version finalizes all admin functionalities, addresses remaining client fee
 **Release Date**: Sprint 5 (Completed 04/10/2024)
 
 ### Overview
-This version focuses on enhancing user experience by addressing client feedback, polishing existing features, and expanding admin functionalities. Key banking pages like Inbox and Card Payments are completed, with significant progress made on the admin system, though some functionality is still pending.
+This version focuses on enhancing user experience by addressing client feedback, expanding admin functionalities, and completing the Inbox and Card Payment features.
 
 ### Key Features
-- **Client Feedback Updates**: Improved text readability, differentiated account types, updated authentication, and added a footer for clarity.
-- **Inbox Page**: Fully functional Inbox with notifications for user actions.
-- **Card Payment Functionality**: Users can now pay bills using card payment options.
-- **Admin Dashboard & Bill Management**: Admin users can create and assign bills and manage user accounts with preset options.
-- **Recurring and Scheduled Payments**: Implemented cron jobs to handle recurring payments and manage overdue bills automatically.
+- **Client Feedback Updates**: Improved readability, account differentiation, and footer additions based on feedback. *(User Stories: [1.21](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.18](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.10](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Inbox Page**: Functional inbox for user alerts, accessible securely. *(User Story: [1.08](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Card Payment Functionality**: Enabled bill payments through saved cards. *(User Story: [1.19](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Admin Dashboard and Bill Management**: Created admin functionalities to manage bills and assign them to users. *(User Stories: [2.03](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [2.04](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Scheduled Payments**: Implemented cron jobs for recurring payments and overdue bill management. *(User Stories: [1.03a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.04a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ### Key Changes
-- feature development from user story [feedback-driven updates: text readability, account distinctions, footer]
-- feature development from user story [fully functional inbox page]
-- feature development from user story [card payment functionality]
-- feature development from user story [admin dashboard and bill management]
-- feature development from user story [scheduled & recurring payment cron jobs]
-- bugfix at user story [UI consistency across pages]
+- **Feedback-Driven Improvements**: Enhanced UI and experience based on client feedback for improved usability. *(User Stories: [1.10](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.21](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Inbox and Card Payment**: Developed from user stories [1.08](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.19](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories) to address client needs.
+- **Admin Enhancements**: Expanded admin controls and bill management functionality. *(User Stories: [2.03](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [2.04](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ### Improvements
-- **Admin Features**: Major strides in admin system development, with key static admin pages added and partially functional for user management.
-- **Enhanced Testing**: Additional test cases added, though ongoing improvements in testing coverage are planned for future versions.
+- **Enhanced Testing**: Added tests for new admin and user features, increasing coverage.
+- **Admin System Development**: Major strides in admin features for bill management and account control. *(User Stories: [2.02](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [2.04](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ### Known Issues
-- **Partially Functional Admin Dashboard**: Some admin dashboard functionalities are still in progress.
-- **Testing and Bug Fixes**: Testing coverage was expanded but identified additional bugs requiring attention in future sprints.
+- **Incomplete Admin Dashboard Features**: Some admin features are still under development. *(User Story: [2.01](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Bug Fixes and Testing**: Continued testing identified more bugs, to be addressed in future sprints.
 
 ---
 
@@ -94,30 +87,26 @@ This version focuses on enhancing user experience by addressing client feedback,
 **Release Date**: Sprint 4 (Completed 20/09/2024)
 
 ### Overview
-This version marks the first client-facing deployment of the application. Key functionalities for BPAY, Bills, and Cards are finalized, with an emphasis on user experience improvements and debugging. CI/CD pipelines are set up for streamlined deployment.
+The first client-facing deployment delivers core banking features for BPAY, Bills, and Cards, emphasizing user experience and stability through CI/CD setup.
 
 ### Key Features
-- **BPAY and Bills Functionality**: Enabled bill payments, user-specific reference numbers, partial payments, and bill scheduling.
-- **Card Page Dynamic Integration**: Users can view and interact with their saved card information (card numbers, CVCs, etc.).
-- **Polishing and UI Improvements**: Enhanced styling and user-friendly navigation on the Dashboard, Transaction History, and Landing Pages.
-- **Login/Logout Button Update**: Visual cues based on user authentication state.
-- **Save Biller Functionality**: Billers can now be saved upon user creation, with unique reference numbers.
-- **Deployment Setup**: Initial deployment on Vercel with GitHub Actions CI/CD integration for seamless updates.
+- **BPAY and Bill Payment**: Bill payment capabilities with user-specific reference numbers and scheduling. *(User Stories: [1.02a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.04a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Card Management Integration**: Users can view and manage saved card details. *(User Story: [1.18](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **UI and Navigation Enhancements**: Polished dashboard, transaction history, and landing pages for better usability. *(User Stories: [1.21](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.06](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Save Biller Feature**: Billers can be saved for easy access on repeat payments. *(User Story: [1.20](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Deployment Setup**: Established CI/CD pipelines with Vercel and GitHub Actions for seamless updates.
 
 ### Key Changes
-- feature development from user story [BPAY, Bills, and card integration]
-- feature development from user story [dynamic card page and user authentication]
-- feature development from user story [save biller functionality]
-- bugfix at user story [UI inconsistencies]
-- feature development from user story [Vercel deployment setup with CI/CD pipeline]
+- **Feature Development**: From user stories [1.02a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.04a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.20](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories) for biller and BPAY functionality.
+- **User Authentication Enhancements**: Improved based on user stories [1.13a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.13b](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories).
 
 ### Improvements
-- **Bug Fixes**: Fixed minor UI inconsistencies and resolved navigation issues.
-- **Initial Test Cases**: Limited test cases implemented for early bug identification; additional tests to be added in subsequent versions.
+- **UI Consistency Fixes**: Addressed minor styling inconsistencies and navigation issues. *(User Stories: [1.21](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.06](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Testing Preparation**: Limited initial tests for core functions, planning further testing in future sprints.
 
 ### Known Issues
-- **Testing Delays**: Testing for deployment took longer than expected due to limited initial test cases; future sprints to focus on comprehensive test development.
-- **Incomplete Inbox and BPAY Functionality**: The Inbox page uses mock data, and some additional bill payment features remain to be polished for full integration.
+- **Testing Delays**: Due to limited initial tests, deployment validation took longer. Further tests are scheduled.
+- **Partial Inbox and BPAY Integration**: Inbox and BPAY use mock data; additional backend integration is needed. *(User Stories: [1.08](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.04a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ---
 
@@ -125,27 +114,23 @@ This version marks the first client-facing deployment of the application. Key fu
 **Release Date**: Sprint 3 (Completed 13/09/2024)
 
 ### Overview
-This version introduces core banking pages with preliminary backend connections, laying the foundation for full functionality. Integration between the frontend and backend begins, setting up user interactions for account management and transactions.
+This version introduces core banking pages with initial backend connections, preparing for full user interactions and backend integration.
 
 ### Key Features
-- **Functional Dashboard**: Users can view key banking information on a completed and fully integrated dashboard.
-- **Transaction Pages**: PayAnyone and Transfer Funds pages are completed and fully functional.
-- **Page Styling for BPAY, Inbox, View Bills, and Card**: Core UI styling for additional banking pages with partial backend integration.
-- **About Us Page**: Informative and styled About Us page added as requested by the client.
+- **Dashboard Integration**: Completed a dashboard with essential banking information. *(User Story: [1.21](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Transaction Pages**: Functional "PayAnyone" and "Transfer Funds" pages added. *(User Stories: [1.01a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.01b](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Styling for Core Pages**: Applied initial styles to BPAY, Inbox, View Bills, and Card pages. *(User Stories: [1.02a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.05](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.08](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **About Us Page**: Informative page added as per client request. *(User Story: [1.11](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ### Key Changes
-- feature development from user story [dashboard and transaction functionality]
-- feature development from user story [page styling for BPAY, Inbox, and View Bills]
-- feature development from user story [initial backend integration for transaction history]
-- bugfix at user story [navigation and UI adjustments]
-- feature development from user story [About Us page for client information]
+- **Dashboard and Transaction Integration**: Developed from user stories [1.01a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.21](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories).
+- **Initial Backend Prep**: Connected backend for dashboard and transaction history *(User Story: [1.06](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*.
 
 ### Improvements
-- **Backend Integration Preparation**: Initial backend integration for some pages, including the Transaction History page and Dashboard, providing partial backend data for UI testing and user interaction.
+- **Backend Setup**: Partial backend integration for dashboard and transaction pages.
 
 ### Known Issues
-- **Incomplete Backend Integration**: BPAY, Inbox, View Bills, and Card pages require further integration with the backend to provide real-time data.
-- **Communication Challenges**: Integration delays due to unclear requirements between frontend and backend; processes for integration to be improved in upcoming sprints.
+- **Incomplete Backend Integration**: BPAY, Inbox, View Bills, and Card pages need further backend setup. *(User Stories: [1.02a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.05](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.08](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
 
 ---
 
@@ -153,21 +138,18 @@ This version introduces core banking pages with preliminary backend connections,
 **Release Date**: Sprint 2 (Completed 30/08/2024)
 
 ### Overview
-The initial version focuses on foundational setup and core UI components, establishing the basic structure of the application. This release includes initial user interface designs and preliminary backend configurations to support future integration with the frontend.
+This foundational release focuses on setting up the core UI and backend configurations, establishing the application’s basic structure.
 
 ### Key Features
-- **Basic Account Management UI**: Developed landing, sign-in, sign-up, dashboard, and transaction history pages.
-- **User Authentication**: Setup basic authentication with a connection to Supabase for user login.
-- **Backend Configuration**: Database setup and authentication configuration on Supabase, establishing data structures to support future feature development.
-- **Project Documentation**: Initial setup of the project documentation on GitHub, including basic user stories and the Do-Be-Feel list for project vision alignment.
+- **Basic Account Management UI**: Developed core UI pages for landing, sign-in, sign-up, dashboard, and transaction history. *(User Stories: [1.13a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.13b](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.06](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **User Authentication**: Set up basic authentication using Supabase for user login. *(User Stories: [1.13a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.17](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Database Setup**: Configured Supabase with initial database structures for future development. *(User Story: [1.16](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories))*
+- **Project Documentation**: Created GitHub documentation, including user stories and Do-Be-Feel for vision alignment.
 
 ### Key Changes
-- feature development from user story [basic account management UI, landing, sign-in/sign-up, dashboard, transaction history]
-- feature development from user story [user authentication with Supabase]
-- feature development from user story [project documentation setup on GitHub]
-- bugfix at user story [project wiki organization]
-- feature development from user story [Do-Be-Feel and user stories for alignment]
+- **Core UI Setup**: From user stories [1.13a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.06](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories) for account management.
+- **Authentication Development**: Based on user stories [1.13a](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories), [1.17](https://github.com/Legacy-Banking/Bank-Simulator/wiki/User-Stories).
 
 ### Known Issues
-- **Unfinished Pages**: Main bank UI and other core functionality pages are still in progress and not connected to the backend.
-- **Basic Testing Only**: Limited test cases at this stage; a more robust testing framework to be implemented in later versions.
+- **Unfinished Pages**: Some main banking pages are in progress with limited functionality.
+- **Limited Testing**: Initial testing focused on core functionality; more testing is planned in future sprints.
