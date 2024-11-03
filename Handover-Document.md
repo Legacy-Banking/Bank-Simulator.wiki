@@ -8,10 +8,9 @@
 5. [System Requirements](#5-system-requirements)
 6. [Changelog](#6-changelog)
 7. [Traceability Matrix](#7-traceability-matrix)
-8. [Key Algorithms](#8-key-algorithms)
-9. [System Architecture and Key Classes](#9-system-architecture-and-key-classes)
-10. [Database Structure](#10-database-structure)
-11. [Deployment Guidelines](#11-deployment-guidelines)
+8. [Repository Structure](#8-repository-structure)
+9. [Database Structure](#9-database-structure)
+10. [Deployment Guidelines](#10-deployment-guidelines)
 
 ---
 
@@ -50,8 +49,8 @@ The Banking Simulator provides a comprehensive set of features that simulate rea
 For a full list of user stories, refer to the exported PDF document in `docs/user_stories.pdf`.
 
 ## 4. Documentation
-- **User Stories, Personas, and Models**: Available in the `docs/` directory as PDFs.
-- **Test Cases**: Detailed test cases, including unit and integration tests, are available in the `tests/` directory.
+- **User Stories, Personas, and Models**: Available in the [Models](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models)
+- **Test Cases**: Detailed test cases, including unit and integration tests, are available in the `__test__` repository and document in [Test Cases](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Test-Cases).
 
 ## 5. System Requirements
 - **Frontend**: React (18.x), Next.js (13.x), Tailwind CSS, Shadcn
@@ -64,22 +63,12 @@ For a full list of user stories, refer to the exported PDF document in `docs/use
 This section documents notable updates throughout the project, organized by sprint milestones. Key changes, bug fixes, and feature additions are detailed in the `CHANGELOG.md` file in the root directory and also [here in the wiki](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Changelog).
 
 ## 7. Traceability Matrix
-A traceability matrix connecting requirements, user stories, test cases, and code files is provided in `docs/traceability_matrix.pdf`. This ensures each feature and requirement is accounted for in development and testing.
+A traceability matrix connecting requirements, user stories, test cases, and code files is provided in [Traceability Matrix](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Traceability-Matrix). This ensures each feature and requirement is accounted for in development and testing.
 
-## 8. Key Algorithms
+## 8. Repository Structure
 
-idk
+## 9. Database Structure
+The database schema, implemented in Supabase, includes tables for accounts, transactions, users, and many more. A Database Diagram is available in `assets/Database Diagram.pdf` or in the [models](https://github.com/Legacy-Banking/Bank-Simulator/wiki/Models#Database-Diagram) page.
 
-## 9. System Architecture and Key Classes
-
-idk
-
-### Key Classes:
-
-maybe list of the actions?
-
-## 10. Database Structure
-The database schema, implemented in Supabase, includes tables for accounts, transactions, users, and many more. An Entity-Relationship Diagram (ERD) is available in `docs/database_erd.pdf`. View the Supabase for more information.
-
-## 11. Deployment Guidelines
-For deployment and configuration instructions, please refer to the more comprehensive information in the `README.md` file.
+## 10. Deployment Guidelines
+For deployment and configuration instructions, please refer to the more comprehensive information in the `README.md` file [here](https://github.com/Legacy-Banking/Bank-Simulator/blob/main/README.md).
